@@ -1,0 +1,36 @@
+{:id :fluxer
+ :name "Fluxer"
+ :author "Paradise Chat"
+ :description "Official Fluxer protocol engine."
+ :module-id :engine-fluxer
+ :version "0.1.0"
+ :deps-sym paradise/fluxer-engine
+ :config-key "fluxer"
+ :path "/engine-fluxer.js"
+ :i18n "./i18n-fluxer.edn"
+ :shadow-module {:entries [paradise.engine.fluxer.core]
+                 :web-worker true
+                 :depends-on #{:engine}
+                 :exports {init paradise.engine.fluxer.core/bootstrap}}
+ :copy-files [{:from "dist/push-fluxer.js"
+               :to "push-fluxer.js"}
+              {:from "dist/call-driver-fluxer.js"
+               :to "call-driver-fluxer.js"}
+              {:from "dist/call-encoder-fluxer.js"
+               :to "call-encoder-fluxer.js"}]
+ :engine-config
+ {:login
+  {:requires-proxy true
+   :fields
+   [{:id :homeserver      :label "Homeserver"           :type :text     :default "https://fluxer.app"}
+    {:id :username        :label "Email or Username"    :type :text}
+    {:id :password        :label "Password"             :type :password}
+    {:id :browser-handoff :label "Sign in with Browser" :type :action   :action-id :browser-handoff}]
+   :register {:prompt    "Need an account? "
+              :label     "Register"
+              :action-id :register}}
+  :notifications
+  {:notification-script "./push-fluxer.js"}
+  :calling
+  {:driver-script "./call-driver-fluxer.js"
+   :encoder-script "./call-encoder-fluxer.js"}}}

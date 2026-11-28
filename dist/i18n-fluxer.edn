@@ -1,0 +1,176 @@
+{:en
+ {:container
+  {:search
+   {:placeholder "Search channel..."
+    :placeholder-all "Search all channels..."
+    :scope-room "This Channel"
+    :scope-all "All Channels"}
+   :threads
+   {:empty-hint "Start a thread from any message in this channel to keep side conversations organized."}
+   :call
+   {:bridging-context "Connecting to voice channel..."}
+   :timeline
+   {:no-room "Select a channel to start chatting."}
+   :header
+   {:room-chat "Channel Chat"}}
+
+  :creation
+  {:room
+   {:modal-title "Create Channel"
+    :name-label "Channel Name"
+    :name-placeholder "e.g. general"
+    :type-label "Channel Type"
+    :type-chat "Text Channel"
+    :type-forum "Forum Channel"
+    :type-voice "Voice Channel"
+    :topic-label "Channel Topic"}
+   :space
+   {:modal-title "Create Server"
+    :name-label "Server Name"
+    :name-placeholder "e.g. My Server"
+    :topic-label "Server Description"}}
+
+  :composer
+  {:emotes
+   {:no-emotes "No custom emojis found for this server."}}
+
+  :invites
+  {:empty-rooms "No servers or channels found."
+   :add-by-alias-rooms "Add channel by ID"
+   :space "Server"
+   :room "Channel"
+   :placeholder-users "Search or enter Fluxer user ID..."
+   :placeholder-rooms "Search for a Server or Channel..."}
+
+  :navigation
+  {:actions
+   {:create-room "Create Channel"
+    :create-space "Create Server"
+    :duplicate-room "Duplicate Channel"
+    :delete-space "Delete Server"
+    :delete-room "Delete Channel"
+    :leave-space "Leave Server"
+    :leave-room "Close DM"
+    :join-space "Join Server"
+    :join-room "Join Channel"
+    :invite-here "Invite to Channel"
+    :invite-to "Invite to Server"}
+   :room-list
+   {:room-settings "Channel Settings"
+    :empty-states {:no-rooms "No channels here..."}}
+   :spaces
+   {:bar {:create-group "Create New Server Folder..."
+          :edit-group "Edit Server Folder..."
+          :ungroup "Ungroup Servers"
+          :modal-create-title "Create Server Folder"
+          :modal-edit-title "Edit Server Folder"
+          :group-name-label "Folder Name"
+          :group-name-placeholder "e.g. Communities"
+          :group-spaces-label "Included Servers"
+          :no-spaces "No servers available."
+          :create "Create Folder"}}}
+
+  :quick-switcher
+  {:placeholder "Jump to a channel or DM..."
+   :empty "No channels found."}
+
+  :settings
+  {:accounts
+   {:description "Switch between your active Fluxer sessions or add a new one."}
+   :advanced
+   {:search-status-active "%1 messages indexed • %2/%3 channels scanned"}
+   :emotes
+   {:target-server "Server"
+    :no-servers "Join or create a server to manage custom server emojis."}}
+
+  :room-settings
+  {:space-title "Server Settings"
+   :room-title "Channel Settings"
+   :overview-space-desc "Configure this server's name, description, and icon."
+   :overview-room-desc "Configure this channel's name, topic, and icon."
+   :roles-desc "Organize server roles, hierarchy order, colors, and baseline permissions."
+   :permissions-desc "Configure per-channel permission overrides for roles and individual members."
+   :emotes-desc "Upload and manage custom emojis and stickers for this server."
+   :roles
+   {:lead "Organize server hierarchy, role colors, and baseline permissions."}
+   :perms
+   {:lead "Configure per-channel permission overrides for roles and individual members."
+    :overrides-heading "Roles / Members"
+    :overrides-title "%1 — Channel Overrides"
+    :no-overrides "No channel-specific overrides yet. Add a role or member above."
+    :select-override "Select or add a role/member override to customize channel access."
+    :server-wide-heading "Server-Wide Permissions"
+    :server-wide-desc "Server-wide baseline permissions are configured on @everyone and individual roles. Open any channel's Settings → Permissions to configure channel-specific Allow / Deny overrides."
+    :open-roles-btn "Open Roles & @everyone Permissions"
+    :groups
+    {:general "General Permissions"
+     :membership "Membership & Moderation"
+     :text "Text & Media"
+     :voice "Voice & Video"
+     :admin "Administration"}
+    :view-channels "View Channels"
+    :view-channels-desc "Allows members to view channels by default."
+    :manage-channels "Manage Channels"
+    :manage-channels-desc "Allows creating, editing, or deleting channels."
+    :manage-roles "Manage Roles"
+    :manage-roles-desc "Allows creating and editing roles below this role."
+    :manage-emotes "Manage Emojis & Stickers"
+    :manage-emotes-desc "Allows uploading and removing custom emojis and stickers."
+    :manage-guild "Manage Server"
+    :manage-guild-desc "Allows changing the server name, icon, and overview settings."
+    :view-audit-log "View Audit Log"
+    :view-audit-log-desc "Allows viewing administrative and moderation history."
+    :create-invite "Create Invite"
+    :create-invite-desc "Allows inviting new people to this server or channel."
+    :change-nickname "Change Nickname"
+    :change-nickname-desc "Allows members to customize their own server nickname."
+    :manage-nicknames "Manage Nicknames"
+    :manage-nicknames-desc "Allows changing nicknames of other members."
+    :kick-members "Kick Members"
+    :kick-members-desc "Allows removing members; they can rejoin if invited again."
+    :ban-members "Ban Members"
+    :ban-members-desc "Allows permanently blocking members from rejoining."
+    :moderate-members "Timeout Members"
+    :moderate-members-desc "Allows temporarily muting members in chat and voice."
+    :send-messages "Send Messages"
+    :send-messages-desc "Allows sending text messages in channels."
+    :create-threads "Create Threads"
+    :create-threads-desc "Allows starting discussion threads from messages."
+    :send-in-threads "Send Messages in Threads"
+    :send-in-threads-desc "Allows replying inside active threads and forum posts."
+    :embed-links "Embed Links"
+    :embed-links-desc "Allows rich previews for links shared in messages."
+    :attach-files "Attach Files & Media"
+    :attach-files-desc "Allows uploading images, audio, and file attachments."
+    :add-reactions "Add Reactions"
+    :add-reactions-desc "Allows adding new emoji reactions to messages."
+    :use-external-emojis "Use External Emojis"
+    :use-external-emojis-desc "Allows using custom emojis from other servers."
+    :mention-everyone "Mention @everyone & Roles"
+    :mention-everyone-desc "Allows triggering server-wide notifications."
+    :manage-messages "Manage Messages"
+    :manage-messages-desc "Allows deleting messages from other members or pinning messages."
+    :read-history "Read Message History"
+    :read-history-desc "Allows reading messages sent prior to opening the channel."
+    :connect-voice "Connect"
+    :connect-voice-desc "Allows joining voice and video channels."
+    :speak-voice "Speak"
+    :speak-voice-desc "Allows transmitting microphone audio in voice channels."
+    :stream-video "Video & Screen Share"
+    :stream-video-desc "Allows sharing camera video or screen streams in calls."
+    :mute-members "Mute Members"
+    :mute-members-desc "Allows server-muting participants in voice channels."
+    :deafen-members "Deafen Members"
+    :deafen-members-desc "Allows server-deafening participants in voice channels."
+    :move-members "Move Members"
+    :move-members-desc "Allows moving participants between voice channels."
+    :administrator "Administrator"
+    :administrator-desc "Grants all permissions and bypasses channel-specific overrides."}
+   :moderation
+   {:kick-desc "This user will be removed from the server, but can rejoin if invited."
+    :keep-messages "Keep messages"
+    :delete-24h "Delete 24h"
+    :delete-7d "Delete 7d"
+    :keep-messages-long "Don't delete any messages"
+    :delete-24h-long "Previous 24 hours"
+    :delete-7d-long "Previous 7 days"}}}}
