@@ -24803,7 +24803,7 @@ var cljs$cst$1421$get_i18n = new cljs.core.Keyword(null, "get-i18n", "get-i18n",
 var cljs$cst$1467$stream_SLASH_first_parent_id = new cljs.core.Keyword("stream", "first-parent-id", "stream/first-parent-id", -85246332);
 var cljs$cst$646$reactions = new cljs.core.Keyword(null, "reactions", "reactions", 2029850654);
 var cljs$cst$2213$is_finalized = new cljs.core.Keyword(null, "is_finalized", "is_finalized", -76133986);
-var cljs$cst$2039$poll = new cljs.core.Keyword(null, "poll", "poll", 316467951);
+var cljs$cst$2040$poll = new cljs.core.Keyword(null, "poll", "poll", 316467951);
 var cljs$cst$2379$outgoing = new cljs.core.Keyword(null, "outgoing", "outgoing", 1124752575);
 var cljs$cst$2453$manage_nicknames = new cljs.core.Keyword(null, "manage-nicknames", "manage-nicknames", -175200179);
 var cljs$cst$479$conform_all = new cljs.core.Symbol(
@@ -24816,7 +24816,7 @@ var cljs$cst$479$conform_all = new cljs.core.Symbol(
 var cljs$cst$99$hash_map = new cljs.core.Symbol(null, "hash-map", "hash-map", -439030950, null);
 var cljs$cst$1193$arg_SLASH_user_id = new cljs.core.Keyword("arg", "user-id", "arg/user-id", -206779741);
 var cljs$cst$2652$delete_space = new cljs.core.Keyword(null, "delete-space", "delete-space", 705890002);
-var cljs$cst$2047$default_message_notifications = new cljs.core.Keyword(null, "default_message_notifications", "default_message_notifications", 1993205187);
+var cljs$cst$2048$default_message_notifications = new cljs.core.Keyword(null, "default_message_notifications", "default_message_notifications", 1993205187);
 var cljs$cst$2543$long_label_key = new cljs.core.Keyword(
   null,
   "long-label-key",
@@ -24937,7 +24937,7 @@ var cljs$cst$201$default = new cljs.core.Keyword(
 var cljs$cst$2567$info_card = new cljs.core.Keyword(null, "info-card", "info-card", 1415103106);
 var cljs$cst$284$url_or_host = new cljs.core.Keyword(null, "url-or-host", "url-or-host", -1748976177);
 var cljs$cst$1581$reagentRender = new cljs.core.Keyword(null, "reagentRender", "reagentRender", -358306383);
-var cljs$cst$2027$is_forum = new cljs.core.Keyword(null, "is_forum", "is_forum", 353948040);
+var cljs$cst$2028$is_forum = new cljs.core.Keyword(null, "is_forum", "is_forum", 353948040);
 var cljs$cst$1907$timestamp_ = new cljs.core.Keyword(null, "timestamp_", "timestamp_", -954533417);
 var cljs$cst$1675$ex_kind = new cljs.core.Keyword(
   null,
@@ -25070,7 +25070,7 @@ var cljs$cst$2187$container_SLASH_set_main_focus = new cljs.core.Keyword(
   "container/set-main-focus",
   -1642367852
 );
-var cljs$cst$2029$starter_id = new cljs.core.Keyword(null, "starter-id", "starter-id", -1566550626);
+var cljs$cst$2030$starter_id = new cljs.core.Keyword(null, "starter-id", "starter-id", -1566550626);
 var cljs$cst$2737$userProfile = new cljs.core.Keyword(null, "userProfile", "userProfile", 1874962618);
 var cljs$cst$343$clojure_DOT_test_DOT_check_DOT_generators_SLASH_tuple = new cljs.core.Symbol("clojure.test.check.generators", "tuple", "clojure.test.check.generators/tuple", -143711557, null);
 var cljs$cst$805$shadow_module_SLASH_depends_on = new cljs.core.Keyword(
@@ -25121,7 +25121,7 @@ var cljs$cst$2644$placeholder_users = new cljs.core.Keyword(null, "placeholder-u
 var cljs$cst$1634$error_SLASH_msg = new cljs.core.Keyword("error", "msg", "error/msg", -1549923468);
 var cljs$cst$2215$end_ts = new cljs.core.Keyword(null, "end-ts", "end-ts", -249708060);
 var cljs$cst$2459$rid = new cljs.core.Keyword(null, "rid", "rid", 801761275);
-var cljs$cst$2035$embeds = new cljs.core.Keyword(
+var cljs$cst$2036$embeds = new cljs.core.Keyword(
   null,
   "embeds",
   "embeds",
@@ -25228,7 +25228,7 @@ var cljs$cst$2168$rooms_SLASH_mark_read = new cljs.core.Keyword(
 var cljs$cst$394$req = new cljs.core.Keyword(null, "req", "req", -326448303);
 var cljs$cst$1491$notif_ev_SLASH_room_name = new cljs.core.Keyword("notif-ev", "room-name", "notif-ev/room-name", 441769097);
 var cljs$cst$2353$layout_type = new cljs.core.Keyword(null, "layout_type", "layout_type", 661904169);
-var cljs$cst$2031$message_reference = new cljs.core.Keyword(null, "message_reference", "message_reference", -2008207798);
+var cljs$cst$2032$message_reference = new cljs.core.Keyword(null, "message_reference", "message_reference", -2008207798);
 var cljs$cst$666$login_field_SLASH_type = new cljs.core.Keyword(
   "login-field",
   "type",
@@ -25383,7 +25383,7 @@ var cljs$cst$1176$relay_url = new cljs.core.Keyword(null, "relay-url", "relay-ur
 var cljs$cst$2214$max_selections = new cljs.core.Keyword(null, "max-selections", "max-selections", 847866627);
 var cljs$cst$134$method_table = new cljs.core.Symbol(null, "method-table", "method-table", -1878263165, null);
 var cljs$cst$978$latest_body = new cljs.core.Keyword(null, "latest-body", "latest-body", -342736877);
-var cljs$cst$2034$channel_mutes = new cljs.core.Keyword(
+var cljs$cst$2035$channel_mutes = new cljs.core.Keyword(
   null,
   "channel-mutes",
   "channel-mutes",
@@ -25441,7 +25441,7 @@ var cljs$cst$1298$fetch_role_tags = new cljs.core.Keyword(null, "fetch-role-tags
 var cljs$cst$846$accessToken = new cljs.core.Keyword(null, "accessToken", "accessToken", 1833707055);
 var cljs$cst$2654$invite_here = new cljs.core.Keyword(null, "invite-here", "invite-here", 1057435805);
 var cljs$cst$1186$indexed_events = new cljs.core.Keyword(null, "indexed-events", "indexed-events", -577370298);
-var cljs$cst$2038$sticker_items = new cljs.core.Keyword(null, "sticker_items", "sticker_items", -522783224);
+var cljs$cst$2039$sticker_items = new cljs.core.Keyword(null, "sticker_items", "sticker_items", -522783224);
 var cljs$cst$2311$parsed = new cljs.core.Keyword(null, "parsed", "parsed", -819589156);
 var cljs$cst$2382$activities = new cljs.core.Keyword(null, "activities", "activities", 1654844313);
 var cljs$cst$428$method = new cljs.core.Symbol(
@@ -25638,7 +25638,7 @@ var cljs$cst$826$i18n = new cljs.core.Keyword(null, "i18n", "i18n", -563422499);
 var cljs$cst$568$paradise_DOT_engine_DOT_spec_SLASH_any = new cljs.core.Keyword("paradise.engine.spec", "any", "paradise.engine.spec/any", 1225336975);
 var cljs$cst$1656$s_pos = new cljs.core.Symbol(null, "s-pos", "s-pos", -540562492, null);
 var cljs$cst$2662$modal_edit_title = new cljs.core.Keyword(null, "modal-edit-title", "modal-edit-title", 1894555398);
-var cljs$cst$2032$message_id = new cljs.core.Keyword(
+var cljs$cst$2033$message_id = new cljs.core.Keyword(
   null,
   "message_id",
   "message_id",
@@ -25837,7 +25837,7 @@ var cljs$cst$1282$items = new cljs.core.Keyword(
   "items",
   1031954938
 );
-var cljs$cst$2057$recipients = new cljs.core.Keyword(null, "recipients", "recipients", 376779214);
+var cljs$cst$2058$recipients = new cljs.core.Keyword(null, "recipients", "recipients", 376779214);
 var cljs$cst$935$order = new cljs.core.Keyword(null, "order", "order", -1254677256);
 var cljs$cst$1405$scan_qr_code = new cljs.core.Keyword(null, "scan-qr-code", "scan-qr-code", -1830838245);
 var cljs$cst$1456$stream_SLASH_engine_id = new cljs.core.Keyword("stream", "engine-id", "stream/engine-id", 851908072);
@@ -26197,7 +26197,7 @@ var cljs$cst$1286$as = new cljs.core.Keyword(null, "as", "as", 1148689641);
 var cljs$cst$2247$media_tag = new cljs.core.Keyword(null, "media-tag", "media-tag", 1185591081);
 var cljs$cst$573$empty = new cljs.core.Keyword(null, "empty", "empty", 767870958);
 var cljs$cst$676$login_field_SLASH_placeholder = new cljs.core.Keyword("login-field", "placeholder", "login-field/placeholder", -897420773);
-var cljs$cst$2026$delete = new cljs.core.Keyword(null, "delete", "delete", -1768633620);
+var cljs$cst$2027$delete = new cljs.core.Keyword(null, "delete", "delete", -1768633620);
 var cljs$cst$2564$permission_overrides = new cljs.core.Keyword(null, "permission-overrides", "permission-overrides", -104161915);
 var cljs$cst$628$cljs_DOT_core_SLASH_and = new cljs.core.Symbol("cljs.core", "and", "cljs.core/and", -6692549, null);
 var cljs$cst$2085$user_ignored = new cljs.core.Keyword(null, "user_ignored", "user_ignored", 1442834667);
@@ -26219,7 +26219,7 @@ var cljs$cst$1689$read_cond = new cljs.core.Keyword(null, "read-cond", "read-con
 var cljs$cst$322$proxy_request = new cljs.core.Keyword(null, "proxy-request", "proxy-request", -289009358);
 var cljs$cst$484$gen_max = new cljs.core.Keyword(null, "gen-max", "gen-max", -793680445);
 var cljs$cst$2227$winners = new cljs.core.Keyword(null, "winners", "winners", -1791403926);
-var cljs$cst$2044$mention_roles_QMARK_ = new cljs.core.Keyword(null, "mention-roles?", "mention-roles?", 1170613037);
+var cljs$cst$2045$mention_roles_QMARK_ = new cljs.core.Keyword(null, "mention-roles?", "mention-roles?", 1170613037);
 var cljs$cst$318$responseType = new cljs.core.Keyword(null, "responseType", "responseType", 1311665779);
 var cljs$cst$969$thread_SLASH_latest_body = new cljs.core.Keyword("thread", "latest-body", "thread/latest-body", 263278085);
 var cljs$cst$1764$nfkd = new cljs.core.Keyword(null, "nfkd", "nfkd", -445525140);
@@ -26245,7 +26245,7 @@ var cljs$cst$1415$fetch_space_hierarchy = new cljs.core.Keyword(null, "fetch-spa
 var cljs$cst$2134$creation_DOT_space_SLASH_name_label = new cljs.core.Keyword("creation.space", "name-label", "creation.space/name-label", -1579251966);
 var cljs$cst$195$meta27635 = new cljs.core.Symbol(null, "meta27635", "meta27635", -514451395, null);
 var cljs$cst$2491$room_settings_DOT_perms_SLASH_create_invite = new cljs.core.Keyword("room-settings.perms", "create-invite", "room-settings.perms/create-invite", 1071161256);
-var cljs$cst$2051$message_notifications = new cljs.core.Keyword(null, "message_notifications", "message_notifications", 871146087);
+var cljs$cst$2052$message_notifications = new cljs.core.Keyword(null, "message_notifications", "message_notifications", 871146087);
 var cljs$cst$2614$event_type = new cljs.core.Keyword(null, "event-type", "event-type", 319722813);
 var cljs$cst$2314$fn_SLASH_h1320584883 = new cljs.core.Keyword("fn", "h1320584883", "fn/h1320584883", -1369070497);
 var cljs$cst$2384$os = new cljs.core.Keyword(null, "os", "os", 795021913);
@@ -26339,7 +26339,7 @@ var cljs$cst$1329$resolve_push_notification = new cljs.core.Keyword(
 var cljs$cst$2663$edit_group = new cljs.core.Keyword(null, "edit-group", "edit-group", 1225048679);
 var cljs$cst$506$p1 = new cljs.core.Keyword(null, "p1", "p1", -936759954);
 var cljs$cst$1608$arg_form = new cljs.core.Keyword(null, "arg-form", "arg-form", 1400564013);
-var cljs$cst$2043$mention_everyone_QMARK_ = new cljs.core.Keyword(null, "mention-everyone?", "mention-everyone?", 1754801535);
+var cljs$cst$2044$mention_everyone_QMARK_ = new cljs.core.Keyword(null, "mention-everyone?", "mention-everyone?", 1754801535);
 var cljs$cst$2248$display_map = new cljs.core.Keyword(null, "display-map", "display-map", 1730648041);
 var cljs$cst$2319$paradise_DOT_shared_DOT_client_DOT_session_store_SLASH_nav_state_key = new cljs.core.Keyword("paradise.shared.client.session-store", "nav-state-key", "paradise.shared.client.session-store/nav-state-key", 2016494424);
 var cljs$cst$668$password = new cljs.core.Keyword(null, "password", "password", 417022471);
@@ -26597,7 +26597,7 @@ var cljs$cst$2267$_send_state = new cljs.core.Keyword(
 );
 var cljs$cst$233$p = new cljs.core.Symbol(null, "p", "p", 1791580836, null);
 var cljs$cst$1273$options = new cljs.core.Keyword(null, "options", "options", 99638489);
-var cljs$cst$2042$direct_mention_QMARK_ = new cljs.core.Keyword(null, "direct-mention?", "direct-mention?", -1628929521);
+var cljs$cst$2043$direct_mention_QMARK_ = new cljs.core.Keyword(null, "direct-mention?", "direct-mention?", -1628929521);
 var cljs$cst$14$s = new cljs.core.Symbol(null, "s", "s", -948495851, null);
 var cljs$cst$123$vf = new cljs.core.Keyword(null, "vf", "vf", -321423269);
 var cljs$cst$1632$re_pattern = new cljs.core.Symbol(
@@ -26628,7 +26628,7 @@ var cljs$cst$2201$navigation_DOT_actions_SLASH_leave_room = new cljs.core.Keywor
   "navigation.actions/leave-room",
   700600572
 );
-var cljs$cst$2037$filename = new cljs.core.Keyword(null, "filename", "filename", -1428840783);
+var cljs$cst$2038$filename = new cljs.core.Keyword(null, "filename", "filename", -1428840783);
 var cljs$cst$1059$permissions = new cljs.core.Keyword(null, "permissions", "permissions", 67803075);
 var cljs$cst$1828$auto = new cljs.core.Keyword(null, "auto", "auto", -566279492);
 var cljs$cst$192$meta23676 = new cljs.core.Symbol(null, "meta23676", "meta23676", 1194144035, null);
@@ -26662,7 +26662,7 @@ var cljs$cst$1076$desc = new cljs.core.Keyword(null, "desc", "desc", 2093485764)
 var cljs$cst$207$change = new cljs.core.Symbol(null, "change", "change", 477485025, null);
 var cljs$cst$346$clojure_DOT_test_DOT_check_DOT_generators_SLASH_large_integer_STAR_ = new cljs.core.Symbol("clojure.test.check.generators", "large-integer*", "clojure.test.check.generators/large-integer*", -437830670, null);
 var cljs$cst$262$stream_event_QMARK_ = new cljs.core.Keyword(null, "stream-event?", "stream-event?", -856376047);
-var cljs$cst$2040$ch_id = new cljs.core.Keyword(null, "ch-id", "ch-id", -1479857969);
+var cljs$cst$2041$ch_id = new cljs.core.Keyword(null, "ch-id", "ch-id", -1479857969);
 var cljs$cst$881$isDirect = new cljs.core.Keyword(null, "isDirect", "isDirect", -5543478);
 var cljs$cst$875$room_SLASH_lastMessageTs = new cljs.core.Keyword("room", "lastMessageTs", "room/lastMessageTs", 1211697021);
 var cljs$cst$432$predx = new cljs.core.Symbol(null, "predx", "predx", 2063470948, null);
@@ -26881,8 +26881,8 @@ var cljs$cst$298$callback_prefix = new cljs.core.Keyword(
   "callback-prefix",
   -2093268568
 );
-var cljs$cst$2028$parent_id = new cljs.core.Keyword(null, "parent-id", "parent-id", -1400729131);
-var cljs$cst$2036$message_snapshots = new cljs.core.Keyword(null, "message_snapshots", "message_snapshots", 1096573210);
+var cljs$cst$2029$parent_id = new cljs.core.Keyword(null, "parent-id", "parent-id", -1400729131);
+var cljs$cst$2037$message_snapshots = new cljs.core.Keyword(null, "message_snapshots", "message_snapshots", 1096573210);
 var cljs$cst$2288$archive_timestamp = new cljs.core.Keyword(null, "archive_timestamp", "archive_timestamp", 1044171946);
 var cljs$cst$2116$roles_count = new cljs.core.Keyword(null, "roles-count", "roles-count", 1599024250);
 var cljs$cst$1058$tab_SLASH_id = new cljs.core.Keyword(
@@ -26970,7 +26970,7 @@ var cljs$cst$1644$truss_SLASH_exception = new cljs.core.Keyword(
 );
 var cljs$cst$980$archived_QMARK_ = new cljs.core.Keyword(null, "archived?", "archived?", 1338233213);
 var cljs$cst$2455$manage_emotes = new cljs.core.Keyword(null, "manage-emotes", "manage-emotes", -2047966013);
-var cljs$cst$2058$recipient_ids = new cljs.core.Keyword(null, "recipient_ids", "recipient_ids", 113980935);
+var cljs$cst$2059$recipient_ids = new cljs.core.Keyword(null, "recipient_ids", "recipient_ids", 113980935);
 var cljs$cst$406$opt_keys = new cljs.core.Symbol(null, "opt-keys", "opt-keys", -1391747508, null);
 var cljs$cst$1332$call_SLASH_driver_signal = new cljs.core.Keyword(
   "call",
@@ -27096,7 +27096,7 @@ var cljs$cst$1657$readable = new cljs.core.Symbol(
   null
 );
 var cljs$cst$2624$placeholder_all = new cljs.core.Keyword(null, "placeholder-all", "placeholder-all", -2084810290);
-var cljs$cst$2024$position = new cljs.core.Keyword(null, "position", "position", -2011731912);
+var cljs$cst$2025$position = new cljs.core.Keyword(null, "position", "position", -2011731912);
 var cljs$cst$2273$messages = new cljs.core.Keyword(null, "messages", "messages", 345434482);
 var cljs$cst$145$cause = new cljs.core.Keyword(null, "cause", "cause", 231901252);
 var cljs$cst$2635$type_label = new cljs.core.Keyword(null, "type-label", "type-label", 2083744598);
@@ -27183,7 +27183,7 @@ var cljs$cst$2238$waveform = new cljs.core.Keyword(
   1355199399
 );
 var cljs$cst$1638$acc = new cljs.core.Symbol(null, "acc", "acc", -1815869457, null);
-var cljs$cst$2033$muted = new cljs.core.Keyword(null, "muted", "muted", 1275109029);
+var cljs$cst$2034$muted = new cljs.core.Keyword(null, "muted", "muted", 1275109029);
 var cljs$cst$1843$loaded = new cljs.core.Keyword(null, "loaded", "loaded", -1246482293);
 var cljs$cst$1556$explain = new cljs.core.Keyword(null, "explain", "explain", 484226146);
 var cljs$cst$1600$parse_fn = new cljs.core.Symbol(null, "parse-fn", "parse-fn", -836029424, null);
@@ -27280,7 +27280,7 @@ var cljs$cst$299$callbackPrefix = new cljs.core.Keyword(null, "callbackPrefix", 
 var cljs$cst$1670$strable = new cljs.core.Keyword(null, "strable", "strable", 1877668047);
 var cljs$cst$2536$room_settings_DOT_perms_SLASH_move_members_desc = new cljs.core.Keyword("room-settings.perms", "move-members-desc", "room-settings.perms/move-members-desc", -1279173921);
 var cljs$cst$1253$dictionary_edn = new cljs.core.Symbol(null, "dictionary-edn", "dictionary-edn", -80428691, null);
-var cljs$cst$2054$mobile_push = new cljs.core.Keyword(
+var cljs$cst$2055$mobile_push = new cljs.core.Keyword(
   null,
   "mobile-push",
   "mobile-push",
@@ -27439,7 +27439,7 @@ var cljs$cst$429$cljs_DOT_spec_DOT_alpha_SLASH_multi_spec = new cljs.core.Symbol
 var cljs$cst$2193$navigation_DOT_actions_SLASH_create_room = new cljs.core.Keyword("navigation.actions", "create-room", "navigation.actions/create-room", -449295403);
 var cljs$cst$2575$allow_self_role_change_QMARK_ = new cljs.core.Keyword(null, "allow-self-role-change?", "allow-self-role-change?", 655929139);
 var cljs$cst$1855$_QMARK_content = new cljs.core.Keyword(null, "?content", "?content", 1697782054);
-var cljs$cst$2046$message_notifications = new cljs.core.Keyword(
+var cljs$cst$2047$message_notifications = new cljs.core.Keyword(
   null,
   "message-notifications",
   "message-notifications",
@@ -27588,7 +27588,7 @@ var cljs$cst$2670$quick_switcher = new cljs.core.Keyword(null, "quick-switcher",
 var cljs$cst$2764$avatar_buffer = new cljs.core.Keyword(null, "avatar-buffer", "avatar-buffer", 1000670851);
 var cljs$cst$1438$can_kick_QMARK_ = new cljs.core.Keyword(null, "can-kick?", "can-kick?", 1029135567);
 var cljs$cst$22$afn = new cljs.core.Symbol(null, "afn", "afn", 216963467, null);
-var cljs$cst$2048$suppress_everyone = new cljs.core.Keyword(null, "suppress-everyone", "suppress-everyone", 2100678949);
+var cljs$cst$2049$suppress_everyone = new cljs.core.Keyword(null, "suppress-everyone", "suppress-everyone", 2100678949);
 var cljs$cst$733$auth_challenge_input_SLASH_label = new cljs.core.Keyword("auth-challenge-input", "label", "auth-challenge-input/label", -722502161);
 var cljs$cst$1279$packs = new cljs.core.Keyword(null, "packs", "packs", -1048532907);
 var cljs$cst$954$timeline_SLASH_reactions = new cljs.core.Keyword(
@@ -27644,7 +27644,7 @@ var cljs$cst$2196$navigation_DOT_actions_SLASH_create_space = new cljs.core.Keyw
 var cljs$cst$359$clojure_DOT_test_DOT_check_DOT_generators_SLASH_keyword = new cljs.core.Symbol("clojure.test.check.generators", "keyword", "clojure.test.check.generators/keyword", 24530530, null);
 var cljs$cst$971$thread_SLASH_archived_QMARK_ = new cljs.core.Keyword("thread", "archived?", "thread/archived?", 736411527);
 var cljs$cst$1342$get_pinned_events = new cljs.core.Keyword(null, "get-pinned-events", "get-pinned-events", 35646698);
-var cljs$cst$2056$ignored_QMARK_ = new cljs.core.Keyword(null, "ignored?", "ignored?", 1968704707);
+var cljs$cst$2057$ignored_QMARK_ = new cljs.core.Keyword(null, "ignored?", "ignored?", 1968704707);
 var cljs$cst$2229$content_type = new cljs.core.Keyword(null, "content_type", "content_type", 52159344);
 var cljs$cst$2292$root_ts = new cljs.core.Keyword(null, "root-ts", "root-ts", -43338636);
 var cljs$cst$2128$name_label_key = new cljs.core.Keyword(null, "name-label-key", "name-label-key", -884569596);
@@ -27768,7 +27768,7 @@ var cljs$cst$1327$ban_member = new cljs.core.Keyword(null, "ban-member", "ban-me
 var cljs$cst$695$label = new cljs.core.Keyword(null, "label", "label", 1718410804);
 var cljs$cst$1352$cancel_qr_scan = new cljs.core.Keyword(null, "cancel-qr-scan", "cancel-qr-scan", -1779836691);
 var cljs$cst$2596$container_DOT_member_actions_SLASH_kick = new cljs.core.Keyword("container.member-actions", "kick", "container.member-actions/kick", 2054753981);
-var cljs$cst$2025$patch = new cljs.core.Keyword(
+var cljs$cst$2026$patch = new cljs.core.Keyword(
   null,
   "patch",
   "patch",
@@ -27964,7 +27964,7 @@ var cljs$cst$608$other = new cljs.core.Keyword(
 );
 var cljs$cst$1753$msecs = new cljs.core.Keyword(null, "msecs", "msecs", 1711980553);
 var cljs$cst$2569$body_key = new cljs.core.Keyword(null, "body-key", "body-key", -1178198189);
-var cljs$cst$2023$parent_id = new cljs.core.Keyword(null, "parent_id", "parent_id", -1999171020);
+var cljs$cst$2024$parent_id = new cljs.core.Keyword(null, "parent_id", "parent_id", -1999171020);
 var cljs$cst$2747$hs_url = new cljs.core.Keyword(null, "hs-url", "hs-url", 955183864);
 var cljs$cst$88$seen = new cljs.core.Symbol(null, "seen", "seen", 1121531738, null);
 var cljs$cst$1931$wasm = new cljs.core.Keyword(null, "wasm", "wasm", -969992002);
@@ -28119,7 +28119,7 @@ var cljs$cst$569$cljs_DOT_core_SLASH_some_QMARK_ = new cljs.core.Symbol("cljs.co
 var cljs$cst$2103$room_settings_DOT_tabs_SLASH_overview = new cljs.core.Keyword("room-settings.tabs", "overview", "room-settings.tabs/overview", 1149388860);
 var cljs$cst$2686$keep_messages = new cljs.core.Keyword(null, "keep-messages", "keep-messages", 380238739);
 var cljs$cst$2757$captcha_key = new cljs.core.Keyword(null, "captcha_key", "captcha_key", -759057359);
-var cljs$cst$2050$channel_overrides = new cljs.core.Keyword(null, "channel_overrides", "channel_overrides", -579884921);
+var cljs$cst$2051$channel_overrides = new cljs.core.Keyword(null, "channel_overrides", "channel_overrides", -579884921);
 var cljs$cst$1432$users = new cljs.core.Keyword(null, "users", "users", -713552705);
 var cljs$cst$878$avatar = new cljs.core.Keyword(null, "avatar", "avatar", -1607499307);
 var cljs$cst$1730$pnum_BANG_ = new cljs.core.Keyword(null, "pnum!", "pnum!", 837651383);
@@ -28167,11 +28167,11 @@ var cljs$cst$1930$wasm_url = new cljs.core.Keyword(null, "wasm-url", "wasm-url",
 var cljs$cst$2613$accounts = new cljs.core.Keyword(null, "accounts", "accounts", -935308676);
 var cljs$cst$619$power_levels = new cljs.core.Keyword(null, "power-levels", "power-levels", -862736583);
 var cljs$cst$2553$role_rank_config = new cljs.core.Keyword(null, "role-rank-config", "role-rank-config", -1835859319);
-var cljs$cst$2055$mobile_push = new cljs.core.Keyword(null, "mobile_push", "mobile_push", -1603974057);
+var cljs$cst$2056$mobile_push = new cljs.core.Keyword(null, "mobile_push", "mobile_push", -1603974057);
 var cljs$cst$3$dup = new cljs.core.Keyword(null, "dup", "dup", 556298533);
 var cljs$cst$1184$enabled_QMARK_ = new cljs.core.Keyword(null, "enabled?", "enabled?", -1376075057);
 var cljs$cst$1430$preview = new cljs.core.Keyword(null, "preview", "preview", 451279890);
-var cljs$cst$2030$starter_message_id = new cljs.core.Keyword(null, "starter_message_id", "starter_message_id", -245616047);
+var cljs$cst$2031$starter_message_id = new cljs.core.Keyword(null, "starter_message_id", "starter_message_id", -245616047);
 var cljs$cst$109$status = new cljs.core.Keyword(
   null,
   "status",
@@ -28293,7 +28293,7 @@ var cljs$cst$2472$mentionable = new cljs.core.Keyword(
   1717580257
 );
 var cljs$cst$283$url = new cljs.core.Keyword(null, "url", "url", 276297046);
-var cljs$cst$2049$suppress_roles = new cljs.core.Keyword(null, "suppress-roles", "suppress-roles", -2128921497);
+var cljs$cst$2050$suppress_roles = new cljs.core.Keyword(null, "suppress-roles", "suppress-roles", -2128921497);
 var cljs$cst$2579$channel_name = new cljs.core.Keyword(null, "channel-name", "channel-name", -188505362);
 var cljs$cst$840$string_QMARK_ = new cljs.core.Symbol(null, "string?", "string?", -1129175764, null);
 var cljs$cst$1989$guild_id = new cljs.core.Keyword(null, "guild_id", "guild_id", -2139504959);
@@ -28502,7 +28502,7 @@ var cljs$cst$2676$overview_room_desc = new cljs.core.Keyword(
   "overview-room-desc",
   -1765927579
 );
-var cljs$cst$2041$dm_QMARK_ = new cljs.core.Keyword(null, "dm?", "dm?", 1268736443);
+var cljs$cst$2042$dm_QMARK_ = new cljs.core.Keyword(null, "dm?", "dm?", 1268736443);
 var cljs$cst$2202$navigation_DOT_actions_SLASH_copy_link = new cljs.core.Keyword("navigation.actions", "copy-link", "navigation.actions/copy-link", -174418769);
 var cljs$cst$1379$call_SLASH_leave_sfu = new cljs.core.Keyword("call", "leave-sfu", "call/leave-sfu", 422059412);
 var cljs$cst$752$login_register_SLASH_label = new cljs.core.Keyword("login-register", "label", "login-register/label", 726063291);
@@ -28527,7 +28527,7 @@ var cljs$cst$2734$settings_DOT_profile_SLASH_bio_placeholder = new cljs.core.Key
   -1410817497
 );
 var cljs$cst$1584$cljsLegacyRender = new cljs.core.Keyword(null, "cljsLegacyRender", "cljsLegacyRender", -1527295613);
-var cljs$cst$2059$flags = new cljs.core.Keyword(null, "flags", "flags", 1775418075);
+var cljs$cst$2023$flags = new cljs.core.Keyword(null, "flags", "flags", 1775418075);
 var cljs$cst$1794$tick_lru = new cljs.core.Symbol(null, "tick-lru", "tick-lru", 1625824877, null);
 var cljs$cst$1868$info = new cljs.core.Keyword(null, "info", "info", -317069002);
 var cljs$cst$281$miss_res = new cljs.core.Keyword(null, "miss-res", "miss-res", 1772516452);
@@ -28606,7 +28606,7 @@ var cljs$cst$2692$mute_members_desc = new cljs.core.Keyword(null, "mute-members-
 var cljs$cst$418$keys_pred = new cljs.core.Keyword(null, "keys-pred", "keys-pred", 858984739);
 var cljs$cst$2525$room_settings_DOT_perms_SLASH_connect_voice = new cljs.core.Keyword("room-settings.perms", "connect-voice", "room-settings.perms/connect-voice", 866140827);
 var cljs$cst$1200$arg_SLASH_enabled_QMARK_ = new cljs.core.Keyword("arg", "enabled?", "arg/enabled?", -1376109131);
-var cljs$cst$2052$suppress_everyone = new cljs.core.Keyword(null, "suppress_everyone", "suppress_everyone", -562948022);
+var cljs$cst$2053$suppress_everyone = new cljs.core.Keyword(null, "suppress_everyone", "suppress_everyone", -562948022);
 var cljs$cst$2749$register_QMARK_ = new cljs.core.Keyword(
   null,
   "register?",
@@ -28620,7 +28620,7 @@ var cljs$cst$2268$in_reply_to = new cljs.core.Keyword(null, "in-reply-to", "in-r
 var cljs$cst$1101$topic = new cljs.core.Keyword(null, "topic", "topic", -1960480691);
 var cljs$cst$1702$cljs_DOT_core_SLASH_array_map = new cljs.core.Symbol("cljs.core", "array-map", "cljs.core/array-map", -1519210683, null);
 var cljs$cst$2078$recipientAvatars = new cljs.core.Keyword(null, "recipientAvatars", "recipientAvatars", 370512968);
-var cljs$cst$2045$channel_overrides = new cljs.core.Keyword(null, "channel-overrides", "channel-overrides", 413622226);
+var cljs$cst$2046$channel_overrides = new cljs.core.Keyword(null, "channel-overrides", "channel-overrides", 413622226);
 var cljs$cst$2184$phone = new cljs.core.Keyword(null, "phone", "phone", -763596057);
 var cljs$cst$973$thread_id = new cljs.core.Keyword(
   null,
@@ -28702,7 +28702,7 @@ var cljs$cst$2180$box_shadow = new cljs.core.Keyword(null, "box-shadow", "box-sh
 var cljs$cst$2240$w = new cljs.core.Keyword(null, "w", "w", 354169001);
 var cljs$cst$1593$on_write = new cljs.core.Keyword(null, "on-write", "on-write", 31519475);
 var cljs$cst$1642$v = new cljs.core.Keyword(null, "v", "v", 21465059);
-var cljs$cst$2053$suppress_roles = new cljs.core.Keyword(null, "suppress_roles", "suppress_roles", 274772192);
+var cljs$cst$2054$suppress_roles = new cljs.core.Keyword(null, "suppress_roles", "suppress_roles", 274772192);
 var cljs$cst$2405$s = new cljs.core.Keyword(null, "s", "s", 1705939918);
 var cljs$cst$893$lastMessageTs = new cljs.core.Keyword(null, "lastMessageTs", "lastMessageTs", 1215397026);
 var cljs$cst$2404$t = new cljs.core.Keyword(null, "t", "t", -1397832519);
@@ -73043,22 +73043,32 @@ paradise.engine.fluxer.spaces.compute_channel_permissions = function(a2, b2, c2)
   }
   return null;
 };
+paradise.engine.fluxer.spaces.renderable_guild_channel_types = new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 7, [0, null, 4, null, 15, null, 13, null, 2, null, 5, null, 16, null], null), null);
 paradise.engine.fluxer.spaces.channel_viewable_QMARK_ = function(a2) {
-  if (null == a2 || cljs.core.contains_QMARK_(new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 2, [1, null, 3, null], null), null), cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(a2))) return true;
-  var b2 = (function() {
-    var d = cljs$cst$1989$guild_id.cljs$core$IFn$_invoke$arity$1(a2);
-    return null == d ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(d);
-  })();
-  b2 = cljs.core.truth_(b2) ? cljs.core.get.cljs$core$IFn$_invoke$arity$2(
-    cljs.core.deref(paradise.engine.fluxer.state._BANG_guilds),
-    b2
-  ) : null;
-  var c2 = (function() {
-    var d = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_session), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$1953$user, cljs$cst$505$id], null));
-    return null == d ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(d);
-  })();
-  b2 = paradise.engine.fluxer.spaces.compute_channel_permissions(b2, a2, c2);
-  return null == b2 ? true : paradise.engine.fluxer.spaces.bi_pos_QMARK_(paradise.engine.fluxer.spaces.bi_and(b2, paradise.engine.fluxer.spaces.perm_view_channel));
+  var b2 = cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(a2), c2 = (function() {
+    var d = cljs$cst$2023$flags.cljs$core$IFn$_invoke$arity$1(a2);
+    return cljs.core.truth_(d) ? d : 0;
+  })() | 0;
+  if (null == a2) return false;
+  if (cljs.core.contains_QMARK_(new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 2, [1, null, 3, null], null), null), b2)) return true;
+  if (cljs.core.contains_QMARK_(paradise.engine.fluxer.spaces.renderable_guild_channel_types, b2)) {
+    if (0 < (c2 & 128)) return false;
+    b2 = (function() {
+      var d = cljs$cst$1989$guild_id.cljs$core$IFn$_invoke$arity$1(a2);
+      return null == d ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(d);
+    })();
+    b2 = cljs.core.truth_(b2) ? cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_guilds), b2) : null;
+    c2 = (function() {
+      var d = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_session), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [
+        cljs$cst$1953$user,
+        cljs$cst$505$id
+      ], null));
+      return null == d ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(d);
+    })();
+    b2 = paradise.engine.fluxer.spaces.compute_channel_permissions(b2, a2, c2);
+    return null == b2 ? true : paradise.engine.fluxer.spaces.bi_pos_QMARK_(paradise.engine.fluxer.spaces.bi_and(b2, paradise.engine.fluxer.spaces.perm_view_channel));
+  }
+  return false;
 };
 paradise.engine.fluxer.spaces.category_manageable_QMARK_ = function(a2) {
   var b2 = (function() {
@@ -73082,7 +73092,7 @@ paradise.engine.fluxer.spaces.category_manageable_QMARK_ = function(a2) {
 };
 paradise.engine.fluxer.spaces.valid_category_parent_id = function(a2, b2) {
   var c2 = (function() {
-    var k = cljs$cst$2023$parent_id.cljs$core$IFn$_invoke$arity$1(b2);
+    var k = cljs$cst$2024$parent_id.cljs$core$IFn$_invoke$arity$1(b2);
     return null == k ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(k);
   })(), d = (function() {
     var k = cljs$cst$1989$guild_id.cljs$core$IFn$_invoke$arity$1(b2);
@@ -73108,13 +73118,13 @@ paradise.engine.fluxer.spaces.visible_guild_channel_ids = function(a2) {
 };
 paradise.engine.fluxer.spaces.category_sort_key = function(a2) {
   var b2 = cljs.core.PersistentVector, c2 = cljs.core.PersistentVector.EMPTY_NODE;
-  var d = cljs$cst$2024$position.cljs$core$IFn$_invoke$arity$1(a2);
+  var d = cljs$cst$2025$position.cljs$core$IFn$_invoke$arity$1(a2);
   d = cljs.core.truth_(d) ? d : 0;
   return new b2(null, 2, 5, c2, [d | 0, cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(a2))], null);
 };
 paradise.engine.fluxer.spaces.channel_in_bucket_sort_key = function(a2) {
   var b2 = cljs.core.contains_QMARK_(new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 2, [13, null, 2, null], null), null), cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(a2)) ? 1 : 0, c2 = cljs.core.PersistentVector, d = cljs.core.PersistentVector.EMPTY_NODE;
-  var k = cljs$cst$2024$position.cljs$core$IFn$_invoke$arity$1(a2);
+  var k = cljs$cst$2025$position.cljs$core$IFn$_invoke$arity$1(a2);
   k = cljs.core.truth_(k) ? k : 0;
   return new c2(
     null,
@@ -73127,15 +73137,15 @@ paradise.engine.fluxer.spaces.channel_in_bucket_sort_key = function(a2) {
 };
 paradise.engine.fluxer.spaces.guild_channel_sort_key = function(a2, b2) {
   if (paradise.engine.fluxer.spaces.category_channel_QMARK_(b2)) return new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [((function() {
-    var m = cljs$cst$2024$position.cljs$core$IFn$_invoke$arity$1(b2);
+    var m = cljs$cst$2025$position.cljs$core$IFn$_invoke$arity$1(b2);
     return cljs.core.truth_(m) ? m : 0;
   })() | 0) + 1, cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(b2)), -1, (function() {
-    var m = cljs$cst$2024$position.cljs$core$IFn$_invoke$arity$1(b2);
+    var m = cljs$cst$2025$position.cljs$core$IFn$_invoke$arity$1(b2);
     return cljs.core.truth_(m) ? m : 0;
   })() | 0, cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(b2))], null);
   var c2 = paradise.engine.fluxer.spaces.valid_category_parent_id(a2, b2), d = cljs.core.truth_(c2) ? cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, c2) : null;
   a2 = cljs.core.truth_(d) ? ((function() {
-    var m = cljs$cst$2024$position.cljs$core$IFn$_invoke$arity$1(d);
+    var m = cljs$cst$2025$position.cljs$core$IFn$_invoke$arity$1(d);
     return cljs.core.truth_(m) ? m : 0;
   })() | 0) + 1 : 0;
   var k = cljs.core.contains_QMARK_(new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 2, [
@@ -73145,7 +73155,7 @@ paradise.engine.fluxer.spaces.guild_channel_sort_key = function(a2, b2) {
     null
   ], null), null), cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(b2)) ? 1 : 0;
   return new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [a2, cljs.core.truth_(c2) ? c2 : "", k, (function() {
-    var m = cljs$cst$2024$position.cljs$core$IFn$_invoke$arity$1(b2);
+    var m = cljs$cst$2025$position.cljs$core$IFn$_invoke$arity$1(b2);
     return cljs.core.truth_(m) ? m : 0;
   })() | 0, cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(b2))], null);
 };
@@ -73156,7 +73166,7 @@ paradise.engine.fluxer.spaces.parse_space_child_room = function(a2, b2) {
   return new k(
     null,
     5,
-    [cljs$cst$505$id, c2, cljs$cst$817$name, a2, cljs$cst$749$avatar_url, null, cljs$cst$880$is_space_QMARK_, d, cljs$cst$2024$position, b2],
+    [cljs$cst$505$id, c2, cljs$cst$817$name, a2, cljs$cst$749$avatar_url, null, cljs$cst$880$is_space_QMARK_, d, cljs$cst$2025$position, b2],
     null
   );
 };
@@ -73169,7 +73179,7 @@ paradise.engine.fluxer.spaces.channels_for_space = function(a2) {
       if (m = cljs.core.contains_QMARK_(d, cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(k)))) {
         m = cljs.core._EQ_;
         var g = m.cljs$core$IFn$_invoke$arity$2;
-        k = cljs$cst$2023$parent_id.cljs$core$IFn$_invoke$arity$1(k);
+        k = cljs$cst$2024$parent_id.cljs$core$IFn$_invoke$arity$1(k);
         k = null == k ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(k);
         m = g.call(m, k, b2);
       }
@@ -73196,7 +73206,7 @@ paradise.engine.fluxer.spaces.emit_guild_space_tree_BANG_ = function(a2, b2) {
   var k = cljs.core.reduce.cljs$core$IFn$_invoke$arity$3(function(A, x) {
     var C = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(A, 0, null);
     A = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(A, 1, null);
-    var I = cljs$cst$2023$parent_id.cljs$core$IFn$_invoke$arity$1(x);
+    var I = cljs$cst$2024$parent_id.cljs$core$IFn$_invoke$arity$1(x);
     I = null == I ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(I);
     return cljs.core.truth_(cljs.core.truth_(I) ? cljs.core.contains_QMARK_(d, I) : I) ? new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [C, cljs.core.update.cljs$core$IFn$_invoke$arity$4(A, I, cljs.core.fnil.cljs$core$IFn$_invoke$arity$2(cljs.core.conj, cljs.core.PersistentVector.EMPTY), x)], null) : new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.core.conj.cljs$core$IFn$_invoke$arity$2(C, x), A], null);
   }, new cljs.core.PersistentVector(
@@ -73347,13 +73357,13 @@ paradise.engine.fluxer.spaces.handle_paginate_space = function(a2) {
             cljs$cst$236$error,
             "paradise.engine.fluxer.spaces",
             "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/spaces.cljs",
-            512,
+            529,
             11,
             cljs$cst$1917$p,
             cljs$cst$1828$auto,
             f,
             null,
-            8,
+            2,
             null,
             null,
             null
@@ -73479,13 +73489,13 @@ paradise.engine.fluxer.spaces.handle_space_add_child = function(a2) {
             cljs$cst$236$error,
             "paradise.engine.fluxer.spaces",
             "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/spaces.cljs",
-            527,
+            544,
             11,
             cljs$cst$1917$p,
             cljs$cst$1828$auto,
             e,
             null,
-            10,
+            3,
             null,
             null,
             null
@@ -73506,9 +73516,9 @@ paradise.engine.fluxer.spaces.handle_space_add_child = function(a2) {
         if (2 === e) return l = f[12], l = f[9], f[4] = cljs.core.cons(5, f[4]), e = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2), l = cljs.core.str.cljs$core$IFn$_invoke$arity$1(c2), n = cljs.core.deref(paradise.engine.fluxer.state._BANG_channels), n = cljs.core.get.cljs$core$IFn$_invoke$arity$2(n, l), f[10] = e, f[12] = l, f[9] = n, cljs.core.truth_(n) ? f[1] = 6 : f[1] = 7, cljs$cst$193$recur;
         if (11 === e) return f[2] = f[2], f[1] = 8, cljs$cst$193$recur;
         if (9 === e) return l = f[12], e = f[10], l = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(l)].join(""), e = cljs.core.PersistentHashMap.fromArrays(
-          [cljs$cst$2023$parent_id],
+          [cljs$cst$2024$parent_id],
           [e]
-        ), e = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2025$patch, l, e), e = cljs.core.async.interop.p__GT_c(e), cljs.core.async.impl.ioc_helpers.take_BANG_(f, 12, e);
+        ), e = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2026$patch, l, e), e = cljs.core.async.interop.p__GT_c(e), cljs.core.async.impl.ioc_helpers.take_BANG_(f, 12, e);
         if (5 === e) return f[4] = cljs.core.rest(f[4]), f[5] = f[2], f[1] = 4, f[5] = null, cljs$cst$193$recur;
         if (14 === e) return e = f[11], f[2] = e, f[1] = 15, cljs$cst$193$recur;
         if (16 === e) throw e = f[8], e;
@@ -73587,13 +73597,13 @@ paradise.engine.fluxer.spaces.handle_space_remove_child = function(a2) {
             cljs$cst$236$error,
             "paradise.engine.fluxer.spaces",
             "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/spaces.cljs",
-            541,
+            558,
             11,
             cljs$cst$1917$p,
             cljs$cst$1828$auto,
             e,
             null,
-            11,
+            4,
             null,
             null,
             null
@@ -73622,7 +73632,7 @@ paradise.engine.fluxer.spaces.handle_space_remove_child = function(a2) {
           f[1] = 3;
           return cljs$cst$193$recur;
         }
-        if (2 === e) return n = f[10], f[4] = cljs.core.cons(5, f[4]), e = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2), l = cljs.core.str.cljs$core$IFn$_invoke$arity$1(c2), n = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(l)].join(""), n = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2026$delete, n), n = cljs.core.async.interop.p__GT_c(n), f[11] = e, f[10] = l, cljs.core.async.impl.ioc_helpers.take_BANG_(f, 6, n);
+        if (2 === e) return n = f[10], f[4] = cljs.core.cons(5, f[4]), e = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2), l = cljs.core.str.cljs$core$IFn$_invoke$arity$1(c2), n = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(l)].join(""), n = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2027$delete, n), n = cljs.core.async.interop.p__GT_c(n), f[11] = e, f[10] = l, cljs.core.async.impl.ioc_helpers.take_BANG_(f, 6, n);
         if (11 === e) return e = f[7], f[2] = e, f[1] = 12, cljs$cst$193$recur;
         if (9 === e) return e = f[2], cljs.core.truth_(e) ? f[1] = 10 : f[1] = 11, cljs$cst$193$recur;
         if (5 === e) return f[4] = cljs.core.rest(f[4]), f[5] = f[2], f[1] = 4, f[5] = null, cljs$cst$193$recur;
@@ -73711,13 +73721,13 @@ paradise.engine.fluxer.spaces.handle_save_space_layout = function(a2) {
             cljs$cst$1558$warn,
             "paradise.engine.fluxer.spaces",
             "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/spaces.cljs",
-            567,
+            584,
             11,
             cljs$cst$1917$p,
             cljs$cst$1828$auto,
             f,
             null,
-            12,
+            5,
             null,
             null,
             null
@@ -73745,14 +73755,14 @@ paradise.engine.fluxer.spaces.handle_save_space_layout = function(a2) {
         if (3 === f) return f = g[2], cljs.core.async.impl.ioc_helpers.return_chan(g, f);
         if (12 === f) return e = g[14], f = cljs.core.empty_QMARK_(e), g[2] = f, g[1] = 14, cljs$cst$193$recur;
         if (2 === f) return f = g[13], g[4] = cljs.core.cons(5, g[4]), f = cljs.core.deref(paradise.engine.fluxer.state._BANG_session), f = null == cljs$cst$250$token.cljs$core$IFn$_invoke$arity$1(f), g[13] = f, cljs.core.truth_(f) ? g[1] = 6 : g[1] = 7, cljs$cst$193$recur;
-        if (23 === f) return l = g[15], e = g[14], f = g[7], f = g[2], e = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2014$guild_folders, cljs$cst$2015$guild_positions], [l, e]), e = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2025$patch, "/users/@me/settings", e), l = /* @__PURE__ */ (function() {
+        if (23 === f) return l = g[15], e = g[14], f = g[7], f = g[2], e = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2014$guild_folders, cljs$cst$2015$guild_positions], [l, e]), e = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2026$patch, "/users/@me/settings", e), l = /* @__PURE__ */ (function() {
           return function(q) {
             taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(
               taoensso.timbre._STAR_config_STAR_,
               cljs$cst$1867$debug,
               "paradise.engine.fluxer.spaces",
               "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/spaces.cljs",
-              563,
+              580,
               37,
               cljs$cst$1917$p,
               cljs$cst$1828$auto,
@@ -73760,7 +73770,7 @@ paradise.engine.fluxer.spaces.handle_save_space_layout = function(a2) {
                 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, ["Fluxer space layout remote save fallback:", q], null);
               }, null),
               null,
-              13,
+              6,
               null,
               null,
               null
@@ -73853,7 +73863,7 @@ paradise.engine.fluxer.rooms.voice_channel_QMARK_ = function(a2) {
   return cljs.core.contains_QMARK_(new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 2, [13, null, 2, null], null), null), cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(a2));
 };
 paradise.engine.fluxer.rooms.forum_channel_QMARK_ = function(a2) {
-  return cljs.core.contains_QMARK_(new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 2, [15, null, 16, null], null), null), cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(a2)) || cljs.core.boolean$(cljs$cst$2027$is_forum.cljs$core$IFn$_invoke$arity$1(a2));
+  return cljs.core.contains_QMARK_(new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 2, [15, null, 16, null], null), null), cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(a2)) || cljs.core.boolean$(cljs$cst$2028$is_forum.cljs$core$IFn$_invoke$arity$1(a2));
 };
 paradise.engine.fluxer.rooms.index_thread_BANG_ = function(a2) {
   for (var b2 = [], c2 = arguments.length, d = 0; ; ) if (d < c2) b2.push(arguments[d]), d += 1;
@@ -73864,10 +73874,10 @@ paradise.engine.fluxer.rooms.index_thread_BANG_ = function(a2) {
 paradise.engine.fluxer.rooms.index_thread_BANG_.cljs$core$IFn$_invoke$arity$variadic = function(a2, b2) {
   b2 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(b2, 0, null);
   b2 = cljs.core.__destructure_map(b2);
-  var c2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2028$parent_id), d = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2001$guild_id), k = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2029$starter_id);
+  var c2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2029$parent_id), d = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2001$guild_id), k = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2030$starter_id);
   if (cljs.core.truth_(cljs.core.truth_(a2) ? cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(a2) : a2)) {
     var m = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(a2)), g = (function() {
-      var h = cljs.core.truth_(c2) ? c2 : cljs$cst$2023$parent_id.cljs$core$IFn$_invoke$arity$1(a2);
+      var h = cljs.core.truth_(c2) ? c2 : cljs$cst$2024$parent_id.cljs$core$IFn$_invoke$arity$1(a2);
       h = null == h ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(h);
       return null == h ? null : cljs.core.not_empty(h);
     })(), f = (function() {
@@ -73877,18 +73887,18 @@ paradise.engine.fluxer.rooms.index_thread_BANG_.cljs$core$IFn$_invoke$arity$vari
     })(), e = (function() {
       var h = (function() {
         if (cljs.core.truth_(k)) return k;
-        var l = cljs$cst$2030$starter_message_id.cljs$core$IFn$_invoke$arity$1(a2);
+        var l = cljs$cst$2031$starter_message_id.cljs$core$IFn$_invoke$arity$1(a2);
         if (cljs.core.truth_(l)) return l;
-        l = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2031$message_reference, cljs$cst$2032$message_id], null));
+        l = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2032$message_reference, cljs$cst$2033$message_id], null));
         return cljs.core.truth_(l) ? l : m;
       })();
       h = null == h ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(h);
       return null == h ? null : cljs.core.not_empty(h);
     })();
     b2 = (function() {
-      var h = cljs.core.truth_(g) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(a2, cljs$cst$2023$parent_id, g) : a2;
+      var h = cljs.core.truth_(g) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(a2, cljs$cst$2024$parent_id, g) : a2;
       h = cljs.core.truth_(f) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(h, cljs$cst$1989$guild_id, f) : h;
-      return cljs.core.truth_(e) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(h, cljs$cst$2030$starter_message_id, e) : h;
+      return cljs.core.truth_(e) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(h, cljs$cst$2031$starter_message_id, e) : h;
     })();
     cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$variadic(paradise.engine.fluxer.state._BANG_threads, cljs.core.update, m, cljs.core.merge, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(
       [b2],
@@ -73920,19 +73930,19 @@ paradise.engine.fluxer.rooms.channel_muted_QMARK_ = function(a2, b2) {
   var c2 = cljs.core.truth_(a2) ? a2 : paradise.engine.fluxer.rooms.dm_settings_key, d = cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_guild_settings), c2);
   c2 = cljs.core;
   var k = c2.boolean$;
-  a2 = cljs.core.truth_(a2) ? cljs$cst$2033$muted.cljs$core$IFn$_invoke$arity$1(d) : a2;
+  a2 = cljs.core.truth_(a2) ? cljs$cst$2034$muted.cljs$core$IFn$_invoke$arity$1(d) : a2;
   b2 = cljs.core.truth_(a2) ? a2 : cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(d, new cljs.core.PersistentVector(
     null,
     2,
     5,
     cljs.core.PersistentVector.EMPTY_NODE,
-    [cljs$cst$2034$channel_mutes, b2],
+    [cljs$cst$2035$channel_mutes, b2],
     null
   ));
   return k.call(c2, b2);
 };
 paradise.engine.fluxer.rooms.summarize_poll_result_embed = function(a2) {
-  var b2 = cljs.core.concat.cljs$core$IFn$_invoke$arity$2(cljs$cst$2035$embeds.cljs$core$IFn$_invoke$arity$1(a2), cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 4, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2036$message_snapshots, 0, cljs$cst$141$message, cljs$cst$2035$embeds], null))), c2 = (function() {
+  var b2 = cljs.core.concat.cljs$core$IFn$_invoke$arity$2(cljs$cst$2036$embeds.cljs$core$IFn$_invoke$arity$1(a2), cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 4, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2037$message_snapshots, 0, cljs$cst$141$message, cljs$cst$2036$embeds], null))), c2 = (function() {
     var k = cljs.core.some(function(m) {
       return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(m), "poll_result") ? m : null;
     }, b2);
@@ -73972,65 +73982,65 @@ paradise.engine.fluxer.rooms.summarize_message_body = function(a2) {
   if (cljs.core.truth_(b2)) return b2;
   b2 = cljs.core.seq(cljs$cst$256$attachments.cljs$core$IFn$_invoke$arity$1(a2)) ? (function() {
     var d = cljs.core.first(cljs$cst$256$attachments.cljs$core$IFn$_invoke$arity$1(a2)), k = cljs.core.str, m = k.cljs$core$IFn$_invoke$arity$1;
-    d = cljs$cst$2037$filename.cljs$core$IFn$_invoke$arity$1(d);
+    d = cljs$cst$2038$filename.cljs$core$IFn$_invoke$arity$1(d);
     d = cljs.core.truth_(d) ? d : "Attachment";
     return ["[", m.call(k, d), "]"].join("");
   })() : null;
   if (cljs.core.truth_(b2)) return b2;
-  b2 = cljs.core.seq(cljs$cst$2038$sticker_items.cljs$core$IFn$_invoke$arity$1(a2)) ? ["[", cljs.core.str.cljs$core$IFn$_invoke$arity$1((function() {
-    var d = cljs$cst$817$name.cljs$core$IFn$_invoke$arity$1(cljs.core.first(cljs$cst$2038$sticker_items.cljs$core$IFn$_invoke$arity$1(a2)));
+  b2 = cljs.core.seq(cljs$cst$2039$sticker_items.cljs$core$IFn$_invoke$arity$1(a2)) ? ["[", cljs.core.str.cljs$core$IFn$_invoke$arity$1((function() {
+    var d = cljs$cst$817$name.cljs$core$IFn$_invoke$arity$1(cljs.core.first(cljs$cst$2039$sticker_items.cljs$core$IFn$_invoke$arity$1(a2)));
     return cljs.core.truth_(d) ? d : "Sticker";
   })()), "]"].join("") : null;
   if (cljs.core.truth_(b2)) return b2;
-  b2 = cljs.core.seq(cljs$cst$2035$embeds.cljs$core$IFn$_invoke$arity$1(a2)) ? (function() {
-    var d = cljs$cst$302$title.cljs$core$IFn$_invoke$arity$1(cljs.core.first(cljs$cst$2035$embeds.cljs$core$IFn$_invoke$arity$1(a2)));
+  b2 = cljs.core.seq(cljs$cst$2036$embeds.cljs$core$IFn$_invoke$arity$1(a2)) ? (function() {
+    var d = cljs$cst$302$title.cljs$core$IFn$_invoke$arity$1(cljs.core.first(cljs$cst$2036$embeds.cljs$core$IFn$_invoke$arity$1(a2)));
     d = null == d ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(d);
     d = null == d ? null : clojure.string.trim(d);
     d = null == d ? null : cljs.core.not_empty(d);
     return cljs.core.truth_(d) ? d : "[Embed]";
   })() : null;
   if (cljs.core.truth_(b2)) return b2;
-  b2 = cljs.core.truth_(cljs$cst$2039$poll.cljs$core$IFn$_invoke$arity$1(a2)) ? ["Poll: ", cljs.core.str.cljs$core$IFn$_invoke$arity$1((function() {
-    var d = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2039$poll, cljs$cst$1237$question, cljs$cst$673$text], null));
+  b2 = cljs.core.truth_(cljs$cst$2040$poll.cljs$core$IFn$_invoke$arity$1(a2)) ? ["Poll: ", cljs.core.str.cljs$core$IFn$_invoke$arity$1((function() {
+    var d = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2040$poll, cljs$cst$1237$question, cljs$cst$673$text], null));
     return cljs.core.truth_(d) ? d : "";
   })())].join("") : null;
   return cljs.core.truth_(b2) ? b2 : "New message";
 };
 paradise.engine.fluxer.rooms.should_notify_message_QMARK_ = function(a2) {
-  var b2 = cljs.core.__destructure_map(a2), c2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2040$ch_id), d = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2001$guild_id), k = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2041$dm_QMARK_);
-  a2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2042$direct_mention_QMARK_);
-  var m = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2043$mention_everyone_QMARK_);
+  var b2 = cljs.core.__destructure_map(a2), c2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2041$ch_id), d = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2001$guild_id), k = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2042$dm_QMARK_);
+  a2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2043$direct_mention_QMARK_);
+  var m = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2044$mention_everyone_QMARK_);
   b2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(
     b2,
-    cljs$cst$2044$mention_roles_QMARK_
+    cljs$cst$2045$mention_roles_QMARK_
   );
   if (paradise.engine.fluxer.rooms.channel_muted_QMARK_(d, c2)) return false;
   if (cljs.core.truth_(k)) return true;
   var g = cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_guild_settings), d);
-  c2 = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(g, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2045$channel_overrides, c2], null));
-  k = cljs$cst$2046$message_notifications.cljs$core$IFn$_invoke$arity$1(c2);
+  c2 = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(g, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2046$channel_overrides, c2], null));
+  k = cljs$cst$2047$message_notifications.cljs$core$IFn$_invoke$arity$1(c2);
   var f = cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_guilds), d);
   d = (function() {
-    var e = cljs$cst$2046$message_notifications.cljs$core$IFn$_invoke$arity$1(g);
+    var e = cljs$cst$2047$message_notifications.cljs$core$IFn$_invoke$arity$1(g);
     if (cljs.core.truth_(e)) return e;
-    e = cljs$cst$2047$default_message_notifications.cljs$core$IFn$_invoke$arity$1(f);
+    e = cljs$cst$2048$default_message_notifications.cljs$core$IFn$_invoke$arity$1(f);
     if (cljs.core.truth_(e)) return e;
     e = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(f, new cljs.core.PersistentVector(
       null,
       2,
       5,
       cljs.core.PersistentVector.EMPTY_NODE,
-      [cljs$cst$2016$properties, cljs$cst$2047$default_message_notifications],
+      [cljs$cst$2016$properties, cljs$cst$2048$default_message_notifications],
       null
     ));
     return cljs.core.truth_(e) ? e : 0;
   })();
-  d = cljs.core.truth_(cljs$cst$2033$muted.cljs$core$IFn$_invoke$arity$1(c2)) ? cljs$cst$217$mute : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(k, 0) ? cljs$cst$610$all : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(k, 1) ? cljs$cst$906$mentions : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(k, 2) ? cljs$cst$217$mute : cljs.core.truth_(cljs$cst$2033$muted.cljs$core$IFn$_invoke$arity$1(g)) ? cljs$cst$217$mute : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(d, 2) ? cljs$cst$217$mute : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
+  d = cljs.core.truth_(cljs$cst$2034$muted.cljs$core$IFn$_invoke$arity$1(c2)) ? cljs$cst$217$mute : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(k, 0) ? cljs$cst$610$all : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(k, 1) ? cljs$cst$906$mentions : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(k, 2) ? cljs$cst$217$mute : cljs.core.truth_(cljs$cst$2034$muted.cljs$core$IFn$_invoke$arity$1(g)) ? cljs$cst$217$mute : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(d, 2) ? cljs$cst$217$mute : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
     d,
     0
   ) ? cljs$cst$610$all : cljs$cst$906$mentions;
-  m = cljs.core.truth_(m) ? cljs.core.not(cljs$cst$2048$suppress_everyone.cljs$core$IFn$_invoke$arity$1(g)) : m;
-  b2 = cljs.core.truth_(b2) ? cljs.core.not(cljs$cst$2049$suppress_roles.cljs$core$IFn$_invoke$arity$1(g)) : b2;
+  m = cljs.core.truth_(m) ? cljs.core.not(cljs$cst$2049$suppress_everyone.cljs$core$IFn$_invoke$arity$1(g)) : m;
+  b2 = cljs.core.truth_(b2) ? cljs.core.not(cljs$cst$2050$suppress_roles.cljs$core$IFn$_invoke$arity$1(g)) : b2;
   switch (d instanceof cljs.core.Keyword ? d.fqn : null) {
     case "all":
       return true;
@@ -74046,7 +74056,7 @@ paradise.engine.fluxer.rooms.ingest_guild_settings_BANG_ = function(a2) {
     k = null == k ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(k);
     k = null == k ? null : cljs.core.not_empty(k);
     return cljs.core.truth_(k) ? k : paradise.engine.fluxer.rooms.dm_settings_key;
-  })(), c2 = cljs$cst$2050$channel_overrides.cljs$core$IFn$_invoke$arity$1(a2);
+  })(), c2 = cljs$cst$2051$channel_overrides.cljs$core$IFn$_invoke$arity$1(a2);
   c2 = cljs.core.map_QMARK_(c2) ? cljs.core.into.cljs$core$IFn$_invoke$arity$3(cljs.core.PersistentArrayMap.EMPTY, cljs.core.keep.cljs$core$IFn$_invoke$arity$1(function(k) {
     var m = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(k, 0, null);
     k = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(k, 1, null);
@@ -74055,10 +74065,10 @@ paradise.engine.fluxer.rooms.ingest_guild_settings_BANG_ = function(a2) {
     m = null == m ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(m);
     m = null == m ? null : cljs.core.not_empty(m);
     return cljs.core.truth_(m) ? new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [m, new cljs.core.PersistentArrayMap(null, 2, [
-      cljs$cst$2033$muted,
-      cljs.core.boolean$(cljs$cst$2033$muted.cljs$core$IFn$_invoke$arity$1(k)),
-      cljs$cst$2046$message_notifications,
-      cljs$cst$2051$message_notifications.cljs$core$IFn$_invoke$arity$1(k)
+      cljs$cst$2034$muted,
+      cljs.core.boolean$(cljs$cst$2034$muted.cljs$core$IFn$_invoke$arity$1(k)),
+      cljs$cst$2047$message_notifications,
+      cljs$cst$2052$message_notifications.cljs$core$IFn$_invoke$arity$1(k)
     ], null)], null) : null;
   }), c2) : cljs.core.into.cljs$core$IFn$_invoke$arity$3(cljs.core.PersistentArrayMap.EMPTY, cljs.core.keep.cljs$core$IFn$_invoke$arity$1(function(k) {
     var m = cljs$cst$1990$channel_id.cljs$core$IFn$_invoke$arity$1(k);
@@ -74066,7 +74076,7 @@ paradise.engine.fluxer.rooms.ingest_guild_settings_BANG_ = function(a2) {
     return cljs.core.truth_(m) ? new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [m, new cljs.core.PersistentArrayMap(
       null,
       2,
-      [cljs$cst$2033$muted, cljs.core.boolean$(cljs$cst$2033$muted.cljs$core$IFn$_invoke$arity$1(k)), cljs$cst$2046$message_notifications, cljs$cst$2051$message_notifications.cljs$core$IFn$_invoke$arity$1(k)],
+      [cljs$cst$2034$muted, cljs.core.boolean$(cljs$cst$2034$muted.cljs$core$IFn$_invoke$arity$1(k)), cljs$cst$2047$message_notifications, cljs$cst$2052$message_notifications.cljs$core$IFn$_invoke$arity$1(k)],
       null
     )], null) : null;
   }), c2);
@@ -74078,24 +74088,24 @@ paradise.engine.fluxer.rooms.ingest_guild_settings_BANG_ = function(a2) {
       2,
       5,
       cljs.core.PersistentVector.EMPTY_NODE,
-      [m, cljs.core.boolean$(cljs$cst$2033$muted.cljs$core$IFn$_invoke$arity$1(k))],
+      [m, cljs.core.boolean$(cljs$cst$2034$muted.cljs$core$IFn$_invoke$arity$1(k))],
       null
     );
   }), c2);
   return cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.fluxer.state._BANG_guild_settings, cljs.core.assoc, b2, new cljs.core.PersistentArrayMap(null, 7, [
-    cljs$cst$2033$muted,
-    cljs.core.boolean$(cljs$cst$2033$muted.cljs$core$IFn$_invoke$arity$1(a2)),
-    cljs$cst$2046$message_notifications,
-    cljs$cst$2051$message_notifications.cljs$core$IFn$_invoke$arity$1(a2),
-    cljs$cst$2048$suppress_everyone,
-    cljs.core.boolean$(cljs$cst$2052$suppress_everyone.cljs$core$IFn$_invoke$arity$1(a2)),
-    cljs$cst$2049$suppress_roles,
-    cljs.core.boolean$(cljs$cst$2053$suppress_roles.cljs$core$IFn$_invoke$arity$1(a2)),
-    cljs$cst$2054$mobile_push,
-    cljs.core.contains_QMARK_(a2, cljs$cst$2055$mobile_push) ? cljs.core.boolean$(cljs$cst$2055$mobile_push.cljs$core$IFn$_invoke$arity$1(a2)) : true,
-    cljs$cst$2034$channel_mutes,
+    cljs$cst$2034$muted,
+    cljs.core.boolean$(cljs$cst$2034$muted.cljs$core$IFn$_invoke$arity$1(a2)),
+    cljs$cst$2047$message_notifications,
+    cljs$cst$2052$message_notifications.cljs$core$IFn$_invoke$arity$1(a2),
+    cljs$cst$2049$suppress_everyone,
+    cljs.core.boolean$(cljs$cst$2053$suppress_everyone.cljs$core$IFn$_invoke$arity$1(a2)),
+    cljs$cst$2050$suppress_roles,
+    cljs.core.boolean$(cljs$cst$2054$suppress_roles.cljs$core$IFn$_invoke$arity$1(a2)),
+    cljs$cst$2055$mobile_push,
+    cljs.core.contains_QMARK_(a2, cljs$cst$2056$mobile_push) ? cljs.core.boolean$(cljs$cst$2056$mobile_push.cljs$core$IFn$_invoke$arity$1(a2)) : true,
+    cljs$cst$2035$channel_mutes,
     d,
-    cljs$cst$2045$channel_overrides,
+    cljs$cst$2046$channel_overrides,
     c2
   ], null));
 };
@@ -74106,7 +74116,7 @@ paradise.engine.fluxer.rooms.blocked_or_ignored_user_QMARK_ = function(a2) {
       a2 = cljs.core;
       var c2 = a2.boolean$;
       var d = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(b2), 2);
-      b2 = d ? d : cljs$cst$2056$ignored_QMARK_.cljs$core$IFn$_invoke$arity$1(b2);
+      b2 = d ? d : cljs$cst$2057$ignored_QMARK_.cljs$core$IFn$_invoke$arity$1(b2);
       return c2.call(
         a2,
         b2
@@ -74127,13 +74137,13 @@ paradise.engine.fluxer.rooms.dm_peer_ids = function(a2) {
     cljs.core.keep.cljs$core$IFn$_invoke$arity$2(function(c2) {
       c2 = null == c2 ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(c2);
       return null == c2 ? null : cljs.core.not_empty(c2);
-    }, cljs.core.concat.cljs$core$IFn$_invoke$arity$2(cljs.core.map.cljs$core$IFn$_invoke$arity$2(cljs$cst$505$id, cljs$cst$2057$recipients.cljs$core$IFn$_invoke$arity$1(a2)), cljs$cst$2058$recipient_ids.cljs$core$IFn$_invoke$arity$1(a2)))
+    }, cljs.core.concat.cljs$core$IFn$_invoke$arity$2(cljs.core.map.cljs$core$IFn$_invoke$arity$2(cljs$cst$505$id, cljs$cst$2058$recipients.cljs$core$IFn$_invoke$arity$1(a2)), cljs$cst$2059$recipient_ids.cljs$core$IFn$_invoke$arity$1(a2)))
   ));
 };
 paradise.engine.fluxer.rooms.spam_dm_QMARK_ = function(a2) {
   if (cljs.core.contains_QMARK_(new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 2, [1, null, 3, null], null), null), cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(a2))) {
     var b2 = (function() {
-      var d = cljs$cst$2059$flags.cljs$core$IFn$_invoke$arity$1(a2);
+      var d = cljs$cst$2023$flags.cljs$core$IFn$_invoke$arity$1(a2);
       return cljs.core.truth_(d) ? d : 0;
     })() | 0, c2 = paradise.engine.fluxer.rooms.dm_peer_ids(a2);
     return cljs.core.boolean$((function() {
@@ -74146,7 +74156,7 @@ paradise.engine.fluxer.rooms.spam_dm_QMARK_ = function(a2) {
 paradise.engine.fluxer.rooms.message_request_dm_QMARK_ = function(a2) {
   if (cljs.core.contains_QMARK_(new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 2, [1, null, 3, null], null), null), cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(a2)) && cljs.core.not(paradise.engine.fluxer.rooms.spam_dm_QMARK_(a2))) {
     var b2 = (function() {
-      var c2 = cljs$cst$2059$flags.cljs$core$IFn$_invoke$arity$1(a2);
+      var c2 = cljs$cst$2023$flags.cljs$core$IFn$_invoke$arity$1(a2);
       return cljs.core.truth_(c2) ? c2 : 0;
     })() | 0;
     return cljs.core.boolean$((function() {
@@ -74157,11 +74167,11 @@ paradise.engine.fluxer.rooms.message_request_dm_QMARK_ = function(a2) {
   return null;
 };
 paradise.engine.fluxer.rooms.resolve_dm_recipients = function(a2) {
-  return cljs.core.seq(cljs$cst$2057$recipients.cljs$core$IFn$_invoke$arity$1(a2)) ? cljs$cst$2057$recipients.cljs$core$IFn$_invoke$arity$1(a2) : cljs.core.seq(cljs$cst$2058$recipient_ids.cljs$core$IFn$_invoke$arity$1(a2)) ? cljs.core.keep.cljs$core$IFn$_invoke$arity$2(function(b2) {
+  return cljs.core.seq(cljs$cst$2058$recipients.cljs$core$IFn$_invoke$arity$1(a2)) ? cljs$cst$2058$recipients.cljs$core$IFn$_invoke$arity$1(a2) : cljs.core.seq(cljs$cst$2059$recipient_ids.cljs$core$IFn$_invoke$arity$1(a2)) ? cljs.core.keep.cljs$core$IFn$_invoke$arity$2(function(b2) {
     b2 = cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2);
     var c2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_users), b2);
     return cljs.core.truth_(c2) ? new cljs.core.PersistentArrayMap(null, 4, [cljs$cst$505$id, b2, cljs$cst$1050$username, cljs$cst$1050$username.cljs$core$IFn$_invoke$arity$1(c2), cljs$cst$2062$global_name, cljs$cst$817$name.cljs$core$IFn$_invoke$arity$1(c2), cljs$cst$878$avatar, cljs$cst$878$avatar.cljs$core$IFn$_invoke$arity$1(c2)], null) : null;
-  }, cljs$cst$2058$recipient_ids.cljs$core$IFn$_invoke$arity$1(a2)) : cljs.core.PersistentVector.EMPTY;
+  }, cljs$cst$2059$recipient_ids.cljs$core$IFn$_invoke$arity$1(a2)) : cljs.core.PersistentVector.EMPTY;
 };
 paradise.engine.fluxer.rooms.build_group_recipient_avatars = function(a2, b2) {
   var c2 = cljs.core.mapv.cljs$core$IFn$_invoke$arity$2(function(d) {
@@ -74690,7 +74700,7 @@ paradise.engine.fluxer.rooms.ingest_relationship_BANG_ = function(a2) {
     return cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.fluxer.state._BANG_relationships, cljs.core.assoc, b2, new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$139$type, (function() {
       var d = cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(a2);
       return cljs.core.truth_(d) ? d : 0;
-    })() | 0, cljs$cst$2056$ignored_QMARK_, cljs.core.boolean$(cljs$cst$2085$user_ignored.cljs$core$IFn$_invoke$arity$1(a2))], null));
+    })() | 0, cljs$cst$2057$ignored_QMARK_, cljs.core.boolean$(cljs$cst$2085$user_ignored.cljs$core$IFn$_invoke$arity$1(a2))], null));
   }
   return null;
 };
@@ -74708,7 +74718,7 @@ paradise.engine.fluxer.rooms.remove_relationship_BANG_ = function(a2) {
 paradise.engine.fluxer.rooms.ingest_dm_channel_BANG_ = function(a2) {
   var b2 = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(a2)), c2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_dm_channels), b2);
   a2 = cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([c2, a2], 0));
-  c2 = cljs.core.seq(cljs$cst$2057$recipients.cljs$core$IFn$_invoke$arity$1(a2));
+  c2 = cljs.core.seq(cljs$cst$2058$recipients.cljs$core$IFn$_invoke$arity$1(a2));
   for (var d = null, k = 0, m = 0; ; ) if (m < k) {
     var g = d.cljs$core$IIndexed$_nth$arity$2(null, m);
     paradise.engine.fluxer.rooms.cache_user_BANG_(g);
@@ -74716,7 +74726,7 @@ paradise.engine.fluxer.rooms.ingest_dm_channel_BANG_ = function(a2) {
   } else if (c2 = cljs.core.seq(c2)) d = c2, cljs.core.chunked_seq_QMARK_(d) ? (c2 = cljs.core.chunk_first(d), m = cljs.core.chunk_rest(d), d = c2, k = cljs.core.count(c2), c2 = m) : (c2 = cljs.core.first(d), paradise.engine.fluxer.rooms.cache_user_BANG_(c2), c2 = cljs.core.next(d), d = null, k = 0), m = 0;
   else break;
   c2 = paradise.engine.fluxer.rooms.resolve_dm_recipients(a2);
-  a2 = cljs.core.empty_QMARK_(cljs$cst$2057$recipients.cljs$core$IFn$_invoke$arity$1(a2)) && cljs.core.seq(c2) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(a2, cljs$cst$2057$recipients, cljs.core.vec(c2)) : a2;
+  a2 = cljs.core.empty_QMARK_(cljs$cst$2058$recipients.cljs$core$IFn$_invoke$arity$1(a2)) && cljs.core.seq(c2) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(a2, cljs$cst$2058$recipients, cljs.core.vec(c2)) : a2;
   return cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.fluxer.state._BANG_dm_channels, cljs.core.assoc, b2, a2);
 };
 paradise.engine.fluxer.rooms.ingest_guild_BANG_ = function(a2) {
@@ -75194,7 +75204,7 @@ paradise.engine.fluxer.rooms.create_fluxer_channel_BANG_ = function(a2, b2, c2, 
     g
   ), function(f) {
     return promesa.core.then.cljs$core$IFn$_invoke$arity$2(paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$1980$post, ["/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(a2), "/channels"].join(""), cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(g, cljs$cst$139$type, 0)), function(e) {
-      return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(e, cljs$cst$2027$is_forum, true);
+      return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(e, cljs$cst$2028$is_forum, true);
     });
   }) : paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
     cljs$cst$1980$post,
@@ -76189,7 +76199,7 @@ paradise.engine.fluxer.rooms.handle_join_room = function(a2) {
           B = e[15];
           var bd = e[2], dd = /* @__PURE__ */ (function() {
             return function(rd) {
-              return cljs.core.update.cljs$core$IFn$_invoke$arity$3(cljs.core.assoc.cljs$core$IFn$_invoke$arity$variadic(rd, cljs$cst$2061$is_message_request, false, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs$cst$894$membership, "Joined"], 0)), cljs$cst$2059$flags, function(md) {
+              return cljs.core.update.cljs$core$IFn$_invoke$arity$3(cljs.core.assoc.cljs$core$IFn$_invoke$arity$variadic(rd, cljs$cst$2061$is_message_request, false, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs$cst$894$membership, "Joined"], 0)), cljs$cst$2023$flags, function(md) {
                 md = cljs.core.truth_(md) ? md : 0;
                 return (md | 0) & -4097;
               });
@@ -76423,7 +76433,7 @@ paradise.engine.fluxer.rooms.handle_leave_room = function(a2) {
           var p = [
             "/channels/",
             cljs.core.str.cljs$core$IFn$_invoke$arity$1(e)
-          ].join(""), q = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2026$delete, p), r = cljs.core.async.interop.p__GT_c(q);
+          ].join(""), q = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2027$delete, p), r = cljs.core.async.interop.p__GT_c(q);
           n = g;
           return cljs.core.async.impl.ioc_helpers.take_BANG_(n, 29, r);
         }
@@ -76600,7 +76610,7 @@ paradise.engine.fluxer.rooms.handle_leave_room = function(a2) {
         }
         if (6 === f) {
           e = g[7];
-          var wa = ["/users/@me/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(e)].join(""), Ia = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2026$delete, wa), Fa = cljs.core.async.interop.p__GT_c(Ia);
+          var wa = ["/users/@me/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(e)].join(""), Ia = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2027$delete, wa), Fa = cljs.core.async.interop.p__GT_c(Ia);
           n = g;
           return cljs.core.async.impl.ioc_helpers.take_BANG_(
             n,
@@ -76701,10 +76711,10 @@ paradise.engine.fluxer.rooms.handle_leave_room = function(a2) {
         }
         if (19 === f) {
           e = g[7];
-          var Da = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(e), "/recipients/@me"].join(""), ob = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2026$delete, Da), pb = /* @__PURE__ */ (function() {
+          var Da = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(e), "/recipients/@me"].join(""), ob = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2027$delete, Da), pb = /* @__PURE__ */ (function() {
             var Db = e;
             return function(Tb) {
-              return paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2026$delete, ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(Db)].join(""));
+              return paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2027$delete, ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(Db)].join(""));
             };
           })(), zb = promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(ob, pb), Ja = cljs.core.async.interop.p__GT_c(zb);
           n = g;
@@ -76805,7 +76815,7 @@ paradise.engine.fluxer.rooms.handle_leave_room = function(a2) {
         if (42 === f) {
           rb = g[22];
           var Ob = ["/users/@me/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(rb)].join(""), N = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(
-            cljs$cst$2026$delete,
+            cljs$cst$2027$delete,
             Ob
           ), ha = cljs.core.async.interop.p__GT_c(N);
           n = g;
@@ -76995,7 +77005,7 @@ paradise.engine.fluxer.rooms.handle_invite_user = function(a2) {
             2,
             5,
             cljs.core.PersistentVector.EMPTY_NODE,
-            [h, cljs$cst$2057$recipients],
+            [h, cljs$cst$2058$recipients],
             null
           ), Ga = /* @__PURE__ */ (function() {
             var $b = C, dc = ca;
@@ -77060,7 +77070,7 @@ paradise.engine.fluxer.rooms.handle_invite_user = function(a2) {
         }
         if (41 === e) {
           C = f[9];
-          var wa = f[2], Ia = cljs.core.deref(paradise.engine.fluxer.state._BANG_session), Fa = cljs$cst$1952$invite_base.cljs$core$IFn$_invoke$arity$1(Ia), nb = cljs$cst$710$code.cljs$core$IFn$_invoke$arity$1(wa), Ya = [cljs.core.str.cljs$core$IFn$_invoke$arity$1(Fa), "/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(nb)].join(""), Ma = [cljs$cst$2101$recipient_id, cljs$cst$2057$recipients], ta = new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [C], null), yb = cljs.core.PersistentHashMap.fromArrays(Ma, [C, ta]), wb = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$1980$post, "/users/@me/channels", yb), xb = cljs.core.async.interop.p__GT_c(wb);
+          var wa = f[2], Ia = cljs.core.deref(paradise.engine.fluxer.state._BANG_session), Fa = cljs$cst$1952$invite_base.cljs$core$IFn$_invoke$arity$1(Ia), nb = cljs$cst$710$code.cljs$core$IFn$_invoke$arity$1(wa), Ya = [cljs.core.str.cljs$core$IFn$_invoke$arity$1(Fa), "/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(nb)].join(""), Ma = [cljs$cst$2101$recipient_id, cljs$cst$2058$recipients], ta = new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [C], null), yb = cljs.core.PersistentHashMap.fromArrays(Ma, [C, ta]), wb = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$1980$post, "/users/@me/channels", yb), xb = cljs.core.async.interop.p__GT_c(wb);
           f[25] = Ya;
           r = f;
           return cljs.core.async.impl.ioc_helpers.take_BANG_(r, 42, xb);
@@ -77215,7 +77225,7 @@ paradise.engine.fluxer.rooms.handle_invite_user = function(a2) {
         if (9 === e) {
           fa = f[21];
           C = f[9];
-          var Wa = paradise.engine.fluxer.rooms.dm_peer_ids(fa), Aa = cljs.core.vec(Wa), za = cljs.core.conj.cljs$core$IFn$_invoke$arity$2(Aa, C), db = cljs.core.distinct.cljs$core$IFn$_invoke$arity$1(za), ba = cljs.core.vec(db), Ba = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2057$recipients], [ba]), pa = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$1980$post, "/users/@me/channels", Ba), Ka = cljs.core.async.interop.p__GT_c(pa);
+          var Wa = paradise.engine.fluxer.rooms.dm_peer_ids(fa), Aa = cljs.core.vec(Wa), za = cljs.core.conj.cljs$core$IFn$_invoke$arity$2(Aa, C), db = cljs.core.distinct.cljs$core$IFn$_invoke$arity$1(za), ba = cljs.core.vec(db), Ba = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2058$recipients], [ba]), pa = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$1980$post, "/users/@me/channels", Ba), Ka = cljs.core.async.interop.p__GT_c(pa);
           r = f;
           return cljs.core.async.impl.ioc_helpers.take_BANG_(r, 12, Ka);
         }
@@ -77871,7 +77881,7 @@ paradise.engine.fluxer.rooms.handle_update_room_config = function(a2) {
         }
         if (85 === p) {
           I = n[10];
-          var $a = n[2], Ga = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(I)].join(""), ra = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2025$patch, Ga, $a), Ha = cljs.core.async.interop.p__GT_c(ra);
+          var $a = n[2], Ga = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(I)].join(""), ra = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2026$patch, Ga, $a), Ha = cljs.core.async.interop.p__GT_c(ra);
           r = n;
           return cljs.core.async.impl.ioc_helpers.take_BANG_(r, 86, Ha);
         }
@@ -77965,7 +77975,7 @@ paradise.engine.fluxer.rooms.handle_update_room_config = function(a2) {
         if (32 === p) {
           I = n[10];
           var ya = n[2], ja = ["/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(I)].join(""), bb = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
-            cljs$cst$2025$patch,
+            cljs$cst$2026$patch,
             ja,
             ya
           ), tb = cljs.core.async.interop.p__GT_c(bb);
@@ -78107,7 +78117,7 @@ paradise.engine.fluxer.rooms.handle_update_room_config = function(a2) {
         if (51 === p) {
           I = n[10];
           var Eb = n[2], Nb = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(I)].join(""), Kb = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
-            cljs$cst$2025$patch,
+            cljs$cst$2026$patch,
             Nb,
             Eb
           ), jb = cljs.core.async.interop.p__GT_c(Kb);
@@ -78498,15 +78508,15 @@ paradise.engine.fluxer.rooms.handle_update_room_config = function(a2) {
 };
 paradise.engine.fluxer.rooms.fluxer_guild_effective_mode = function(a2) {
   var b2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_guild_settings), a2), c2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_guilds), a2), d = (function() {
-    var k = cljs$cst$2046$message_notifications.cljs$core$IFn$_invoke$arity$1(b2);
+    var k = cljs$cst$2047$message_notifications.cljs$core$IFn$_invoke$arity$1(b2);
     if (cljs.core.truth_(k)) return k;
-    k = cljs$cst$2047$default_message_notifications.cljs$core$IFn$_invoke$arity$1(c2);
+    k = cljs$cst$2048$default_message_notifications.cljs$core$IFn$_invoke$arity$1(c2);
     if (cljs.core.truth_(k)) return k;
-    k = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(c2, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2016$properties, cljs$cst$2047$default_message_notifications], null));
+    k = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(c2, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2016$properties, cljs$cst$2048$default_message_notifications], null));
     return cljs.core.truth_(k) ? k : 0;
   })();
   return cljs.core.truth_((function() {
-    var k = cljs$cst$2033$muted.cljs$core$IFn$_invoke$arity$1(b2);
+    var k = cljs$cst$2034$muted.cljs$core$IFn$_invoke$arity$1(b2);
     return cljs.core.truth_(k) ? k : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(d, 2);
   })()) ? cljs$cst$217$mute : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(d, 0) ? cljs$cst$610$all : cljs$cst$906$mentions;
 };
@@ -78522,17 +78532,17 @@ paradise.engine.fluxer.rooms.build_fluxer_notifications = function(a2) {
       null
     ), cljs$cst$880$is_space_QMARK_, true, cljs$cst$1091$can_edit_QMARK_, true, cljs$cst$1090$toggles, new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.PersistentArrayMap(null, 4, [
       cljs$cst$505$id,
-      cljs$cst$2048$suppress_everyone,
+      cljs$cst$2049$suppress_everyone,
       cljs$cst$786$label_key,
       cljs$cst$2145$room_settings_DOT_notifications_SLASH_suppress_everyone,
       cljs$cst$1075$desc_key,
       cljs$cst$2146$room_settings_DOT_notifications_SLASH_suppress_everyone_desc,
       cljs$cst$1074$value,
-      cljs.core.boolean$(cljs$cst$2048$suppress_everyone.cljs$core$IFn$_invoke$arity$1(b2))
-    ], null), new cljs.core.PersistentArrayMap(null, 4, [cljs$cst$505$id, cljs$cst$2049$suppress_roles, cljs$cst$786$label_key, cljs$cst$2147$room_settings_DOT_notifications_SLASH_suppress_roles, cljs$cst$1075$desc_key, cljs$cst$2148$room_settings_DOT_notifications_SLASH_suppress_roles_desc, cljs$cst$1074$value, cljs.core.boolean$(cljs$cst$2049$suppress_roles.cljs$core$IFn$_invoke$arity$1(b2))], null), new cljs.core.PersistentArrayMap(
+      cljs.core.boolean$(cljs$cst$2049$suppress_everyone.cljs$core$IFn$_invoke$arity$1(b2))
+    ], null), new cljs.core.PersistentArrayMap(null, 4, [cljs$cst$505$id, cljs$cst$2050$suppress_roles, cljs$cst$786$label_key, cljs$cst$2147$room_settings_DOT_notifications_SLASH_suppress_roles, cljs$cst$1075$desc_key, cljs$cst$2148$room_settings_DOT_notifications_SLASH_suppress_roles_desc, cljs$cst$1074$value, cljs.core.boolean$(cljs$cst$2050$suppress_roles.cljs$core$IFn$_invoke$arity$1(b2))], null), new cljs.core.PersistentArrayMap(
       null,
       4,
-      [cljs$cst$505$id, cljs$cst$2054$mobile_push, cljs$cst$786$label_key, cljs$cst$2149$room_settings_DOT_notifications_SLASH_mobile_push, cljs$cst$1075$desc_key, cljs$cst$2150$room_settings_DOT_notifications_SLASH_mobile_push_desc, cljs$cst$1074$value, cljs.core.contains_QMARK_(b2, cljs$cst$2054$mobile_push) ? cljs.core.boolean$(cljs$cst$2054$mobile_push.cljs$core$IFn$_invoke$arity$1(b2)) : true],
+      [cljs$cst$505$id, cljs$cst$2055$mobile_push, cljs$cst$786$label_key, cljs$cst$2149$room_settings_DOT_notifications_SLASH_mobile_push, cljs$cst$1075$desc_key, cljs$cst$2150$room_settings_DOT_notifications_SLASH_mobile_push_desc, cljs$cst$1074$value, cljs.core.contains_QMARK_(b2, cljs$cst$2055$mobile_push) ? cljs.core.boolean$(cljs$cst$2055$mobile_push.cljs$core$IFn$_invoke$arity$1(b2)) : true],
       null
     )], null)], null);
   }
@@ -78543,9 +78553,9 @@ paradise.engine.fluxer.rooms.build_fluxer_notifications = function(a2) {
     );
     b2 = cljs$cst$1989$guild_id.cljs$core$IFn$_invoke$arity$1(b2);
     b2 = null == b2 ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2);
-    a2 = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_guild_settings), new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [b2, cljs$cst$2045$channel_overrides, a2], null));
-    var c2 = cljs$cst$2046$message_notifications.cljs$core$IFn$_invoke$arity$1(a2);
-    a2 = cljs.core.truth_(cljs$cst$2033$muted.cljs$core$IFn$_invoke$arity$1(a2)) ? cljs$cst$217$mute : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(c2, 0) ? cljs$cst$610$all : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(c2, 1) ? cljs$cst$906$mentions : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(c2, 2) ? cljs$cst$217$mute : cljs$cst$201$default;
+    a2 = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_guild_settings), new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [b2, cljs$cst$2046$channel_overrides, a2], null));
+    var c2 = cljs$cst$2047$message_notifications.cljs$core$IFn$_invoke$arity$1(a2);
+    a2 = cljs.core.truth_(cljs$cst$2034$muted.cljs$core$IFn$_invoke$arity$1(a2)) ? cljs$cst$217$mute : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(c2, 0) ? cljs$cst$610$all : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(c2, 1) ? cljs$cst$906$mentions : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(c2, 2) ? cljs$cst$217$mute : cljs$cst$201$default;
     return new cljs.core.PersistentArrayMap(null, 6, [cljs$cst$1088$supported_QMARK_, true, cljs$cst$292$mode, a2, cljs$cst$1089$default_mode, cljs.core.truth_(b2) ? paradise.engine.fluxer.rooms.fluxer_guild_effective_mode(b2) : null, cljs$cst$765$modes, new cljs.core.PersistentVector(
       null,
       4,
@@ -78557,9 +78567,9 @@ paradise.engine.fluxer.rooms.build_fluxer_notifications = function(a2) {
   }
   return cljs.core.contains_QMARK_(cljs.core.deref(paradise.engine.fluxer.state._BANG_dm_channels), a2) ? (a2 = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_guild_settings), new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [
     paradise.engine.fluxer.rooms.dm_settings_key,
-    cljs$cst$2045$channel_overrides,
+    cljs$cst$2046$channel_overrides,
     a2
-  ], null)), new cljs.core.PersistentArrayMap(null, 5, [cljs$cst$1088$supported_QMARK_, true, cljs$cst$292$mode, cljs.core.truth_(cljs$cst$2033$muted.cljs$core$IFn$_invoke$arity$1(a2)) ? cljs$cst$217$mute : cljs$cst$610$all, cljs$cst$765$modes, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$610$all, cljs$cst$217$mute], null), cljs$cst$880$is_space_QMARK_, false, cljs$cst$1091$can_edit_QMARK_, true], null)) : null;
+  ], null)), new cljs.core.PersistentArrayMap(null, 5, [cljs$cst$1088$supported_QMARK_, true, cljs$cst$292$mode, cljs.core.truth_(cljs$cst$2034$muted.cljs$core$IFn$_invoke$arity$1(a2)) ? cljs$cst$217$mute : cljs$cst$610$all, cljs$cst$765$modes, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$610$all, cljs$cst$217$mute], null), cljs$cst$880$is_space_QMARK_, false, cljs$cst$1091$can_edit_QMARK_, true], null)) : null;
 };
 paradise.engine.fluxer.rooms.handle_fetch_room_notifications = function(a2) {
   a2 = cljs.core.__destructure_map(a2);
@@ -78676,7 +78686,7 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
           return cljs$cst$193$recur;
         }
         if (20 === h) {
-          var F = e[13], H = e[14], J = cljs$cst$2048$suppress_everyone.cljs$core$IFn$_invoke$arity$1(F), P = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(H, cljs$cst$2052$suppress_everyone, J), G = t = e;
+          var F = e[13], H = e[14], J = cljs$cst$2049$suppress_everyone.cljs$core$IFn$_invoke$arity$1(F), P = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(H, cljs$cst$2053$suppress_everyone, J), G = t = e;
           G[2] = P;
           G[1] = 22;
           return cljs$cst$193$recur;
@@ -78721,7 +78731,7 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
           var Y = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
             U,
             cljs$cst$217$mute
-          ), ca = [cljs$cst$2050$channel_overrides], ua = [l], va = [cljs.core.PersistentHashMap.fromArrays([cljs$cst$2033$muted], [Y])], qa = [cljs.core.PersistentHashMap.fromArrays(ua, va)], fa = cljs.core.PersistentHashMap.fromArrays(ca, qa), $a = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2025$patch, "/users/@me/guilds/@me/settings", fa), Ga = /* @__PURE__ */ (function() {
+          ), ca = [cljs$cst$2051$channel_overrides], ua = [l], va = [cljs.core.PersistentHashMap.fromArrays([cljs$cst$2034$muted], [Y])], qa = [cljs.core.PersistentHashMap.fromArrays(ua, va)], fa = cljs.core.PersistentHashMap.fromArrays(ca, qa), $a = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2026$patch, "/users/@me/guilds/@me/settings", fa), Ga = /* @__PURE__ */ (function() {
             return function(ec) {
               taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(
                 taoensso.timbre._STAR_config_STAR_,
@@ -78736,7 +78746,7 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
                   return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, ["Fluxer DM notification PATCH fallback:", ec], null);
                 }, null),
                 null,
-                14,
+                7,
                 null,
                 null,
                 null
@@ -78802,9 +78812,9 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
         if (15 === h) {
           var Fa = e[26], nb = e[27], Ya = cljs.core.assoc.cljs$core$IFn$_invoke$arity$variadic(
             Fa,
-            cljs$cst$2033$muted,
+            cljs$cst$2034$muted,
             nb,
-            cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs$cst$2051$message_notifications, e[2]], 0)
+            cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs$cst$2052$message_notifications, e[2]], 0)
           ), Ma = t = e;
           Ma[2] = Ya;
           Ma[1] = 14;
@@ -78815,7 +78825,7 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
           l = e[7];
           var wb = e[30];
           wa = e[25];
-          var xb = cljs.core.PersistentHashMap.fromArrays(yb, [ta, e[2]]), Cb = [cljs$cst$2050$channel_overrides], Na = [cljs.core.PersistentHashMap.fromArrays([l], [xb])], Qa = cljs.core.PersistentHashMap.fromArrays(Cb, Na);
+          var xb = cljs.core.PersistentHashMap.fromArrays(yb, [ta, e[2]]), Cb = [cljs$cst$2051$channel_overrides], Na = [cljs.core.PersistentHashMap.fromArrays([l], [xb])], Qa = cljs.core.PersistentHashMap.fromArrays(Cb, Na);
           e[30] = xb;
           e[31] = Qa;
           t = e;
@@ -78871,7 +78881,7 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
           wa = e[25];
           var bb = e[33];
           wb = e[30];
-          var tb = ["/users/@me/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(e[2]), "/settings"].join(""), oa = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2025$patch, tb, Qa), Ca = /* @__PURE__ */ (function() {
+          var tb = ["/users/@me/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(e[2]), "/settings"].join(""), oa = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2026$patch, tb, Qa), Ca = /* @__PURE__ */ (function() {
             return function(ec) {
               taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(
                 taoensso.timbre._STAR_config_STAR_,
@@ -78886,7 +78896,7 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
                   return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, ["Fluxer channel notification PATCH fallback:", ec], null);
                 }, null),
                 null,
-                15,
+                8,
                 null,
                 null,
                 null
@@ -78911,7 +78921,7 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
         if (22 === h) {
           F = e[13];
           la = e[2];
-          var Da = cljs.core.contains_QMARK_(F, cljs$cst$2049$suppress_roles);
+          var Da = cljs.core.contains_QMARK_(F, cljs$cst$2050$suppress_roles);
           e[22] = la;
           t = e;
           t[1] = Da ? 23 : 24;
@@ -78974,7 +78984,7 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
           var mb = e[36];
           U = e[19];
           F = e[13];
-          var Za = e[2], ka = ["/users/@me/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(l), "/settings"].join(""), hb = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2025$patch, ka, Za), Wa = /* @__PURE__ */ (function() {
+          var Za = e[2], ka = ["/users/@me/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(l), "/settings"].join(""), hb = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2026$patch, ka, Za), Wa = /* @__PURE__ */ (function() {
             return function(ec) {
               taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(
                 taoensso.timbre._STAR_config_STAR_,
@@ -78989,7 +78999,7 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
                   return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, ["Fluxer guild notification PATCH fallback:", ec], null);
                 }, null),
                 null,
-                16,
+                9,
                 null,
                 null,
                 null
@@ -79015,10 +79025,10 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
             return function(Tc) {
               var tc = cljs.core, kd = tc.assoc_in, Rc = cljs.core, Vc = Rc.assoc_in;
               Tc = cljs.core.truth_(Tc) ? Tc : cljs.core.PersistentArrayMap.EMPTY;
-              return kd.call(tc, Vc.call(Rc, Tc, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2034$channel_mutes, ec], null), cljs.core.boolean$(cljs$cst$2033$muted.cljs$core$IFn$_invoke$arity$1(wc))), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [
-                cljs$cst$2045$channel_overrides,
+              return kd.call(tc, Vc.call(Rc, Tc, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2035$channel_mutes, ec], null), cljs.core.boolean$(cljs$cst$2034$muted.cljs$core$IFn$_invoke$arity$1(wc))), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [
+                cljs$cst$2046$channel_overrides,
                 ec
-              ], null), new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$2033$muted, cljs.core.boolean$(cljs$cst$2033$muted.cljs$core$IFn$_invoke$arity$1(wc)), cljs$cst$2046$message_notifications, cljs$cst$2051$message_notifications.cljs$core$IFn$_invoke$arity$1(wc)], null));
+              ], null), new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$2034$muted, cljs.core.boolean$(cljs$cst$2034$muted.cljs$core$IFn$_invoke$arity$1(wc)), cljs$cst$2047$message_notifications, cljs$cst$2052$message_notifications.cljs$core$IFn$_invoke$arity$1(wc)], null));
             };
           })(), ba = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.fluxer.state._BANG_guild_settings, cljs.core.update, bb, db), Ba = t = e;
           Ba[2] = ba;
@@ -79034,7 +79044,7 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
         if (25 === h) {
           F = e[13];
           T = e[2];
-          var Ka = cljs.core.contains_QMARK_(F, cljs$cst$2054$mobile_push);
+          var Ka = cljs.core.contains_QMARK_(F, cljs$cst$2055$mobile_push);
           e[18] = T;
           t = e;
           t[1] = Ka ? 26 : 27;
@@ -79101,7 +79111,7 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
         if (23 === h) {
           F = e[13];
           la = e[22];
-          var ha = cljs$cst$2049$suppress_roles.cljs$core$IFn$_invoke$arity$1(F), Ab = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(la, cljs$cst$2053$suppress_roles, ha), Fb = t = e;
+          var ha = cljs$cst$2050$suppress_roles.cljs$core$IFn$_invoke$arity$1(F), Ab = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(la, cljs$cst$2054$suppress_roles, ha), Fb = t = e;
           Fb[2] = Ab;
           Fb[1] = 25;
           return cljs$cst$193$recur;
@@ -79109,7 +79119,7 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
         if (47 === h) {
           U = e[19];
           bb = e[2];
-          yb = [cljs$cst$2033$muted, cljs$cst$2051$message_notifications];
+          yb = [cljs$cst$2034$muted, cljs$cst$2052$message_notifications];
           ta = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(U, cljs$cst$217$mute);
           e[33] = bb;
           e[29] = yb;
@@ -79192,7 +79202,7 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
         if (14 === h) {
           F = e[13];
           H = e[2];
-          var bc = cljs.core.contains_QMARK_(F, cljs$cst$2048$suppress_everyone);
+          var bc = cljs.core.contains_QMARK_(F, cljs$cst$2049$suppress_everyone);
           e[14] = H;
           t = e;
           t[1] = bc ? 20 : 21;
@@ -79225,7 +79235,7 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
         if (26 === h) {
           F = e[13];
           T = e[18];
-          var ic = cljs$cst$2054$mobile_push.cljs$core$IFn$_invoke$arity$1(F), pc = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(T, cljs$cst$2055$mobile_push, ic), cc = t = e;
+          var ic = cljs$cst$2055$mobile_push.cljs$core$IFn$_invoke$arity$1(F), pc = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(T, cljs$cst$2056$mobile_push, ic), cc = t = e;
           cc[2] = pc;
           cc[1] = 28;
           return cljs$cst$193$recur;
@@ -79326,10 +79336,10 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
             return function(Tc) {
               var tc = cljs.core, kd = tc.assoc_in, Rc = cljs.core, Vc = Rc.assoc_in;
               Tc = cljs.core.truth_(Tc) ? Tc : cljs.core.PersistentArrayMap.EMPTY;
-              return kd.call(tc, Vc.call(Rc, Tc, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2034$channel_mutes, ec], null), wc), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2045$channel_overrides, ec], null), new cljs.core.PersistentArrayMap(
+              return kd.call(tc, Vc.call(Rc, Tc, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2035$channel_mutes, ec], null), wc), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2046$channel_overrides, ec], null), new cljs.core.PersistentArrayMap(
                 null,
                 1,
-                [cljs$cst$2033$muted, wc],
+                [cljs$cst$2034$muted, wc],
                 null
               ));
             };
@@ -79350,13 +79360,13 @@ paradise.engine.fluxer.rooms.handle_update_room_notifications = function(a2) {
               tc = cljs.core.truth_(tc) ? tc : cljs.core.PersistentArrayMap.EMPTY;
               tc = cljs.core.truth_(ec) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$variadic(
                 tc,
-                cljs$cst$2033$muted,
+                cljs$cst$2034$muted,
                 cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(ec, cljs$cst$217$mute),
-                cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs$cst$2046$message_notifications, cljs$cst$2051$message_notifications.cljs$core$IFn$_invoke$arity$1(Tc)], 0)
+                cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs$cst$2047$message_notifications, cljs$cst$2052$message_notifications.cljs$core$IFn$_invoke$arity$1(Tc)], 0)
               ) : tc;
-              tc = cljs.core.contains_QMARK_(wc, cljs$cst$2048$suppress_everyone) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(tc, cljs$cst$2048$suppress_everyone, cljs$cst$2048$suppress_everyone.cljs$core$IFn$_invoke$arity$1(wc)) : tc;
-              tc = cljs.core.contains_QMARK_(wc, cljs$cst$2049$suppress_roles) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(tc, cljs$cst$2049$suppress_roles, cljs$cst$2049$suppress_roles.cljs$core$IFn$_invoke$arity$1(wc)) : tc;
-              return cljs.core.contains_QMARK_(wc, cljs$cst$2054$mobile_push) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(tc, cljs$cst$2054$mobile_push, cljs$cst$2054$mobile_push.cljs$core$IFn$_invoke$arity$1(wc)) : tc;
+              tc = cljs.core.contains_QMARK_(wc, cljs$cst$2049$suppress_everyone) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(tc, cljs$cst$2049$suppress_everyone, cljs$cst$2049$suppress_everyone.cljs$core$IFn$_invoke$arity$1(wc)) : tc;
+              tc = cljs.core.contains_QMARK_(wc, cljs$cst$2050$suppress_roles) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(tc, cljs$cst$2050$suppress_roles, cljs$cst$2050$suppress_roles.cljs$core$IFn$_invoke$arity$1(wc)) : tc;
+              return cljs.core.contains_QMARK_(wc, cljs$cst$2055$mobile_push) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(tc, cljs$cst$2055$mobile_push, cljs$cst$2055$mobile_push.cljs$core$IFn$_invoke$arity$1(wc)) : tc;
             };
           })(), Sc = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.fluxer.state._BANG_guild_settings, cljs.core.update, l, dd), ed = t = e;
           ed[2] = Sc;
@@ -79596,7 +79606,7 @@ paradise.engine.fluxer.rooms.handle_get_creation_options = function(a2) {
   ], null)], null);
 };
 paradise.engine.fluxer.rooms.handle_get_room_options = function(a2) {
-  var b2 = cljs.core.__destructure_map(a2), c2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$974$room_id), d = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2028$parent_id), k = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$880$is_space_QMARK_), m = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$921$is_dm_QMARK_), g = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$1621$context), f = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$894$membership);
+  var b2 = cljs.core.__destructure_map(a2), c2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$974$room_id), d = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2029$parent_id), k = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$880$is_space_QMARK_), m = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$921$is_dm_QMARK_), g = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$1621$context), f = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$894$membership);
   a2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$941$is_forum_QMARK_);
   var e = cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$2151$native_forum_QMARK_);
   b2 = cljs.core.str.cljs$core$IFn$_invoke$arity$1(c2);
@@ -80018,8 +80028,8 @@ paradise.engine.fluxer.timeline.unwrap_fluxer_poll = function(a2) {
   })()), k, cljs.core.reduce.cljs$core$IFn$_invoke$arity$3(cljs.core._PLUS_, 0, cljs.core.vals(k)), cljs$cst$2221$disclosed, c2, b2]);
 };
 paradise.engine.fluxer.timeline.poll_result_embed = function(a2) {
-  var b2 = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 4, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2036$message_snapshots, 0, cljs$cst$141$message, cljs$cst$2035$embeds], null));
-  b2 = cljs.core.concat.cljs$core$IFn$_invoke$arity$2(cljs$cst$2035$embeds.cljs$core$IFn$_invoke$arity$1(a2), b2);
+  var b2 = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 4, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2037$message_snapshots, 0, cljs$cst$141$message, cljs$cst$2036$embeds], null));
+  b2 = cljs.core.concat.cljs$core$IFn$_invoke$arity$2(cljs$cst$2036$embeds.cljs$core$IFn$_invoke$arity$1(a2), b2);
   var c2 = cljs.core.some(function(d) {
     return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
       cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(d),
@@ -80047,7 +80057,7 @@ paradise.engine.fluxer.timeline.unwrap_fluxer_poll_result = function(a2, b2) {
       }
       return null;
     }), cljs$cst$763$fields.cljs$core$IFn$_invoke$arity$1(c2)), k = (function() {
-      var v = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2031$message_reference, cljs$cst$2032$message_id], null));
+      var v = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2032$message_reference, cljs$cst$2033$message_id], null));
       v = null == v ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(v);
       v = null == v ? null : cljs.core.not_empty(v);
       if (cljs.core.truth_(v)) return v;
@@ -80060,9 +80070,9 @@ paradise.engine.fluxer.timeline.unwrap_fluxer_poll_result = function(a2, b2) {
       var y = cljs.core.truth_(b2) ? k : b2;
       v = t.call(v, y) ? cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(
         cljs.core.deref(paradise.engine.fluxer.state._BANG_raw_messages),
-        new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2), k, cljs$cst$2039$poll], null)
+        new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.core.str.cljs$core$IFn$_invoke$arity$1(b2), k, cljs$cst$2040$poll], null)
       ) : null;
-      return cljs.core.truth_(v) ? v : cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2222$referenced_message, cljs$cst$2039$poll], null));
+      return cljs.core.truth_(v) ? v : cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2222$referenced_message, cljs$cst$2040$poll], null));
     })();
     var m = cljs.core.truth_(c2) ? paradise.engine.fluxer.timeline.unwrap_fluxer_poll(c2) : null;
     c2 = (function() {
@@ -80135,7 +80145,7 @@ paradise.engine.fluxer.timeline.infer_attachment_tag = function(a2, b2) {
     var k = cljs$cst$2229$content_type.cljs$core$IFn$_invoke$arity$1(a2);
     return cljs.core.truth_(k) ? k : "";
   })())), d = clojure.string.lower_case(cljs.core.str.cljs$core$IFn$_invoke$arity$1((function() {
-    var k = cljs$cst$2037$filename.cljs$core$IFn$_invoke$arity$1(a2);
+    var k = cljs$cst$2038$filename.cljs$core$IFn$_invoke$arity$1(a2);
     if (cljs.core.truth_(k)) return k;
     k = cljs$cst$283$url.cljs$core$IFn$_invoke$arity$1(a2);
     if (cljs.core.truth_(k)) return k;
@@ -80188,9 +80198,9 @@ paradise.engine.fluxer.timeline.attachment__GT_message_inner = function(a2, b2, 
     var q = new cljs.core.PersistentArrayMap(null, 7, [cljs$cst$78$tag, p, cljs$cst$1007$source, m, cljs$cst$1959$source_map, new cljs.core.PersistentArrayMap(
       null,
       2,
-      [cljs$cst$283$url, m, cljs$cst$2037$filename, cljs$cst$2037$filename.cljs$core$IFn$_invoke$arity$1(a2)],
+      [cljs$cst$283$url, m, cljs$cst$2038$filename, cljs$cst$2038$filename.cljs$core$IFn$_invoke$arity$1(a2)],
       null
-    ), cljs$cst$2037$filename, cljs$cst$2037$filename.cljs$core$IFn$_invoke$arity$1(a2), cljs$cst$2243$caption, cljs.core.not_empty(b2), cljs$cst$1148$html, c2, cljs$cst$1868$info, n], null);
+    ), cljs$cst$2038$filename, cljs$cst$2038$filename.cljs$core$IFn$_invoke$arity$1(a2), cljs$cst$2243$caption, cljs.core.not_empty(b2), cljs$cst$1148$html, c2, cljs$cst$1868$info, n], null);
     q = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(p, "Audio") ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(q, cljs$cst$2244$is_voice_QMARK_, l) : q;
     return cljs.core.seq(h) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(q, cljs$cst$2238$waveform, h) : q;
   })()], null);
@@ -80222,7 +80232,7 @@ paradise.engine.fluxer.timeline.attachment__GT_gallery_entry = function(a2, b2, 
     cljs$cst$1007$source,
     cljs$cst$2250$display_uri,
     cljs$cst$983$ts,
-    cljs$cst$2037$filename,
+    cljs$cst$2038$filename,
     cljs$cst$1868$info,
     cljs$cst$1959$source_map,
     cljs$cst$974$room_id,
@@ -80238,14 +80248,14 @@ paradise.engine.fluxer.timeline.attachment__GT_gallery_entry = function(a2, b2, 
     cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(g, 4) && 5 < m ? m - 5 : 0,
     cljs.core.boolean$(d),
     l,
-    cljs.core.truth_(p) ? new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$283$url, p, cljs$cst$2037$filename, cljs$cst$2037$filename.cljs$core$IFn$_invoke$arity$1(f)], null) : null,
+    cljs.core.truth_(p) ? new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$283$url, p, cljs$cst$2038$filename, cljs$cst$2038$filename.cljs$core$IFn$_invoke$arity$1(f)], null) : null,
     n,
     h,
     p,
     c2,
-    cljs$cst$2037$filename.cljs$core$IFn$_invoke$arity$1(f),
+    cljs$cst$2038$filename.cljs$core$IFn$_invoke$arity$1(f),
     u,
-    new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$283$url, h, cljs$cst$2037$filename, cljs$cst$2037$filename.cljs$core$IFn$_invoke$arity$1(f)], null),
+    new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$283$url, h, cljs$cst$2038$filename, cljs$cst$2038$filename.cljs$core$IFn$_invoke$arity$1(f)], null),
     a2,
     l,
     g,
@@ -80311,7 +80321,7 @@ paradise.engine.fluxer.timeline.extract_embed_gallery_images = function(a2) {
       cljs$cst$2231$height.cljs$core$IFn$_invoke$arity$1(c2),
       cljs$cst$2229$content_type,
       "image/png",
-      cljs$cst$2037$filename,
+      cljs$cst$2038$filename,
       (function() {
         var k = cljs$cst$302$title.cljs$core$IFn$_invoke$arity$1(b2);
         return cljs.core.truth_(k) ? k : "image";
@@ -80379,8 +80389,8 @@ paradise.engine.fluxer.timeline.wrap_item = function(a2) {
   })(), e = paradise.engine.fluxer.timeline.parse_iso_ms(cljs$cst$2259$timestamp.cljs$core$IFn$_invoke$arity$1(a2)), h = null != cljs$cst$2260$edited_timestamp.cljs$core$IFn$_invoke$arity$1(a2), l = cljs.core.truth_(b2) ? cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
     m,
     b2
-  ) : b2, n = cljs$cst$256$attachments.cljs$core$IFn$_invoke$arity$1(a2), p = cljs.core.empty_QMARK_(n) ? paradise.engine.fluxer.timeline.extract_embed_gallery_images(cljs$cst$2035$embeds.cljs$core$IFn$_invoke$arity$1(a2)) : null, q = (function() {
-    var z = cljs$cst$2038$sticker_items.cljs$core$IFn$_invoke$arity$1(a2);
+  ) : b2, n = cljs$cst$256$attachments.cljs$core$IFn$_invoke$arity$1(a2), p = cljs.core.empty_QMARK_(n) ? paradise.engine.fluxer.timeline.extract_embed_gallery_images(cljs$cst$2036$embeds.cljs$core$IFn$_invoke$arity$1(a2)) : null, q = (function() {
+    var z = cljs$cst$2039$sticker_items.cljs$core$IFn$_invoke$arity$1(a2);
     return cljs.core.truth_(z) ? z : cljs$cst$1448$stickers.cljs$core$IFn$_invoke$arity$1(a2);
   })(), r = (function() {
     var z = cljs$cst$992$content.cljs$core$IFn$_invoke$arity$1(a2);
@@ -80389,7 +80399,7 @@ paradise.engine.fluxer.timeline.wrap_item = function(a2) {
     cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(a2),
     4
   ) ? paradise.engine.fluxer.timeline.synthesize_system_text(a2) : clojure.string.blank_QMARK_(r) ? (function() {
-    var z = paradise.engine.fluxer.timeline.synthesize_embed_text(cljs$cst$2035$embeds.cljs$core$IFn$_invoke$arity$1(a2));
+    var z = paradise.engine.fluxer.timeline.synthesize_embed_text(cljs$cst$2036$embeds.cljs$core$IFn$_invoke$arity$1(a2));
     if (cljs.core.truth_(z)) return z;
     z = paradise.engine.fluxer.timeline.synthesize_system_text(a2);
     return cljs.core.truth_(z) ? z : "";
@@ -80404,11 +80414,11 @@ paradise.engine.fluxer.timeline.wrap_item = function(a2) {
     var z = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2222$referenced_message, cljs$cst$505$id], null));
     z = null == z ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(z);
     if (cljs.core.truth_(z)) return z;
-    z = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2031$message_reference, cljs$cst$2032$message_id], null));
+    z = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2032$message_reference, cljs$cst$2033$message_id], null));
     return null == z ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(z);
   })();
-  var y = cljs$cst$2039$poll.cljs$core$IFn$_invoke$arity$1(a2), A = cljs.core.truth_(y) ? null : paradise.engine.fluxer.timeline.unwrap_fluxer_poll_result(a2, d), x = 0 != (((function() {
-    var z = cljs$cst$2059$flags.cljs$core$IFn$_invoke$arity$1(a2);
+  var y = cljs$cst$2040$poll.cljs$core$IFn$_invoke$arity$1(a2), A = cljs.core.truth_(y) ? null : paradise.engine.fluxer.timeline.unwrap_fluxer_poll_result(a2, d), x = 0 != (((function() {
+    var z = cljs$cst$2023$flags.cljs$core$IFn$_invoke$arity$1(a2);
     return cljs.core.truth_(z) ? z : 0;
   })() | 0) & 8192), C = cljs.core.truth_(y) ? "Poll" : cljs.core.truth_(A) ? "PollResult" : cljs.core.seq(q) ? "Sticker" : "Message";
   n = cljs.core.truth_(y) ? paradise.engine.fluxer.timeline.unwrap_fluxer_poll(y) : cljs.core.truth_(A) ? A : cljs.core.seq(q) ? (function() {
@@ -80435,13 +80445,13 @@ paradise.engine.fluxer.timeline.wrap_item = function(a2) {
   })();
   (function() {
     var z = cljs$cst$246$thread.cljs$core$IFn$_invoke$arity$1(a2);
-    return cljs.core.truth_(z) ? cljs.core.truth_(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(z)) ? paradise.engine.fluxer.rooms.index_thread_BANG_.cljs$core$IFn$_invoke$arity$variadic(z, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentArrayMap(null, 3, [cljs$cst$2028$parent_id, d, cljs$cst$2001$guild_id, I, cljs$cst$2029$starter_id, c2], null)], 0)) : null : null;
+    return cljs.core.truth_(z) ? cljs.core.truth_(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(z)) ? paradise.engine.fluxer.rooms.index_thread_BANG_.cljs$core$IFn$_invoke$arity$variadic(z, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentArrayMap(null, 3, [cljs$cst$2029$parent_id, d, cljs$cst$2001$guild_id, I, cljs$cst$2030$starter_id, c2], null)], 0)) : null : null;
   })();
   var w = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
     cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(a2),
     18
   ) ? (function() {
-    var z = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2031$message_reference, cljs$cst$1990$channel_id], null));
+    var z = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(a2, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2032$message_reference, cljs$cst$1990$channel_id], null));
     z = null == z ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(z);
     return null == z ? null : cljs.core.not_empty(z);
   })() : null, B = (function() {
@@ -80497,7 +80507,7 @@ paradise.engine.fluxer.timeline.wrap_item = function(a2) {
         return H;
       })(),
       (function() {
-        var H = cljs$cst$2030$starter_message_id.cljs$core$IFn$_invoke$arity$1(B);
+        var H = cljs$cst$2031$starter_message_id.cljs$core$IFn$_invoke$arity$1(B);
         return cljs.core.truth_(H) ? H : c2;
       })(),
       cljs$cst$817$name.cljs$core$IFn$_invoke$arity$1(B),
@@ -80625,7 +80635,7 @@ paradise.engine.fluxer.timeline.gallery_max_span_ms = 2e4;
 paradise.engine.fluxer.timeline.gallery_max_items = 10;
 paradise.engine.fluxer.timeline.has_real_caption_QMARK_ = function(a2) {
   var b2 = clojure.string.trim(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2243$caption.cljs$core$IFn$_invoke$arity$1(a2)));
-  a2 = clojure.string.trim(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2037$filename.cljs$core$IFn$_invoke$arity$1(a2)));
+  a2 = clojure.string.trim(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2038$filename.cljs$core$IFn$_invoke$arity$1(a2)));
   return !clojure.string.blank_QMARK_(b2) && cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2(b2, a2);
 };
 paradise.engine.fluxer.timeline.gallery_eligible_media_QMARK_ = function(a2) {
@@ -80899,7 +80909,7 @@ paradise.engine.fluxer.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke
     ), h);
     if (cljs.core.truth_(paradise.engine.fluxer.timeline.poll_result_embed(h))) {
       var l = (function() {
-        var C = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(h, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2031$message_reference, cljs$cst$2032$message_id], null));
+        var C = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(h, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$2032$message_reference, cljs$cst$2033$message_id], null));
         C = null == C ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(C);
         C = null == C ? null : cljs.core.not_empty(C);
         if (cljs.core.truth_(C)) return C;
@@ -80914,11 +80924,11 @@ paradise.engine.fluxer.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke
         C = null == C ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(C);
         return null == C ? null : cljs.core.not_empty(C);
       })();
-      if (cljs.core.truth_(l) && cljs.core.truth_(cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_raw_messages), new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [m, l, cljs$cst$2039$poll], null)))) {
+      if (cljs.core.truth_(l) && cljs.core.truth_(cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_raw_messages), new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [m, l, cljs$cst$2040$poll], null)))) {
         cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(
           paradise.engine.fluxer.state._BANG_raw_messages,
           cljs.core.assoc_in,
-          new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [m, l, cljs$cst$2039$poll, cljs$cst$1426$results, cljs$cst$2213$is_finalized], null),
+          new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [m, l, cljs$cst$2040$poll, cljs$cst$1426$results, cljs$cst$2213$is_finalized], null),
           true
         );
         for (var n = cljs.core.seq(new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$602$live, cljs$cst$601$focused], null)), p = null, q = 0, r = 0; ; ) if (r < q) {
@@ -80926,14 +80936,14 @@ paradise.engine.fluxer.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke
           cljs.core.contains_QMARK_(cljs.core.get.cljs$core$IFn$_invoke$arity$2(
             cljs.core.deref(paradise.engine.fluxer.state._BANG_timeline_slices),
             new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [m, u], null)
-          ), l) && cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.fluxer.state._BANG_timeline_slices, cljs.core.assoc_in, new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [m, u], null), l, cljs$cst$2039$poll, cljs$cst$1426$results, cljs$cst$2213$is_finalized], null), true);
+          ), l) && cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.fluxer.state._BANG_timeline_slices, cljs.core.assoc_in, new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [m, u], null), l, cljs$cst$2040$poll, cljs$cst$1426$results, cljs$cst$2213$is_finalized], null), true);
           r += 1;
         } else if (n = cljs.core.seq(n)) p = n, cljs.core.chunked_seq_QMARK_(p) ? (n = cljs.core.chunk_first(p), r = cljs.core.chunk_rest(p), p = n, q = cljs.core.count(n), n = r) : (n = cljs.core.first(p), cljs.core.contains_QMARK_(cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_timeline_slices), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [m, n], null)), l) && cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.fluxer.state._BANG_timeline_slices, cljs.core.assoc_in, new cljs.core.PersistentVector(
           null,
           5,
           5,
           cljs.core.PersistentVector.EMPTY_NODE,
-          [new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [m, n], null), l, cljs$cst$2039$poll, cljs$cst$1426$results, cljs$cst$2213$is_finalized],
+          [new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [m, n], null), l, cljs$cst$2040$poll, cljs$cst$1426$results, cljs$cst$2213$is_finalized],
           null
         ), true), n = cljs.core.next(p), p = null, q = 0), r = 0;
         else break;
@@ -80941,10 +80951,10 @@ paradise.engine.fluxer.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke
     }
     var v = cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_threads), m);
     cljs.core.truth_(v) && (l = (function() {
-      var C = cljs$cst$2023$parent_id.cljs$core$IFn$_invoke$arity$1(v);
+      var C = cljs$cst$2024$parent_id.cljs$core$IFn$_invoke$arity$1(v);
       return null == C ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(C);
     })(), n = cljs.core.str.cljs$core$IFn$_invoke$arity$1((function() {
-      var C = cljs$cst$2030$starter_message_id.cljs$core$IFn$_invoke$arity$1(v);
+      var C = cljs$cst$2031$starter_message_id.cljs$core$IFn$_invoke$arity$1(v);
       return cljs.core.truth_(C) ? C : m;
     })()), cljs.core.truth_(cljs.core.truth_(k) ? !e && cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2(g, n) : k) && cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.fluxer.state._BANG_threads, cljs.core.update, m, function(C) {
       return cljs.core.update.cljs$core$IFn$_invoke$arity$3(cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(
@@ -81032,7 +81042,7 @@ paradise.engine.fluxer.timeline.remove_timeline_item_BANG_ = function(a2, b2) {
       }
     );
     var d = (function() {
-      var e = cljs$cst$2023$parent_id.cljs$core$IFn$_invoke$arity$1(c2);
+      var e = cljs$cst$2024$parent_id.cljs$core$IFn$_invoke$arity$1(c2);
       return null == e ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(e);
     })();
     cljs.core.truth_(d) && cljs.core.contains_QMARK_(cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_active_timelines), d), cljs$cst$602$live) && paradise.engine.fluxer.timeline.sync_timeline_source_BANG_.cljs$core$IFn$_invoke$arity$2(d, cljs$cst$602$live);
@@ -81125,7 +81135,7 @@ paradise.engine.fluxer.timeline.warm_channel_threads_BANG_ = function(a2) {
     d = cljs.core.concat.cljs$core$IFn$_invoke$arity$2(cljs$cst$639$threads.cljs$core$IFn$_invoke$arity$1(k), cljs$cst$639$threads.cljs$core$IFn$_invoke$arity$1(d));
     k = cljs.core.filter.cljs$core$IFn$_invoke$arity$2(function(h) {
       return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
-        cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2023$parent_id.cljs$core$IFn$_invoke$arity$1(h)),
+        cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2024$parent_id.cljs$core$IFn$_invoke$arity$1(h)),
         a2
       );
     }, d);
@@ -81804,7 +81814,7 @@ paradise.engine.fluxer.timeline.handle_boot_timeline = function(a2) {
                 null
               );
             };
-          })(), Nc = new cljs.core.Delay(Wc, null), Oc = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.fluxer.timeline", "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/timeline.cljs", 1e3, 13, cljs$cst$1917$p, cljs$cst$1828$auto, Nc, null, 21, null, null, null), gd = paradise.engine.fluxer.timeline.current_timeline_gen(q, K), Xc = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
+          })(), Nc = new cljs.core.Delay(Wc, null), Oc = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.fluxer.timeline", "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/timeline.cljs", 1e3, 13, cljs$cst$1917$p, cljs$cst$1828$auto, Nc, null, 14, null, null, null), gd = paradise.engine.fluxer.timeline.current_timeline_gen(q, K), Xc = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
             M,
             gd
           );
@@ -82405,7 +82415,7 @@ paradise.engine.fluxer.timeline.handle_paginate_timeline = function(a2) {
             return function() {
               return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, ["Fluxer timeline pagination failed:", ma], null);
             };
-          })(), Da = new cljs.core.Delay(cb, null), ob = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.fluxer.timeline", "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/timeline.cljs", 1072, 17, cljs$cst$1917$p, cljs$cst$1828$auto, Da, null, 24, null, null, null), pb = cljs.core.PersistentHashMap.fromArrays([
+          })(), Da = new cljs.core.Delay(cb, null), ob = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.fluxer.timeline", "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/timeline.cljs", 1072, 17, cljs$cst$1917$p, cljs$cst$1828$auto, Da, null, 17, null, null, null), pb = cljs.core.PersistentHashMap.fromArrays([
             cljs$cst$139$type,
             cljs$cst$974$room_id,
             cljs$cst$109$status
@@ -82779,7 +82789,7 @@ paradise.engine.fluxer.timeline.handle_toggle_reaction = function(a2) {
           return cljs.core.async.impl.ioc_helpers.take_BANG_(h, 22, l);
         }
         if (31 === l) return n = h[2], l = cljs.core.PersistentHashMap.fromArrays([cljs$cst$109$status], [cljs$cst$260$success]), h[4] = cljs.core.rest(h[4]), h[17] = n, h[2] = l, h[1] = 3, cljs$cst$193$recur;
-        if (13 === l) return h[2] = cljs$cst$2026$delete, h[1] = 15, cljs$cst$193$recur;
+        if (13 === l) return h[2] = cljs$cst$2027$delete, h[1] = 15, cljs$cst$193$recur;
         if (22 === l) return l = h[8], l = h[9], n = h[2], l = n instanceof cljs.core.ExceptionInfo, h[8] = n, h[9] = l, cljs.core.truth_(l) ? h[1] = 23 : h[1] = 24, cljs$cst$193$recur;
         if (29 === l) return n = h[10], l = h[18], p = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2275$append_live_QMARK_], [false]), l = paradise.engine.fluxer.timeline.upsert_timeline_item_BANG_.cljs$core$IFn$_invoke$arity$3(n, l, p), h[2] = l, h[1] = 31, cljs$cst$193$recur;
         if (6 === l) return l = h[19], h[2] = l, h[1] = 8, cljs$cst$193$recur;
@@ -82918,7 +82928,7 @@ paradise.engine.fluxer.timeline.handle_toggle_pin = function(a2) {
           return cljs$cst$193$recur;
         }
         if (21 === h) return h = e[2], cljs.core.truth_(h) ? e[1] = 22 : e[1] = 23, cljs$cst$193$recur;
-        if (13 === h) return e[2] = cljs$cst$2026$delete, e[1] = 15, cljs$cst$193$recur;
+        if (13 === h) return e[2] = cljs$cst$2027$delete, e[1] = 15, cljs$cst$193$recur;
         if (22 === h) throw h = e[16], h;
         return 6 === h ? (h = e[17], e[2] = h, e[1] = 8, cljs$cst$193$recur) : 25 === h ? (h = e[8], p = e[13], n = e[11], n = /* @__PURE__ */ (function() {
           var q = p;
@@ -83173,7 +83183,7 @@ paradise.engine.fluxer.timeline.ack_guild_BANG_ = function(a2) {
                     var v = cljs.core.__destructure_map(u);
                     u = cljs.core.get.cljs$core$IFn$_invoke$arity$2(v, cljs$cst$2281$cid);
                     v = cljs.core.get.cljs$core$IFn$_invoke$arity$2(v, cljs$cst$2282$mid);
-                    return new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$1990$channel_id, u, cljs$cst$2032$message_id, v], null);
+                    return new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$1990$channel_id, u, cljs$cst$2033$message_id, v], null);
                   }, q)], null)
                 ), function(u) {
                   return true;
@@ -83463,7 +83473,7 @@ paradise.engine.fluxer.timeline.handle_redact_event = function(a2) {
           l = e[9];
           var n = e[10];
           h = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(l), "/messages/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(n)].join("");
-          h = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2026$delete, h);
+          h = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2027$delete, h);
           h = cljs.core.async.interop.p__GT_c(h);
           return cljs.core.async.impl.ioc_helpers.take_BANG_(e, 15, h);
         }
@@ -84162,7 +84172,7 @@ paradise.engine.fluxer.timeline.handle_search_room = function(a2) {
 };
 paradise.engine.fluxer.timeline.fluxer_thread__GT_summary = function(a2, b2) {
   var c2 = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(b2)), d = cljs.core.str.cljs$core$IFn$_invoke$arity$1((function() {
-    var n = cljs$cst$2030$starter_message_id.cljs$core$IFn$_invoke$arity$1(b2);
+    var n = cljs$cst$2031$starter_message_id.cljs$core$IFn$_invoke$arity$1(b2);
     return cljs.core.truth_(n) ? n : c2;
   })()), k = (function() {
     var n = cljs$cst$2021$owner_id.cljs$core$IFn$_invoke$arity$1(b2);
@@ -84290,7 +84300,7 @@ paradise.engine.fluxer.timeline.emit_fluxer_thread_list_BANG_ = function(a2) {
     return paradise.engine.fluxer.timeline.fluxer_thread__GT_summary(cljs.core.str.cljs$core$IFn$_invoke$arity$1(a2), c2);
   }, cljs.core.filter.cljs$core$IFn$_invoke$arity$2(function(c2) {
     return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
-      cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2023$parent_id.cljs$core$IFn$_invoke$arity$1(c2)),
+      cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2024$parent_id.cljs$core$IFn$_invoke$arity$1(c2)),
       cljs.core.str.cljs$core$IFn$_invoke$arity$1(a2)
     );
   }, cljs.core.vals(cljs.core.deref(paradise.engine.fluxer.state._BANG_threads))))));
@@ -84546,7 +84556,7 @@ paradise.engine.fluxer.timeline.handle_list_threads = function(a2) {
           })(), kb = /* @__PURE__ */ (function() {
             var nc = J;
             return function(sc) {
-              return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2023$parent_id.cljs$core$IFn$_invoke$arity$1(sc)), nc);
+              return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2024$parent_id.cljs$core$IFn$_invoke$arity$1(sc)), nc);
             };
           })(), ma = cljs.core.deref(paradise.engine.fluxer.state._BANG_threads), cb = cljs.core.vals(ma), Da = cljs.core.filter.cljs$core$IFn$_invoke$arity$2(kb, cb), ob = cljs.core.filter.cljs$core$IFn$_invoke$arity$2(
             Z,
@@ -86406,7 +86416,7 @@ paradise.engine.fluxer.timeline.handle_resolve_push_notification = function(a2) 
         if (11 === f) {
           Oa = g[24];
           u = g[2];
-          var Ca = cljs$cst$2032$message_id.cljs$core$IFn$_invoke$arity$1(b2);
+          var Ca = cljs$cst$2033$message_id.cljs$core$IFn$_invoke$arity$1(b2);
           g[10] = u;
           g[24] = Ca;
           h = g;
@@ -87715,8 +87725,8 @@ paradise.engine.fluxer.composer.upload_via_presigned_BANG_ = function(a2, b2, c2
       return new cljs.core.PersistentArrayMap(null, 4, [
         cljs$cst$505$id,
         cljs.core.str.cljs$core$IFn$_invoke$arity$1(k),
-        cljs$cst$2037$filename,
-        cljs$cst$2037$filename.cljs$core$IFn$_invoke$arity$1(m),
+        cljs$cst$2038$filename,
+        cljs$cst$2038$filename.cljs$core$IFn$_invoke$arity$1(m),
         cljs$cst$2324$file_size,
         cljs$cst$1797$size.cljs$core$IFn$_invoke$arity$1(m),
         cljs$cst$2229$content_type,
@@ -87739,8 +87749,8 @@ paradise.engine.fluxer.composer.upload_via_presigned_BANG_ = function(a2, b2, c2
                   return new cljs.core.PersistentArrayMap(null, 4, [
                     cljs$cst$505$id,
                     e,
-                    cljs$cst$2037$filename,
-                    cljs$cst$2037$filename.cljs$core$IFn$_invoke$arity$1(l),
+                    cljs$cst$2038$filename,
+                    cljs$cst$2038$filename.cljs$core$IFn$_invoke$arity$1(l),
                     cljs$cst$2327$upload_filename,
                     cljs$cst$2327$upload_filename.cljs$core$IFn$_invoke$arity$1(h),
                     cljs$cst$2328$uploaded_filename,
@@ -87764,15 +87774,15 @@ paradise.engine.fluxer.composer.upload_via_multipart_BANG_ = function(a2, b2, c2
         promesa.protocols._promise(new FormData()),
         function(f) {
           return promesa.protocols._mcat(promesa.protocols._promise(f.append("payload_json", JSON.stringify(cljs.core.clj__GT_js(new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$992$content, cljs.core.truth_(c2) ? c2 : "", cljs$cst$256$attachments, cljs.core.vec(cljs.core.map_indexed.cljs$core$IFn$_invoke$arity$2(function(e, h) {
-            return new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$505$id, e, cljs$cst$2037$filename, cljs$cst$2037$filename.cljs$core$IFn$_invoke$arity$1(h)], null);
+            return new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$505$id, e, cljs$cst$2038$filename, cljs$cst$2038$filename.cljs$core$IFn$_invoke$arity$1(h)], null);
           }, b2))], null))))), function(e) {
             return promesa.protocols._mcat(promesa.protocols._promise((function() {
               for (var h = cljs.core.seq(cljs.core.map_indexed.cljs$core$IFn$_invoke$arity$2(cljs.core.vector, b2)), l = null, n = 0, p = 0; ; ) if (p < n) {
                 var q = l.cljs$core$IIndexed$_nth$arity$2(null, p), r = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(q, 0, null);
                 q = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(q, 1, null);
-                f.append(["files[", cljs.core.str.cljs$core$IFn$_invoke$arity$1(r), "]"].join(""), cljs$cst$2329$blob.cljs$core$IFn$_invoke$arity$1(q), cljs$cst$2037$filename.cljs$core$IFn$_invoke$arity$1(q));
+                f.append(["files[", cljs.core.str.cljs$core$IFn$_invoke$arity$1(r), "]"].join(""), cljs$cst$2329$blob.cljs$core$IFn$_invoke$arity$1(q), cljs$cst$2038$filename.cljs$core$IFn$_invoke$arity$1(q));
                 p += 1;
-              } else if (h = cljs.core.seq(h)) cljs.core.chunked_seq_QMARK_(h) ? (l = cljs.core.chunk_first(h), h = cljs.core.chunk_rest(h), r = l, n = cljs.core.count(l), l = r) : (l = cljs.core.first(h), r = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(l, 0, null), q = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(l, 1, null), f.append(["files[", cljs.core.str.cljs$core$IFn$_invoke$arity$1(r), "]"].join(""), cljs$cst$2329$blob.cljs$core$IFn$_invoke$arity$1(q), cljs$cst$2037$filename.cljs$core$IFn$_invoke$arity$1(q)), h = cljs.core.next(h), l = null, n = 0), p = 0;
+              } else if (h = cljs.core.seq(h)) cljs.core.chunked_seq_QMARK_(h) ? (l = cljs.core.chunk_first(h), h = cljs.core.chunk_rest(h), r = l, n = cljs.core.count(l), l = r) : (l = cljs.core.first(h), r = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(l, 0, null), q = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(l, 1, null), f.append(["files[", cljs.core.str.cljs$core$IFn$_invoke$arity$1(r), "]"].join(""), cljs$cst$2329$blob.cljs$core$IFn$_invoke$arity$1(q), cljs$cst$2038$filename.cljs$core$IFn$_invoke$arity$1(q)), h = cljs.core.next(h), l = null, n = 0), p = 0;
               else return null;
             })()), function(h) {
               return promesa.protocols._mcat(promesa.protocols._promise(net.fetch.cljs$core$IFn$_invoke$arity$2([
@@ -87808,7 +87818,7 @@ paradise.engine.fluxer.composer.normalize_attachment_input = function(a2, b2) {
     f = cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(b2);
     return cljs.core.truth_(f) ? f : "application/octet-stream";
   })(), d = (function() {
-    var f = cljs$cst$2037$filename.cljs$core$IFn$_invoke$arity$1(b2);
+    var f = cljs$cst$2038$filename.cljs$core$IFn$_invoke$arity$1(b2);
     if (cljs.core.truth_(f)) return f;
     f = cljs$cst$817$name.cljs$core$IFn$_invoke$arity$1(b2);
     return cljs.core.truth_(f) ? f : ["file-", cljs.core.str.cljs$core$IFn$_invoke$arity$1(a2)].join("");
@@ -87824,11 +87834,11 @@ paradise.engine.fluxer.composer.normalize_attachment_input = function(a2, b2) {
     f = cljs.core.truth_(g) ? g.size : null;
     return cljs.core.truth_(f) ? f : 0;
   })() | 0;
-  return new cljs.core.PersistentArrayMap(null, 5, [cljs$cst$2325$mime, c2, cljs$cst$2037$filename, d, cljs$cst$315$body, cljs.core.truth_(m) ? m : g, cljs$cst$2329$blob, g, cljs$cst$1797$size, k], null);
+  return new cljs.core.PersistentArrayMap(null, 5, [cljs$cst$2325$mime, c2, cljs$cst$2038$filename, d, cljs$cst$315$body, cljs.core.truth_(m) ? m : g, cljs$cst$2329$blob, g, cljs$cst$1797$size, k], null);
 };
 paradise.engine.fluxer.composer.handle_upload_media = function(a2) {
   a2 = cljs.core.__destructure_map(a2);
-  var b2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$2325$mime), c2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$1666$buffer), d = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$2037$filename), k = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$974$room_id), m = cljs.core.async.chan.cljs$core$IFn$_invoke$arity$1(1);
+  var b2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$2325$mime), c2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$1666$buffer), d = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$2038$filename), k = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$974$room_id), m = cljs.core.async.chan.cljs$core$IFn$_invoke$arity$1(1);
   cljs.core.async.impl.dispatch.run(function() {
     var g = (function() {
       var e = function(h) {
@@ -87898,7 +87908,7 @@ paradise.engine.fluxer.composer.handle_upload_media = function(a2) {
           p = h[15];
           n = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(n), "/attachments"].join("");
           var r = [cljs$cst$2323$files], u = cljs.core.PersistentVector.EMPTY_NODE;
-          l = [cljs.core.PersistentHashMap.fromArrays([cljs$cst$505$id, cljs$cst$2037$filename, cljs$cst$2324$file_size, cljs$cst$2229$content_type], ["0", q, l.byteLength, p])];
+          l = [cljs.core.PersistentHashMap.fromArrays([cljs$cst$505$id, cljs$cst$2038$filename, cljs$cst$2324$file_size, cljs$cst$2229$content_type], ["0", q, l.byteLength, p])];
           l = [new cljs.core.PersistentVector(
             null,
             1,
@@ -88067,8 +88077,8 @@ paradise.engine.fluxer.composer.handle_send_message = function(a2) {
           var U = p[19], X = p[20], Y = p[21], ca = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(G), "/messages"].join(""), ua = [
             cljs$cst$992$content,
             cljs$cst$2276$nonce,
-            cljs$cst$2031$message_reference
-          ], va = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2032$message_id, cljs$cst$1990$channel_id], [U, G]), qa = cljs.core.PersistentHashMap.fromArrays(ua, [X, Y, va]), fa = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$1980$post, ca, qa), $a = cljs.core.async.interop.p__GT_c(fa);
+            cljs$cst$2032$message_reference
+          ], va = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2033$message_id, cljs$cst$1990$channel_id], [U, G]), qa = cljs.core.PersistentHashMap.fromArrays(ua, [X, Y, va]), fa = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$1980$post, ca, qa), $a = cljs.core.async.interop.p__GT_c(fa);
           r = p;
           return cljs.core.async.impl.ioc_helpers.take_BANG_(r, 70, $a);
         }
@@ -88293,7 +88303,7 @@ paradise.engine.fluxer.composer.handle_send_message = function(a2) {
           G = p[15];
           U = p[19];
           X = p[20];
-          var vb = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(G), "/messages/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(U)].join(""), fb = cljs.core.PersistentHashMap.fromArrays([cljs$cst$992$content], [X]), gb = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2025$patch, vb, fb), mb = cljs.core.async.interop.p__GT_c(gb);
+          var vb = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(G), "/messages/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(U)].join(""), fb = cljs.core.PersistentHashMap.fromArrays([cljs$cst$992$content], [X]), gb = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2026$patch, vb, fb), mb = cljs.core.async.interop.p__GT_c(gb);
           r = p;
           return cljs.core.async.impl.ioc_helpers.take_BANG_(r, 62, mb);
         }
@@ -88313,9 +88323,9 @@ paradise.engine.fluxer.composer.handle_send_message = function(a2) {
           G = p[15];
           bb = p[30];
           var ka = cljs.core.PersistentHashMap.fromArrays([
-            cljs$cst$2032$message_id,
+            cljs$cst$2033$message_id,
             cljs$cst$1990$channel_id
-          ], [U, G]), hb = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(bb, cljs$cst$2031$message_reference, ka), Wa = r = p;
+          ], [U, G]), hb = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(bb, cljs$cst$2032$message_reference, ka), Wa = r = p;
           Wa[2] = hb;
           Wa[1] = 46;
           return cljs$cst$193$recur;
@@ -88880,7 +88890,7 @@ paradise.engine.fluxer.composer.handle_send_thread_message = function(a2) {
           return cljs$cst$193$recur;
         }
         if (62 === u) {
-          var I = r[9], w = r[10], B = r[11], z = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(I), "/messages"].join(""), E = [cljs$cst$992$content, cljs$cst$2031$message_reference], D = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2032$message_id, cljs$cst$1990$channel_id], [w, I]), F = cljs.core.PersistentHashMap.fromArrays(E, [B, D]), H = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
+          var I = r[9], w = r[10], B = r[11], z = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(I), "/messages"].join(""), E = [cljs$cst$992$content, cljs$cst$2032$message_reference], D = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2033$message_id, cljs$cst$1990$channel_id], [w, I]), F = cljs.core.PersistentHashMap.fromArrays(E, [B, D]), H = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
             cljs$cst$1980$post,
             z,
             F
@@ -89088,7 +89098,7 @@ paradise.engine.fluxer.composer.handle_send_thread_message = function(a2) {
           aa = r[22];
           S = r[15];
           I = r[9];
-          var Da = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2028$parent_id, cljs$cst$2029$starter_id], [O, R]), ob = paradise.engine.fluxer.rooms.index_thread_BANG_.cljs$core$IFn$_invoke$arity$variadic(aa, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([Da], 0)), pb = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(paradise.engine.fluxer.state._BANG_open_threads, cljs.core.dissoc, S), zb = cljs.core.PersistentHashMap.fromArrays([
+          var Da = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2029$parent_id, cljs$cst$2030$starter_id], [O, R]), ob = paradise.engine.fluxer.rooms.index_thread_BANG_.cljs$core$IFn$_invoke$arity$variadic(aa, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([Da], 0)), pb = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(paradise.engine.fluxer.state._BANG_open_threads, cljs.core.dissoc, S), zb = cljs.core.PersistentHashMap.fromArrays([
             cljs$cst$974$room_id,
             cljs$cst$975$root_event_id,
             cljs$cst$1522$has_more_QMARK_
@@ -90024,7 +90034,7 @@ paradise.engine.fluxer.composer.handle_create_forum_thread = function(a2) {
           X = l[20];
           var $b = l[39];
           La = l[26];
-          var dc = l[2], hc = cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(dc), ic = cljs.core.str.cljs$core$IFn$_invoke$arity$1(hc), pc = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2028$parent_id, cljs$cst$2001$guild_id, cljs$cst$2029$starter_id], [V, X, $b]), cc = paradise.engine.fluxer.rooms.index_thread_BANG_.cljs$core$IFn$_invoke$arity$variadic(
+          var dc = l[2], hc = cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(dc), ic = cljs.core.str.cljs$core$IFn$_invoke$arity$1(hc), pc = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2029$parent_id, cljs$cst$2001$guild_id, cljs$cst$2030$starter_id], [V, X, $b]), cc = paradise.engine.fluxer.rooms.index_thread_BANG_.cljs$core$IFn$_invoke$arity$variadic(
             dc,
             cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([pc], 0)
           );
@@ -90257,7 +90267,7 @@ paradise.engine.fluxer.composer.handle_create_forum_thread = function(a2) {
           B = l[11];
           Na = l[29];
           var tc = l[2];
-          uc = [cljs$cst$2028$parent_id, cljs$cst$2001$guild_id, cljs$cst$2029$starter_id];
+          uc = [cljs$cst$2029$parent_id, cljs$cst$2001$guild_id, cljs$cst$2030$starter_id];
           var kd = cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(B);
           l[50] = tc;
           l[46] = uc;
@@ -90494,9 +90504,9 @@ paradise.engine.fluxer.composer.handle_persist_draft = function(a2) {
                   u = cljs$cst$2239$mimetype.cljs$core$IFn$_invoke$arity$1(r);
                   return cljs.core.truth_(u) ? u : "application/octet-stream";
                 })(),
-                cljs$cst$2037$filename,
+                cljs$cst$2038$filename,
                 (function() {
-                  var u = cljs$cst$2037$filename.cljs$core$IFn$_invoke$arity$1(r);
+                  var u = cljs$cst$2038$filename.cljs$core$IFn$_invoke$arity$1(r);
                   return cljs.core.truth_(u) ? u : "attachment";
                 })()
               ], null);
@@ -91362,7 +91372,7 @@ paradise.engine.fluxer.composer.handle_delete_emote = function(a2) {
           l = h[7];
           var q = h[11];
           l = ["/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(l), "/stickers/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(q)].join("");
-          l = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2026$delete, l, null);
+          l = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2027$delete, l, null);
           l = cljs.core.async.interop.p__GT_c(l);
           return cljs.core.async.impl.ioc_helpers.take_BANG_(h, 27, l);
         }
@@ -91414,7 +91424,7 @@ paradise.engine.fluxer.composer.handle_delete_emote = function(a2) {
           cljs.core.str.cljs$core$IFn$_invoke$arity$1(l),
           "/emojis/",
           cljs.core.str.cljs$core$IFn$_invoke$arity$1(n)
-        ].join(""), l = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2026$delete, l, null), l = cljs.core.async.interop.p__GT_c(l), cljs.core.async.impl.ioc_helpers.take_BANG_(h, 37, l)) : 17 === l ? (p = h[14], q = h[2], h[11] = q, cljs.core.truth_(p) ? h[1] = 18 : h[1] = 19, cljs$cst$193$recur) : 3 === l ? (l = h[2], cljs.core.async.impl.ioc_helpers.return_chan(h, l)) : 12 === l ? (h[2] = null, h[1] = 14, cljs$cst$193$recur) : 2 === l ? (l = h[7], h[4] = cljs.core.cons(5, h[4]), l = paradise.engine.fluxer.composer.resolve_target_guild_id(b2, c2), h[7] = l, cljs.core.truth_(l) ? h[1] = 6 : h[1] = 7, cljs$cst$193$recur) : 23 === l ? (l = h[2], h[4] = cljs.core.rest(h[4]), h[2] = l, h[1] = 3, cljs$cst$193$recur) : 35 === l ? (h[1] = 44, cljs$cst$193$recur) : 19 === l ? (l = h[7], r = h[13], p = h[14], q = h[11], l = /* @__PURE__ */ (function() {
+        ].join(""), l = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2027$delete, l, null), l = cljs.core.async.interop.p__GT_c(l), cljs.core.async.impl.ioc_helpers.take_BANG_(h, 37, l)) : 17 === l ? (p = h[14], q = h[2], h[11] = q, cljs.core.truth_(p) ? h[1] = 18 : h[1] = 19, cljs$cst$193$recur) : 3 === l ? (l = h[2], cljs.core.async.impl.ioc_helpers.return_chan(h, l)) : 12 === l ? (h[2] = null, h[1] = 14, cljs$cst$193$recur) : 2 === l ? (l = h[7], h[4] = cljs.core.cons(5, h[4]), l = paradise.engine.fluxer.composer.resolve_target_guild_id(b2, c2), h[7] = l, cljs.core.truth_(l) ? h[1] = 6 : h[1] = 7, cljs$cst$193$recur) : 23 === l ? (l = h[2], h[4] = cljs.core.rest(h[4]), h[2] = l, h[1] = 3, cljs$cst$193$recur) : 35 === l ? (h[1] = 44, cljs$cst$193$recur) : 19 === l ? (l = h[7], r = h[13], p = h[14], q = h[11], l = /* @__PURE__ */ (function() {
           return function(u) {
             return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs$cst$817$name.cljs$core$IFn$_invoke$arity$1(u), d) ? cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(u)) : null;
           };
@@ -91689,7 +91699,7 @@ paradise.engine.fluxer.composer.handle_create_poll = function(a2) {
           n = cljs.core.map_indexed.cljs$core$IFn$_invoke$arity$2(n, d);
           var p = cljs.core.vec(n);
           n = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(l), "/messages"].join("");
-          var q = [cljs$cst$2039$poll], r = [cljs$cst$1237$question, cljs$cst$1238$answers, cljs$cst$2242$duration, cljs$cst$2220$allow_multiselect, cljs$cst$2353$layout_type], u = [cljs$cst$673$text], v = [cljs.core.str.cljs$core$IFn$_invoke$arity$1(c2)];
+          var q = [cljs$cst$2040$poll], r = [cljs$cst$1237$question, cljs$cst$1238$answers, cljs$cst$2242$duration, cljs$cst$2220$allow_multiselect, cljs$cst$2353$layout_type], u = [cljs$cst$673$text], v = [cljs.core.str.cljs$core$IFn$_invoke$arity$1(c2)];
           u = cljs.core.PersistentHashMap.fromArrays(u, v);
           h[13] = l;
           h[14] = p;
@@ -92033,7 +92043,7 @@ paradise.engine.fluxer.composer.decode_b64_bytes = function(a2) {
 };
 paradise.engine.fluxer.composer.handle_send_voice_message = function(a2) {
   a2 = cljs.core.__destructure_map(a2);
-  var b2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$974$room_id), c2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$973$thread_id), d = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$1666$buffer), k = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$2351$buffer_b64), m = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$2325$mime), g = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$2037$filename), f = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$2355$duration_ms), e = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$2238$waveform), h = cljs.core.async.chan.cljs$core$IFn$_invoke$arity$1(1);
+  var b2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$974$room_id), c2 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$973$thread_id), d = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$1666$buffer), k = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$2351$buffer_b64), m = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$2325$mime), g = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$2038$filename), f = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$2355$duration_ms), e = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, cljs$cst$2238$waveform), h = cljs.core.async.chan.cljs$core$IFn$_invoke$arity$1(1);
   cljs.core.async.impl.dispatch.run(function() {
     var l = (function() {
       var p = function(q) {
@@ -92378,14 +92388,14 @@ paradise.engine.fluxer.composer.handle_send_voice_message = function(a2) {
           wa = q[18];
           va = q[14];
           Ea = q[16];
-          var vb = q[2], fb = (400 > vb ? 400 : vb) / 1e3, gb = paradise.engine.fluxer.composer.encode_b64_waveform(e), mb = cljs.core.PersistentVector.EMPTY_NODE, Za = [cljs$cst$2325$mime, cljs$cst$2037$filename, cljs$cst$315$body, cljs$cst$2329$blob, cljs$cst$1797$size], ka = new Blob([eb], { type: Ra }), hb = [cljs.core.PersistentHashMap.fromArrays(Za, [Ra, wa, eb, ka, eb.byteLength])], Wa = new cljs.core.PersistentVector(null, 1, 5, mb, hb, null), Aa = (/* @__PURE__ */ (function() {
+          var vb = q[2], fb = (400 > vb ? 400 : vb) / 1e3, gb = paradise.engine.fluxer.composer.encode_b64_waveform(e), mb = cljs.core.PersistentVector.EMPTY_NODE, Za = [cljs$cst$2325$mime, cljs$cst$2038$filename, cljs$cst$315$body, cljs$cst$2329$blob, cljs$cst$1797$size], ka = new Blob([eb], { type: Ra }), hb = [cljs.core.PersistentHashMap.fromArrays(Za, [Ra, wa, eb, ka, eb.byteLength])], Wa = new cljs.core.PersistentVector(null, 1, 5, mb, hb, null), Aa = (/* @__PURE__ */ (function() {
             var Ub = wa, Qb = Ra, Xb = Ea, Lb = eb;
             return function() {
               return promesa.protocols._mcat(promesa.protocols._promise(null), function(Ib) {
                 return promesa.protocols._mcat(promesa.protocols._promise(paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
                   cljs$cst$1980$post,
                   ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(Xb), "/attachments"].join(""),
-                  new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$2323$files, new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.PersistentArrayMap(null, 4, [cljs$cst$505$id, "0", cljs$cst$2037$filename, Ub, cljs$cst$2324$file_size, Lb.byteLength, cljs$cst$2229$content_type, Qb], null)], null)], null)
+                  new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$2323$files, new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.PersistentArrayMap(null, 4, [cljs$cst$505$id, "0", cljs$cst$2038$filename, Ub, cljs$cst$2324$file_size, Lb.byteLength, cljs$cst$2229$content_type, Qb], null)], null)], null)
                 )), function(Hb) {
                   return promesa.protocols._mcat(promesa.protocols._promise(cljs.core.first((function() {
                     var Gb = cljs$cst$2323$files.cljs$core$IFn$_invoke$arity$1(Hb);
@@ -92404,12 +92414,12 @@ paradise.engine.fluxer.composer.handle_send_voice_message = function(a2) {
                           return promesa.protocols._promise(paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
                             cljs$cst$1980$post,
                             ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(Xb), "/messages"].join(""),
-                            new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$2059$flags, 8192, cljs$cst$256$attachments, new cljs.core.PersistentVector(
+                            new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$2023$flags, 8192, cljs$cst$256$attachments, new cljs.core.PersistentVector(
                               null,
                               1,
                               5,
                               cljs.core.PersistentVector.EMPTY_NODE,
-                              [new cljs.core.PersistentArrayMap(null, 5, [cljs$cst$505$id, "0", cljs$cst$2037$filename, Ub, cljs$cst$2328$uploaded_filename, cljs$cst$2327$upload_filename.cljs$core$IFn$_invoke$arity$1(Gb), cljs$cst$2237$duration_secs, fb, cljs$cst$2238$waveform, gb], null)],
+                              [new cljs.core.PersistentArrayMap(null, 5, [cljs$cst$505$id, "0", cljs$cst$2038$filename, Ub, cljs$cst$2328$uploaded_filename, cljs$cst$2327$upload_filename.cljs$core$IFn$_invoke$arity$1(Gb), cljs$cst$2237$duration_secs, fb, cljs$cst$2238$waveform, gb], null)],
                               null
                             )], null)
                           ));
@@ -93929,7 +93939,7 @@ paradise.engine.fluxer.social.handle_fetch_user_mutuals = function(a2) {
             cljs$cst$1828$auto,
             D,
             null,
-            17,
+            10,
             null,
             null,
             null
@@ -94529,7 +94539,7 @@ paradise.engine.fluxer.social.handle_search_directory = function(a2) {
           })(), na = new cljs.core.Delay(
             ia,
             null
-          ), ib = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$1558$warn, "paradise.engine.fluxer.social", "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/social.cljs", 160, 11, cljs$cst$1917$p, cljs$cst$1828$auto, na, null, 18, null, null, null);
+          ), ib = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$1558$warn, "paradise.engine.fluxer.social", "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/social.cljs", 160, 11, cljs$cst$1917$p, cljs$cst$1828$auto, na, null, 11, null, null, null);
           I = [cljs$cst$109$status, cljs$cst$257$msg];
           var La = la.message;
           e[21] = la;
@@ -94970,8 +94980,8 @@ paradise.engine.fluxer.social.handle_search_directory = function(a2) {
           N = e[33];
           t = e[9];
           D = e[13];
-          y = e[10];
           J = e[15];
+          y = e[10];
           aa = e[25];
           var hc = new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [U], null), ic = /* @__PURE__ */ (function() {
             var jc = U;
@@ -95128,7 +95138,7 @@ paradise.engine.fluxer.social.handle_search_users = function(a2) {
                 null
               );
             };
-          })(), B = new cljs.core.Delay(w, null), z = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$1558$warn, "paradise.engine.fluxer.social", "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/social.cljs", 227, 11, cljs$cst$1917$p, cljs$cst$1828$auto, B, null, 19, null, null, null), E = cljs.core.PersistentHashMap.fromArrays([
+          })(), B = new cljs.core.Delay(w, null), z = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$1558$warn, "paradise.engine.fluxer.social", "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/social.cljs", 227, 11, cljs$cst$1917$p, cljs$cst$1828$auto, B, null, 12, null, null, null), E = cljs.core.PersistentHashMap.fromArrays([
             cljs$cst$109$status,
             cljs$cst$1432$users,
             cljs$cst$1433$supports_group_dm_QMARK_,
@@ -95418,8 +95428,8 @@ paradise.engine.fluxer.social.handle_search_users = function(a2) {
                     za = cljs.core.truth_(Ka) ? Ka : za;
                     return ba.call(db, pa.call(Ba, za), cljs$cst$844$user_id.cljs$core$IFn$_invoke$arity$1(hb));
                   }, (function() {
-                    var za = cljs$cst$2057$recipients.cljs$core$IFn$_invoke$arity$1(Aa);
-                    return cljs.core.truth_(za) ? za : cljs$cst$2058$recipient_ids.cljs$core$IFn$_invoke$arity$1(Aa);
+                    var za = cljs$cst$2058$recipients.cljs$core$IFn$_invoke$arity$1(Aa);
+                    return cljs.core.truth_(za) ? za : cljs$cst$2059$recipient_ids.cljs$core$IFn$_invoke$arity$1(Aa);
                   })());
                 }, cljs.core.vals(cljs.core.deref(paradise.engine.fluxer.state._BANG_dm_channels)));
               }
@@ -95677,7 +95687,7 @@ paradise.engine.fluxer.social.handle_create_dm = function(a2) {
             cljs$cst$1828$auto,
             Ha,
             null,
-            20,
+            13,
             null,
             null,
             null
@@ -95736,8 +95746,8 @@ paradise.engine.fluxer.social.handle_create_dm = function(a2) {
                 jc = cljs.core.truth_(qc) ? qc : jc;
                 return oc.call(kc, jc);
               }, (function() {
-                var jc = cljs$cst$2057$recipients.cljs$core$IFn$_invoke$arity$1(rc);
-                return cljs.core.truth_(jc) ? jc : cljs$cst$2058$recipient_ids.cljs$core$IFn$_invoke$arity$1(rc);
+                var jc = cljs$cst$2058$recipients.cljs$core$IFn$_invoke$arity$1(rc);
+                return cljs.core.truth_(jc) ? jc : cljs$cst$2059$recipient_ids.cljs$core$IFn$_invoke$arity$1(rc);
               })())), cljs.core.contains_QMARK_(gc, Vb) ? mc : null) : null;
             };
           })(), xa = cljs.core.deref(paradise.engine.fluxer.state._BANG_dm_channels), Sa = cljs.core.some(Ea, xa), aa = q = f;
@@ -95820,7 +95830,7 @@ paradise.engine.fluxer.social.handle_create_dm = function(a2) {
         }
         if (29 === e) {
           ea = f[21];
-          var ja = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2057$recipients], [ea]), bb = q = f;
+          var ja = cljs.core.PersistentHashMap.fromArrays([cljs$cst$2058$recipients], [ea]), bb = q = f;
           bb[2] = ja;
           bb[1] = 30;
           return cljs$cst$193$recur;
@@ -95841,7 +95851,7 @@ paradise.engine.fluxer.social.handle_create_dm = function(a2) {
         }
         if (28 === e) {
           E = f[11];
-          var Z = [cljs$cst$2101$recipient_id, cljs$cst$2057$recipients], kb = new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [E], null), ma = cljs.core.PersistentHashMap.fromArrays(Z, [E, kb]), cb = q = f;
+          var Z = [cljs$cst$2101$recipient_id, cljs$cst$2058$recipients], kb = new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [E], null), ma = cljs.core.PersistentHashMap.fromArrays(Z, [E, kb]), cb = q = f;
           cb[2] = ma;
           cb[1] = 30;
           return cljs$cst$193$recur;
@@ -96102,7 +96112,7 @@ paradise.engine.fluxer.social.handle_create_dm = function(a2) {
           E = f[11];
           R = f[14];
           h = f[7];
-          var lc = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(ya)].join(""), fc = [cljs$cst$817$name], $b = cljs.core.str.cljs$core$IFn$_invoke$arity$1(c2), dc = [clojure.string.trim($b)], hc = cljs.core.PersistentHashMap.fromArrays(fc, dc), ic = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2025$patch, lc, hc), pc = /* @__PURE__ */ (function() {
+          var lc = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(ya)].join(""), fc = [cljs$cst$817$name], $b = cljs.core.str.cljs$core$IFn$_invoke$arity$1(c2), dc = [clojure.string.trim($b)], hc = cljs.core.PersistentHashMap.fromArrays(fc, dc), ic = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2026$patch, lc, hc), pc = /* @__PURE__ */ (function() {
             return function(Vb) {
               return null;
             };
@@ -96208,7 +96218,7 @@ paradise.engine.fluxer.social.build_relationships_list = function() {
     var k = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(d, 0, null);
     d = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(d, 1, null);
     k = cljs.core.str.cljs$core$IFn$_invoke$arity$1(k);
-    var m = paradise.engine.fluxer.social.rel_type__GT_kw(cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(d), cljs$cst$2056$ignored_QMARK_.cljs$core$IFn$_invoke$arity$1(d));
+    var m = paradise.engine.fluxer.social.rel_type__GT_kw(cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(d), cljs$cst$2057$ignored_QMARK_.cljs$core$IFn$_invoke$arity$1(d));
     if (cljs.core.truth_(cljs.core.truth_(m) ? cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2(k, c2) : m)) {
       var g = cljs.core.get.cljs$core$IFn$_invoke$arity$2(a2, k), f = cljs$cst$1050$username.cljs$core$IFn$_invoke$arity$1(g);
       var e = cljs.core;
@@ -96218,7 +96228,7 @@ paradise.engine.fluxer.social.build_relationships_list = function() {
       e = h.call(e, n.call(l, p));
       e = cljs.core.truth_(e) ? e : cljs.core.truth_(f) ? f : k;
       g = cljs$cst$878$avatar.cljs$core$IFn$_invoke$arity$1(g);
-      return new cljs.core.PersistentArrayMap(null, 8, [cljs$cst$844$user_id, k, cljs$cst$1020$display_name, e, cljs$cst$1050$username, f, cljs$cst$1051$handle, cljs.core.truth_(cljs.core.not_empty(f)) ? ["@", cljs.core.str.cljs$core$IFn$_invoke$arity$1(f)].join("") : k, cljs$cst$749$avatar_url, g, cljs$cst$139$type, m, cljs$cst$2056$ignored_QMARK_, cljs.core.boolean$(cljs$cst$2056$ignored_QMARK_.cljs$core$IFn$_invoke$arity$1(d)), cljs$cst$635$presence, cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, k)], null);
+      return new cljs.core.PersistentArrayMap(null, 8, [cljs$cst$844$user_id, k, cljs$cst$1020$display_name, e, cljs$cst$1050$username, f, cljs$cst$1051$handle, cljs.core.truth_(cljs.core.not_empty(f)) ? ["@", cljs.core.str.cljs$core$IFn$_invoke$arity$1(f)].join("") : k, cljs$cst$749$avatar_url, g, cljs$cst$139$type, m, cljs$cst$2057$ignored_QMARK_, cljs.core.boolean$(cljs$cst$2057$ignored_QMARK_.cljs$core$IFn$_invoke$arity$1(d)), cljs$cst$635$presence, cljs.core.get.cljs$core$IFn$_invoke$arity$2(b2, k)], null);
     }
     return null;
   }, cljs.core.deref(paradise.engine.fluxer.state._BANG_relationships))));
@@ -96305,7 +96315,7 @@ paradise.engine.fluxer.social.handle_fetch_relationships = function(a2) {
             cljs$cst$1828$auto,
             f,
             null,
-            22,
+            15,
             null,
             null,
             null
@@ -96528,7 +96538,7 @@ paradise.engine.fluxer.social.handle_send_friend_request = function(a2) {
             cljs$cst$1828$auto,
             sa,
             null,
-            23,
+            16,
             null,
             null,
             null
@@ -96771,7 +96781,7 @@ paradise.engine.fluxer.social.handle_send_friend_request = function(a2) {
         }
         if (35 === e) {
           U = f[16];
-          var Tb = cljs.core.PersistentHashMap.fromArrays([cljs$cst$139$type, cljs$cst$2056$ignored_QMARK_], [4, false]), Pb = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(
+          var Tb = cljs.core.PersistentHashMap.fromArrays([cljs$cst$139$type, cljs$cst$2057$ignored_QMARK_], [4, false]), Pb = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(
             paradise.engine.fluxer.state._BANG_relationships,
             cljs.core.assoc,
             U,
@@ -97019,7 +97029,7 @@ paradise.engine.fluxer.social.handle_accept_friend_request = function(a2) {
         if (27 === f) {
           e = g[8];
           f = g[2];
-          var h = cljs.core.PersistentHashMap.fromArrays([cljs$cst$139$type, cljs$cst$2056$ignored_QMARK_], [1, false]);
+          var h = cljs.core.PersistentHashMap.fromArrays([cljs$cst$139$type, cljs$cst$2057$ignored_QMARK_], [1, false]);
           h = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.fluxer.state._BANG_relationships, cljs.core.assoc, e, h);
           var l = paradise.engine.fluxer.social.emit_relationships_BANG_(), n = paradise.engine.fluxer.rooms.sync_room_lists_BANG_();
           e = cljs.core.PersistentHashMap.fromArrays([cljs$cst$109$status, cljs$cst$844$user_id], ["success", e]);
@@ -97054,7 +97064,7 @@ paradise.engine.fluxer.social.handle_accept_friend_request = function(a2) {
             cljs$cst$1828$auto,
             f,
             null,
-            25,
+            18,
             null,
             null,
             null
@@ -97202,7 +97212,7 @@ paradise.engine.fluxer.social.handle_remove_relationship = function(a2) {
             cljs$cst$1828$auto,
             f,
             null,
-            26,
+            19,
             null,
             null,
             null
@@ -97222,7 +97232,7 @@ paradise.engine.fluxer.social.handle_remove_relationship = function(a2) {
         if (22 === f) return f = g[16], f = cljs.core.ex_data(f), f = cljs$cst$236$error.cljs$core$IFn$_invoke$arity$1(f), f = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(f, cljs$cst$237$promise_error), g[2] = f, g[1] = 24, cljs$cst$193$recur;
         if (6 === f) return f = g[13], f = cljs.core.str.cljs$core$IFn$_invoke$arity$1(f), g[2] = f, g[1] = 7, cljs$cst$193$recur;
         if (25 === f) throw f = g[16], f;
-        return 17 === f ? (h = g[8], f = g[2], e = cljs.core.not(f), g[8] = f, g[1] = e ? 18 : 19, cljs$cst$193$recur) : 3 === f ? cljs.core.async.impl.ioc_helpers.return_chan(g, g[2]) : 12 === f ? (g[2] = null, g[1] = 14, cljs$cst$193$recur) : 2 === f ? (f = g[19], g[4] = cljs.core.cons(8, g[4]), f = null == b2, g[19] = b2, cljs.core.truth_(f) ? g[1] = 9 : g[1] = 10, cljs$cst$193$recur) : 23 === f ? (f = g[17], g[2] = f, g[1] = 24, cljs$cst$193$recur) : 19 === f ? (h = g[8], f = ["/users/@me/relationships/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(h)].join(""), f = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2026$delete, f), f = cljs.core.async.interop.p__GT_c(f), cljs.core.async.impl.ioc_helpers.take_BANG_(g, 21, f)) : 11 === f ? (f = g[18], f = g[2], g[18] = f, cljs.core.truth_(null == f) ? g[1] = 12 : g[1] = 13, cljs$cst$193$recur) : 9 === f ? (g[2] = null, g[1] = 11, cljs$cst$193$recur) : 5 === f ? (f = g[14], g[2] = f, g[1] = 7, cljs$cst$193$recur) : 14 === f ? (f = g[20], f = g[2], g[20] = f, cljs.core.truth_(null == f) ? g[1] = 15 : g[1] = 16, cljs$cst$193$recur) : 26 === f ? (f = g[16], g[2] = f, g[1] = 27, cljs$cst$193$recur) : 16 === f ? (f = g[20], f = cljs.core.not_empty(f), g[2] = f, g[1] = 17, cljs$cst$193$recur) : 10 === f ? (f = g[19], f = cljs.core.str.cljs$core$IFn$_invoke$arity$1(f), g[2] = f, g[1] = 11, cljs$cst$193$recur) : 18 === f ? (f = cljs.core.PersistentHashMap.fromArrays([cljs$cst$109$status, cljs$cst$257$msg], ["error", "Missing user ID."]), g[2] = f, g[1] = 20, cljs$cst$193$recur) : 8 === f ? (g[4] = cljs.core.rest(g[4]), g[5] = g[2], g[1] = 4, g[5] = null, cljs$cst$193$recur) : null;
+        return 17 === f ? (h = g[8], f = g[2], e = cljs.core.not(f), g[8] = f, g[1] = e ? 18 : 19, cljs$cst$193$recur) : 3 === f ? cljs.core.async.impl.ioc_helpers.return_chan(g, g[2]) : 12 === f ? (g[2] = null, g[1] = 14, cljs$cst$193$recur) : 2 === f ? (f = g[19], g[4] = cljs.core.cons(8, g[4]), f = null == b2, g[19] = b2, cljs.core.truth_(f) ? g[1] = 9 : g[1] = 10, cljs$cst$193$recur) : 23 === f ? (f = g[17], g[2] = f, g[1] = 24, cljs$cst$193$recur) : 19 === f ? (h = g[8], f = ["/users/@me/relationships/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(h)].join(""), f = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2027$delete, f), f = cljs.core.async.interop.p__GT_c(f), cljs.core.async.impl.ioc_helpers.take_BANG_(g, 21, f)) : 11 === f ? (f = g[18], f = g[2], g[18] = f, cljs.core.truth_(null == f) ? g[1] = 12 : g[1] = 13, cljs$cst$193$recur) : 9 === f ? (g[2] = null, g[1] = 11, cljs$cst$193$recur) : 5 === f ? (f = g[14], g[2] = f, g[1] = 7, cljs$cst$193$recur) : 14 === f ? (f = g[20], f = g[2], g[20] = f, cljs.core.truth_(null == f) ? g[1] = 15 : g[1] = 16, cljs$cst$193$recur) : 26 === f ? (f = g[16], g[2] = f, g[1] = 27, cljs$cst$193$recur) : 16 === f ? (f = g[20], f = cljs.core.not_empty(f), g[2] = f, g[1] = 17, cljs$cst$193$recur) : 10 === f ? (f = g[19], f = cljs.core.str.cljs$core$IFn$_invoke$arity$1(f), g[2] = f, g[1] = 11, cljs$cst$193$recur) : 18 === f ? (f = cljs.core.PersistentHashMap.fromArrays([cljs$cst$109$status, cljs$cst$257$msg], ["error", "Missing user ID."]), g[2] = f, g[1] = 20, cljs$cst$193$recur) : 8 === f ? (g[4] = cljs.core.rest(g[4]), g[5] = g[2], g[1] = 4, g[5] = null, cljs$cst$193$recur) : null;
       };
       return (function() {
         var g = null, f = function() {
@@ -97290,7 +97300,7 @@ paradise.engine.fluxer.social.handle_block_user = function(a2) {
         if (27 === f) {
           e = g[8];
           f = g[2];
-          var h = cljs.core.PersistentHashMap.fromArrays([cljs$cst$139$type, cljs$cst$2056$ignored_QMARK_], [2, false]);
+          var h = cljs.core.PersistentHashMap.fromArrays([cljs$cst$139$type, cljs$cst$2057$ignored_QMARK_], [2, false]);
           h = cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.fluxer.state._BANG_relationships, cljs.core.assoc, e, h);
           var l = paradise.engine.fluxer.social.emit_relationships_BANG_(), n = paradise.engine.fluxer.rooms.sync_room_lists_BANG_();
           e = cljs.core.PersistentHashMap.fromArrays([cljs$cst$109$status, cljs$cst$844$user_id], ["success", e]);
@@ -97325,7 +97335,7 @@ paradise.engine.fluxer.social.handle_block_user = function(a2) {
             cljs$cst$1828$auto,
             f,
             null,
-            27,
+            20,
             null,
             null,
             null
@@ -97859,13 +97869,13 @@ paradise.engine.fluxer.gateway.handle_dispatch_BANG_ = function(a2, b2) {
         return null == N ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(N);
       })();
       var kb = cljs.core.contains_QMARK_(new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 2, ["THREAD_UPDATE", null, "THREAD_CREATE", null], null), null), a2) || cljs.core.contains_QMARK_(new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 3, [12, null, 11, null, 10, null], null), null), cljs$cst$139$type.cljs$core$IFn$_invoke$arity$1(b2)), ma = (function() {
-        var N = cljs$cst$2023$parent_id.cljs$core$IFn$_invoke$arity$1(b2);
+        var N = cljs$cst$2024$parent_id.cljs$core$IFn$_invoke$arity$1(b2);
         return null == N ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(N);
       })();
       if (kb) return paradise.engine.fluxer.rooms.index_thread_BANG_.cljs$core$IFn$_invoke$arity$variadic(b2, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentArrayMap(
         null,
         2,
-        [cljs$cst$2001$guild_id, ja, cljs$cst$2028$parent_id, ma],
+        [cljs$cst$2001$guild_id, ja, cljs$cst$2029$parent_id, ma],
         null
       )], 0)), cljs.core.truth_((function() {
         var N = ma;
@@ -97906,8 +97916,8 @@ paradise.engine.fluxer.gateway.handle_dispatch_BANG_ = function(a2, b2) {
     case "CHANNEL_DELETE":
     case "THREAD_DELETE":
       return Z = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(b2)), ma = (function() {
-        var N = cljs$cst$2023$parent_id.cljs$core$IFn$_invoke$arity$1(b2);
-        N = cljs.core.truth_(N) ? N : cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_threads), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [Z, cljs$cst$2023$parent_id], null));
+        var N = cljs$cst$2024$parent_id.cljs$core$IFn$_invoke$arity$1(b2);
+        N = cljs.core.truth_(N) ? N : cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(paradise.engine.fluxer.state._BANG_threads), new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [Z, cljs$cst$2024$parent_id], null));
         return null == N ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(N);
       })(), cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(
         paradise.engine.fluxer.state._BANG_threads,
@@ -97934,14 +97944,14 @@ paradise.engine.fluxer.gateway.handle_dispatch_BANG_ = function(a2, b2) {
             cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(Db)),
             oa
           );
-        }, cljs$cst$2057$recipients.cljs$core$IFn$_invoke$arity$1(N)), Ab = cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function(Db) {
+        }, cljs$cst$2058$recipients.cljs$core$IFn$_invoke$arity$1(N)), Ab = cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function(Db) {
           return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(Db), oa);
-        }, cljs$cst$2058$recipient_ids.cljs$core$IFn$_invoke$arity$1(N)), Fb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(a2, "CHANNEL_RECIPIENT_ADD");
-        ha = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(N, cljs$cst$2057$recipients, Fb ? cljs.core.conj.cljs$core$IFn$_invoke$arity$2(
+        }, cljs$cst$2059$recipient_ids.cljs$core$IFn$_invoke$arity$1(N)), Fb = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(a2, "CHANNEL_RECIPIENT_ADD");
+        ha = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(N, cljs$cst$2058$recipients, Fb ? cljs.core.conj.cljs$core$IFn$_invoke$arity$2(
           cljs.core.vec(ha),
           c2
         ) : cljs.core.vec(ha));
-        return cljs.core.contains_QMARK_(N, cljs$cst$2058$recipient_ids) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(ha, cljs$cst$2058$recipient_ids, Fb ? cljs.core.conj.cljs$core$IFn$_invoke$arity$2(cljs.core.vec(Ab), oa) : cljs.core.vec(Ab)) : ha;
+        return cljs.core.contains_QMARK_(N, cljs$cst$2059$recipient_ids) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(ha, cljs$cst$2059$recipient_ids, Fb ? cljs.core.conj.cljs$core$IFn$_invoke$arity$2(cljs.core.vec(Ab), oa) : cljs.core.vec(Ab)) : ha;
       }), paradise.engine.fluxer.rooms.sync_room_lists_BANG_()) : null;
     case "CHANNEL_PINS_UPDATE":
       return Z = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$1990$channel_id.cljs$core$IFn$_invoke$arity$1(b2)), cljs.core.contains_QMARK_(
@@ -97997,7 +98007,7 @@ paradise.engine.fluxer.gateway.handle_dispatch_BANG_ = function(a2, b2) {
               return cljs.core.truth_((function() {
                 var Fb = Ca;
                 return cljs.core.truth_(Fb) ? cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Ra, Ca) : Fb;
-              })()) ? cljs.core.update.cljs$core$IFn$_invoke$arity$3(cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(Ab, cljs$cst$2061$is_message_request, false), cljs$cst$2059$flags, function(Fb) {
+              })()) ? cljs.core.update.cljs$core$IFn$_invoke$arity$3(cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(Ab, cljs$cst$2061$is_message_request, false), cljs$cst$2023$flags, function(Fb) {
                 Fb = cljs.core.truth_(Fb) ? Fb : 0;
                 return (Fb | 0) & -4097;
               }) : Ab;
@@ -98030,7 +98040,7 @@ paradise.engine.fluxer.gateway.handle_dispatch_BANG_ = function(a2, b2) {
                 return cljs.core.truth_(N) ? paradise.engine.fluxer.rooms.should_notify_message_QMARK_(new cljs.core.PersistentArrayMap(
                   null,
                   6,
-                  [cljs$cst$2040$ch_id, Z, cljs$cst$2001$guild_id, ja, cljs$cst$2041$dm_QMARK_, ka, cljs$cst$2042$direct_mention_QMARK_, fb, cljs$cst$2043$mention_everyone_QMARK_, gb, cljs$cst$2044$mention_roles_QMARK_, false],
+                  [cljs$cst$2041$ch_id, Z, cljs$cst$2001$guild_id, ja, cljs$cst$2042$dm_QMARK_, ka, cljs$cst$2043$direct_mention_QMARK_, fb, cljs$cst$2044$mention_everyone_QMARK_, gb, cljs$cst$2045$mention_roles_QMARK_, false],
                   null
                 )) : N;
               }
@@ -98107,7 +98117,7 @@ paradise.engine.fluxer.gateway.handle_dispatch_BANG_ = function(a2, b2) {
       } else return null;
     case "MESSAGE_ACK":
       return Z = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$1990$channel_id.cljs$core$IFn$_invoke$arity$1(b2)), Za = (function() {
-        var N = cljs$cst$2032$message_id.cljs$core$IFn$_invoke$arity$1(b2);
+        var N = cljs$cst$2033$message_id.cljs$core$IFn$_invoke$arity$1(b2);
         return null == N ? null : cljs.core.str.cljs$core$IFn$_invoke$arity$1(N);
       })(), cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(paradise.engine.fluxer.state._BANG_read_states, cljs.core.assoc, Z, new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$2063$last_message_id, Za, cljs$cst$2064$mention_count, (function() {
         var N = cljs$cst$2064$mention_count.cljs$core$IFn$_invoke$arity$1(b2);
@@ -98132,7 +98142,7 @@ paradise.engine.fluxer.gateway.handle_dispatch_BANG_ = function(a2, b2) {
     case "MESSAGE_POLL_VOTE_ADD":
     case "MESSAGE_POLL_VOTE_REMOVE":
       Z = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$1990$channel_id.cljs$core$IFn$_invoke$arity$1(b2));
-      var Ob = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2032$message_id.cljs$core$IFn$_invoke$arity$1(b2));
+      var Ob = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$2033$message_id.cljs$core$IFn$_invoke$arity$1(b2));
       return cljs.core.seq(cljs.core.get.cljs$core$IFn$_invoke$arity$2(
         cljs.core.deref(paradise.engine.fluxer.state._BANG_active_timelines),
         Z
@@ -98295,7 +98305,7 @@ paradise.engine.fluxer.gateway.connect_gateway_BANG_ = function() {
                       return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, ["Fluxer Gateway message parse error:", p], null);
                     }, null),
                     null,
-                    28,
+                    21,
                     null,
                     null,
                     null
@@ -99322,7 +99332,7 @@ paradise.engine.fluxer.media_previews.handle_get_url_preview = function(a2) {
                 v = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(v, 1, null);
                 return cljs.core.some(function(t) {
                   return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs$cst$283$url.cljs$core$IFn$_invoke$arity$1(t), b2) ? t : null;
-                }, cljs$cst$2035$embeds.cljs$core$IFn$_invoke$arity$1(v));
+                }, cljs$cst$2036$embeds.cljs$core$IFn$_invoke$arity$1(v));
               }, u);
             };
           })();
@@ -99639,7 +99649,7 @@ paradise.engine.fluxer.members.audit_opts = function(a2) {
   return "string" !== typeof a2 || clojure.string.blank_QMARK_(clojure.string.trim(a2)) ? null : new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$252$headers, new cljs.core.PersistentArrayMap(null, 1, ["X-Audit-Log-Reason", encodeURIComponent(clojure.string.trim(a2))], null)], null);
 };
 paradise.engine.fluxer.members.role_power_level = function(a2) {
-  var b2 = cljs$cst$2024$position.cljs$core$IFn$_invoke$arity$1(a2);
+  var b2 = cljs$cst$2025$position.cljs$core$IFn$_invoke$arity$1(a2);
   b2 = cljs.core.truth_(b2) ? b2 : 0;
   b2 |= 0;
   a2 = paradise.engine.fluxer.members.bi(cljs$cst$1059$permissions.cljs$core$IFn$_invoke$arity$1(a2));
@@ -99689,16 +99699,16 @@ paradise.engine.fluxer.members.member__GT_entry = function(a2, b2) {
   }, cljs$cst$1025$roles.cljs$core$IFn$_invoke$arity$1(b2))), f = cljs.core.vec(cljs.core.distinct.cljs$core$IFn$_invoke$arity$1(cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function(p) {
     return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(p, c2);
   }, cljs.core.map.cljs$core$IFn$_invoke$arity$2(cljs.core.str, cljs$cst$1025$roles.cljs$core$IFn$_invoke$arity$1(a2))))), e = cljs.core.vec(cljs.core.sort_by.cljs$core$IFn$_invoke$arity$3(function(p) {
-    p = cljs$cst$2024$position.cljs$core$IFn$_invoke$arity$1(p);
+    p = cljs$cst$2025$position.cljs$core$IFn$_invoke$arity$1(p);
     p = cljs.core.truth_(p) ? p : 0;
     return p | 0;
   }, cljs.core._GT_, cljs.core.keep.cljs$core$IFn$_invoke$arity$2(function(p) {
     return cljs.core.get.cljs$core$IFn$_invoke$arity$2(g, p);
   }, f))), h = cljs.core.mapv.cljs$core$IFn$_invoke$arity$2(function(p) {
     var q = cljs.core.PersistentArrayMap, r = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(p)), u = cljs$cst$817$name.cljs$core$IFn$_invoke$arity$1(p), v = paradise.engine.fluxer.members.int_color__GT_hex(cljs$cst$2006$color.cljs$core$IFn$_invoke$arity$1(p));
-    p = cljs$cst$2024$position.cljs$core$IFn$_invoke$arity$1(p);
+    p = cljs$cst$2025$position.cljs$core$IFn$_invoke$arity$1(p);
     p = cljs.core.truth_(p) ? p : 0;
-    return new q(null, 4, [cljs$cst$505$id, r, cljs$cst$817$name, u, cljs$cst$2006$color, v, cljs$cst$2024$position, p | 0], null);
+    return new q(null, 4, [cljs$cst$505$id, r, cljs$cst$817$name, u, cljs$cst$2006$color, v, cljs$cst$2025$position, p | 0], null);
   }, e);
   e = cljs.core.reduce.cljs$core$IFn$_invoke$arity$3(cljs.core.max, 0, cljs.core.map.cljs$core$IFn$_invoke$arity$2(paradise.engine.fluxer.members.role_power_level, e));
   e = cljs.core.truth_(cljs.core.truth_(m) ? cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(k, m) : m) ? 100 : e;
@@ -100236,7 +100246,7 @@ paradise.engine.fluxer.members.handle_fetch_power_level_tags = function(a2) {
           l = cljs.core.PersistentHashMap.fromArrays(l, n);
           n = /* @__PURE__ */ (function() {
             return function(p) {
-              p = cljs$cst$2024$position.cljs$core$IFn$_invoke$arity$1(p);
+              p = cljs$cst$2025$position.cljs$core$IFn$_invoke$arity$1(p);
               p = cljs.core.truth_(p) ? p : 0;
               return p | 0;
             };
@@ -100306,7 +100316,7 @@ paradise.engine.fluxer.members.normalize_role = function(a2, b2) {
     var k = cljs$cst$1059$permissions.cljs$core$IFn$_invoke$arity$1(b2);
     return cljs.core.truth_(k) ? k : "0";
   })());
-  return cljs.core.PersistentHashMap.fromArrays([cljs$cst$1059$permissions, cljs$cst$2006$color, cljs$cst$817$name, cljs$cst$2464$deletable_QMARK_, cljs$cst$2465$raw_permissions, cljs$cst$2466$managed_QMARK_, cljs$cst$1023$power_level, cljs$cst$505$id, cljs$cst$2467$everyone_QMARK_, cljs$cst$2024$position, cljs$cst$2468$hoist_QMARK_, cljs$cst$2469$mentionable_QMARK_], [
+  return cljs.core.PersistentHashMap.fromArrays([cljs$cst$1059$permissions, cljs$cst$2006$color, cljs$cst$817$name, cljs$cst$2464$deletable_QMARK_, cljs$cst$2465$raw_permissions, cljs$cst$2466$managed_QMARK_, cljs$cst$1023$power_level, cljs$cst$505$id, cljs$cst$2467$everyone_QMARK_, cljs$cst$2025$position, cljs$cst$2468$hoist_QMARK_, cljs$cst$2469$mentionable_QMARK_], [
     paradise.engine.fluxer.members.bitfield__GT_perm_map(d),
     paradise.engine.fluxer.members.int_color__GT_hex(cljs$cst$2006$color.cljs$core$IFn$_invoke$arity$1(b2)),
     (function() {
@@ -100320,7 +100330,7 @@ paradise.engine.fluxer.members.normalize_role = function(a2, b2) {
     c2,
     a2,
     a2 ? -1 : (function() {
-      var k = cljs$cst$2024$position.cljs$core$IFn$_invoke$arity$1(b2);
+      var k = cljs$cst$2025$position.cljs$core$IFn$_invoke$arity$1(b2);
       return cljs.core.truth_(k) ? k : 0;
     })() | 0,
     cljs.core.boolean$(cljs$cst$2471$hoist.cljs$core$IFn$_invoke$arity$1(b2)),
@@ -100616,7 +100626,7 @@ paradise.engine.fluxer.members.build_roles_and_perms_state_BANG_ = function(a2) 
                 p
               ], null);
             }, g)), h = cljs.core.vec(cljs.core.sort_by.cljs$core$IFn$_invoke$arity$2(function(p) {
-              return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.core.truth_(cljs$cst$2467$everyone_QMARK_.cljs$core$IFn$_invoke$arity$1(p)) ? 1 : 0, -cljs$cst$2024$position.cljs$core$IFn$_invoke$arity$1(p)], null);
+              return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.core.truth_(cljs$cst$2467$everyone_QMARK_.cljs$core$IFn$_invoke$arity$1(p)) ? 1 : 0, -cljs$cst$2025$position.cljs$core$IFn$_invoke$arity$1(p)], null);
             }, cljs.core.map.cljs$core$IFn$_invoke$arity$2(function(p) {
               return paradise.engine.fluxer.members.normalize_role(d, p);
             }, g))), l = cljs.core.truth_(c2) ? cljs.core.get.cljs$core$IFn$_invoke$arity$3(
@@ -100751,7 +100761,7 @@ paradise.engine.fluxer.members.handle_upsert_role = function(a2) {
           return cljs$cst$193$recur;
         }
         if (74 === e) {
-          var u = f[9], v = f[10], t = f[11], y = f[12], A = f[13], x = f[14], C = cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(u), I = cljs.core.str.cljs$core$IFn$_invoke$arity$1(C), w = new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [v, cljs$cst$1025$roles], null), B = /* @__PURE__ */ (function() {
+          var u = f[9], v = f[10], t = f[12], y = f[13], A = f[14], x = f[15], C = cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(u), I = cljs.core.str.cljs$core$IFn$_invoke$arity$1(C), w = new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [v, cljs$cst$1025$roles], null), B = /* @__PURE__ */ (function() {
             var Cc = u;
             return function(Dc) {
               Dc = cljs.core.remove.cljs$core$IFn$_invoke$arity$2(function(Jc) {
@@ -100783,9 +100793,9 @@ paradise.engine.fluxer.members.handle_upsert_role = function(a2) {
           return cljs$cst$193$recur;
         }
         if (20 === e) {
-          y = f[12];
+          y = f[13];
           var P = f[18], G = f[2], K = cljs.core.PersistentHashMap.fromArrays([cljs$cst$1059$permissions], [G]), M = cljs.core.not(y);
-          f[15] = G;
+          f[16] = G;
           f[19] = K;
           f[18] = M;
           l = f;
@@ -100800,7 +100810,7 @@ paradise.engine.fluxer.members.handle_upsert_role = function(a2) {
         }
         if (58 === e) {
           v = f[10];
-          x = f[14];
+          x = f[15];
           var R = ["/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(v), "/roles"].join(""), S = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
             cljs$cst$1980$post,
             R,
@@ -100895,7 +100905,7 @@ paradise.engine.fluxer.members.handle_upsert_role = function(a2) {
           return cljs$cst$193$recur;
         }
         if (50 === e) {
-          y = f[12];
+          y = f[13];
           var ta = f[30];
           fa = f[2];
           var yb = cljs.core.not(y);
@@ -100935,7 +100945,7 @@ paradise.engine.fluxer.members.handle_upsert_role = function(a2) {
           Pa[1] = 41;
           return cljs$cst$193$recur;
         }
-        if (56 === e) return t = f[11], x = f[2], f[14] = x, l = f, cljs.core.truth_(t) ? l[1] = 57 : l[1] = 58, cljs$cst$193$recur;
+        if (56 === e) return t = f[12], x = f[2], f[15] = x, l = f, cljs.core.truth_(t) ? l[1] = 57 : l[1] = 58, cljs$cst$193$recur;
         if (33 === e) {
           var sb = null == cljs$cst$817$name.cljs$core$IFn$_invoke$arity$1(c2), ab = cljs.core.not(sb), Ta = l = f;
           Ta[2] = ab;
@@ -100949,7 +100959,7 @@ paradise.engine.fluxer.members.handle_upsert_role = function(a2) {
           return cljs$cst$193$recur;
         }
         if (22 === e) {
-          A = f[13];
+          A = f[14];
           va = f[23];
           var tb = cljs$cst$1059$permissions.cljs$core$IFn$_invoke$arity$1(A);
           f[23] = tb;
@@ -100990,7 +101000,7 @@ paradise.engine.fluxer.members.handle_upsert_role = function(a2) {
           return cljs$cst$193$recur;
         }
         if (44 === e) {
-          y = f[12];
+          y = f[13];
           Ha = f[25];
           Ia = f[2];
           var Bb = cljs.core.not(y);
@@ -101007,7 +101017,7 @@ paradise.engine.fluxer.members.handle_upsert_role = function(a2) {
           return cljs$cst$193$recur;
         }
         if (28 === e) {
-          A = f[13];
+          A = f[14];
           var vb = f[35], fb = cljs$cst$1059$permissions.cljs$core$IFn$_invoke$arity$1(A);
           f[35] = fb;
           l = f;
@@ -101037,7 +101047,7 @@ paradise.engine.fluxer.members.handle_upsert_role = function(a2) {
         if (17 === e) {
           y = f[2];
           var hb = cljs$cst$1059$permissions.cljs$core$IFn$_invoke$arity$1(c2), Wa = cljs.core.map_QMARK_(hb);
-          f[12] = y;
+          f[13] = y;
           l = f;
           l[1] = Wa ? 18 : 19;
           return cljs$cst$193$recur;
@@ -101060,7 +101070,7 @@ paradise.engine.fluxer.members.handle_upsert_role = function(a2) {
           v = f[10];
           f[4] = cljs.core.cons(5, f[4]);
           var db = paradise.engine.fluxer.members.resolve_room_context(b2), ba = cljs.core.__destructure_map(db), Ba = cljs.core.get.cljs$core$IFn$_invoke$arity$2(ba, cljs$cst$2462$gid), pa = cljs.core.not(Ba);
-          f[16] = ba;
+          f[11] = ba;
           f[10] = Ba;
           l = f;
           l[1] = pa ? 6 : 7;
@@ -101113,10 +101123,10 @@ paradise.engine.fluxer.members.handle_upsert_role = function(a2) {
         }
         if (57 === e) {
           v = f[10];
-          t = f[11];
-          x = f[14];
+          t = f[12];
+          x = f[15];
           var Pb = ["/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(v), "/roles/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(t)].join(""), Wb = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
-            cljs$cst$2025$patch,
+            cljs$cst$2026$patch,
             Pb,
             x
           ), Jb = cljs.core.async.interop.p__GT_c(Wb);
@@ -101161,7 +101171,7 @@ paradise.engine.fluxer.members.handle_upsert_role = function(a2) {
         }
         if (14 === e) {
           v = f[10];
-          t = f[11];
+          t = f[12];
           aa = f[28];
           var Mb = f[2], bc = /* @__PURE__ */ (function() {
             return function(Cc) {
@@ -101177,8 +101187,8 @@ paradise.engine.fluxer.members.handle_upsert_role = function(a2) {
           ), fc = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(Zb, lc);
           A = cljs.core.some(bc, fc);
           var $b = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(Mb, v);
-          f[11] = Mb;
-          f[13] = A;
+          f[12] = Mb;
+          f[14] = A;
           f[28] = $b;
           l = f;
           l[1] = $b ? 15 : 16;
@@ -101210,7 +101220,7 @@ paradise.engine.fluxer.members.handle_upsert_role = function(a2) {
           return cljs$cst$193$recur;
         }
         if (16 === e) {
-          A = f[13];
+          A = f[14];
           var rc = cljs$cst$817$name.cljs$core$IFn$_invoke$arity$1(A), jc = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(rc, "@everyone"), kc = l = f;
           kc[2] = jc;
           kc[1] = 17;
@@ -101225,7 +101235,7 @@ paradise.engine.fluxer.members.handle_upsert_role = function(a2) {
           return cljs$cst$193$recur;
         }
         if (38 === e) {
-          y = f[12];
+          y = f[13];
           Va = f[32];
           Da = f[2];
           var qc = cljs.core.not(y);
@@ -101382,7 +101392,7 @@ paradise.engine.fluxer.members.handle_delete_role = function(a2) {
         if (7 === e) {
           var h = f[7], l = f[8];
           e = ["/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(h), "/roles/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(l)].join("");
-          e = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2026$delete, e);
+          e = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2027$delete, e);
           e = cljs.core.async.interop.p__GT_c(e);
           return cljs.core.async.impl.ioc_helpers.take_BANG_(f, 9, e);
         }
@@ -101493,14 +101503,14 @@ paradise.engine.fluxer.members.handle_reorder_roles = function(a2) {
           var n = cljs.core.count(e);
           l = /* @__PURE__ */ (function() {
             return function(q, r) {
-              return new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$505$id, r, cljs$cst$2024$position, n - q], null);
+              return new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$505$id, r, cljs$cst$2025$position, n - q], null);
             };
           })();
           e = cljs.core.map_indexed.cljs$core$IFn$_invoke$arity$2(l, e);
           e = cljs.core.vec(e);
           l = ["/guilds/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(h), "/roles"].join("");
           e = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
-            cljs$cst$2025$patch,
+            cljs$cst$2026$patch,
             l,
             e
           );
@@ -101848,7 +101858,7 @@ paradise.engine.fluxer.members.handle_update_room_permissions = function(a2) {
           T = e[14];
           X = e[19];
           var cb = cljs$cst$505$id.cljs$core$IFn$_invoke$arity$1(d), Da = cljs.core.str.cljs$core$IFn$_invoke$arity$1(cb), ob = ["/channels/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(T), "/permissions/", cljs.core.str.cljs$core$IFn$_invoke$arity$1(Da)].join(""), pb = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(
-            cljs$cst$2026$delete,
+            cljs$cst$2027$delete,
             ob
           ), zb = cljs.core.async.interop.p__GT_c(pb);
           e[19] = Da;
@@ -102087,7 +102097,7 @@ paradise.engine.fluxer.members.handle_set_member_roles = function(a2) {
             cljs.core.str.cljs$core$IFn$_invoke$arity$1(l)
           ].join("");
           var p = cljs.core.PersistentHashMap.fromArrays([cljs$cst$1025$roles], [n]);
-          h = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2025$patch, h, p);
+          h = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2026$patch, h, p);
           h = cljs.core.async.interop.p__GT_c(h);
           return cljs.core.async.impl.ioc_helpers.take_BANG_(e, 9, h);
         }
@@ -102225,7 +102235,7 @@ paradise.engine.fluxer.members.handle_kick_member = function(a2) {
             cljs.core.str.cljs$core$IFn$_invoke$arity$1(n)
           ].join("");
           l = paradise.engine.fluxer.members.audit_opts(d);
-          h = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$4(cljs$cst$2026$delete, h, null, l);
+          h = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$4(cljs$cst$2027$delete, h, null, l);
           h = cljs.core.async.interop.p__GT_c(h);
           return cljs.core.async.impl.ioc_helpers.take_BANG_(e, 9, h);
         }
@@ -102459,7 +102469,7 @@ paradise.engine.fluxer.members.handle_unban_member = function(a2) {
             cljs.core.str.cljs$core$IFn$_invoke$arity$1(h)
           ].join("");
           var l = paradise.engine.fluxer.members.audit_opts(d);
-          h = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$4(cljs$cst$2026$delete, h, null, l);
+          h = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$4(cljs$cst$2027$delete, h, null, l);
           h = cljs.core.async.interop.p__GT_c(h);
           return cljs.core.async.impl.ioc_helpers.take_BANG_(e, 9, h);
         }
@@ -102666,7 +102676,7 @@ paradise.engine.fluxer.members.highest_role_position = function(a2, b2, c2) {
     cljs.core.max,
     -1,
     cljs.core.map.cljs$core$IFn$_invoke$arity$2(function(k) {
-      k = cljs$cst$2024$position.cljs$core$IFn$_invoke$arity$1(k);
+      k = cljs$cst$2025$position.cljs$core$IFn$_invoke$arity$1(k);
       k = cljs.core.truth_(k) ? k : 0;
       return k | 0;
     }, a2)
@@ -104346,7 +104356,7 @@ paradise.engine.fluxer.settings.handle_clear_all_pushers = function(a2) {
         if (6 === g) return g = m[7], g = m[8], f = m[2], g = f instanceof cljs.core.ExceptionInfo, m[7] = f, m[8] = g, cljs.core.truth_(g) ? m[1] = 7 : m[1] = 8, cljs$cst$193$recur;
         if (3 === g) return cljs.core.async.impl.ioc_helpers.return_chan(m, m[2]);
         if (12 === g) return f = m[2], g = cljs.core.PersistentHashMap.fromArrays([cljs$cst$109$status], ["success"]), m[4] = cljs.core.rest(m[4]), m[9] = f, m[2] = g, m[1] = 3, cljs$cst$193$recur;
-        if (2 === g) return m[4] = cljs.core.cons(5, m[4]), g = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2026$delete, "/users/@me/push/subscriptions"), f = /* @__PURE__ */ (function() {
+        if (2 === g) return m[4] = cljs.core.cons(5, m[4]), g = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$2(cljs$cst$2027$delete, "/users/@me/push/subscriptions"), f = /* @__PURE__ */ (function() {
           return function(e) {
             return null;
           };
@@ -105167,7 +105177,7 @@ paradise.engine.fluxer.core.handle_bootstrap = function(a2) {
             return function() {
               return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, ["Fluxer bootstrap exception:", Ga], null);
             };
-          })(), Ha = new cljs.core.Delay(ra, null), la = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.fluxer.core", "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/core.cljs", 281, 11, cljs$cst$1917$p, cljs$cst$1828$auto, Ha, null, 29, null, null, null), ia = [
+          })(), Ha = new cljs.core.Delay(ra, null), la = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.fluxer.core", "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/core.cljs", 281, 11, cljs$cst$1917$p, cljs$cst$1828$auto, Ha, null, 22, null, null, null), ia = [
             cljs$cst$109$status,
             cljs$cst$257$msg
           ], na = cljs.core.str.cljs$core$IFn$_invoke$arity$1(Ga), ib = cljs.core.PersistentHashMap.fromArrays(ia, [cljs$cst$236$error, na]);
@@ -106170,7 +106180,7 @@ paradise.engine.fluxer.core.handle_login = function(a2) {
             };
           })();
           g = new cljs.core.Delay(g, null);
-          f = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.fluxer.core", "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/core.cljs", 617, 11, cljs$cst$1917$p, cljs$cst$1828$auto, g, null, 30, null, null, null);
+          f = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.fluxer.core", "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/core.cljs", 617, 11, cljs$cst$1917$p, cljs$cst$1828$auto, g, null, 23, null, null, null);
           g = cljs.core.ex_cause(h);
           m[10] = h;
           m[12] = f;
@@ -106751,7 +106761,7 @@ paradise.engine.fluxer.core.handle_start_sync = function(a2) {
             };
           })();
           g = new cljs.core.Delay(g, null);
-          g = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.fluxer.core", "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/core.cljs", 671, 11, cljs$cst$1917$p, cljs$cst$1828$auto, g, null, 31, null, null, null);
+          g = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.fluxer.core", "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/core.cljs", 671, 11, cljs$cst$1917$p, cljs$cst$1828$auto, g, null, 24, null, null, null);
           var e = [
             cljs$cst$109$status,
             cljs$cst$257$msg
@@ -107937,12 +107947,12 @@ paradise.engine.fluxer.core.handle_set_presence = function(a2) {
           n = e[2];
           l = cljs.core.reset_BANG_(paradise.engine.fluxer.state._BANG_own_status, q);
           h = paradise.engine.fluxer.gateway.set_gateway_presence_BANG_.cljs$core$IFn$_invoke$arity$2(q, h);
-          n = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2025$patch, "/users/@me/settings", n);
+          n = paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2026$patch, "/users/@me/settings", n);
           p = /* @__PURE__ */ (function() {
             var u = q, v = r;
             return function(t) {
               return cljs.core.truth_(v) ? promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
-                cljs$cst$2025$patch,
+                cljs$cst$2026$patch,
                 "/users/@me/settings",
                 new cljs.core.PersistentArrayMap(null, 1, [cljs$cst$109$status, u], null)
               ), function(y) {
@@ -108011,20 +108021,20 @@ paradise.engine.fluxer.core.handle_set_presence = function(a2) {
 };
 paradise.engine.fluxer.core.patch_fluxer_profile_BANG_ = function(a2, b2) {
   var c2 = cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([a2, b2], 0));
-  return cljs.core.empty_QMARK_(c2) ? promesa.core.resolved(null) : cljs.core.empty_QMARK_(b2) ? paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2025$patch, "/users/@me", a2) : promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(promesa.core.then.cljs$core$IFn$_invoke$arity$2(paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
-    cljs$cst$2025$patch,
+  return cljs.core.empty_QMARK_(c2) ? promesa.core.resolved(null) : cljs.core.empty_QMARK_(b2) ? paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2026$patch, "/users/@me", a2) : promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(promesa.core.then.cljs$core$IFn$_invoke$arity$2(paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(
+    cljs$cst$2026$patch,
     "/users/@me",
     c2
   ), function(d) {
-    return promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2025$patch, "/users/@me/profile", b2), function(k) {
+    return promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2026$patch, "/users/@me/profile", b2), function(k) {
       return d;
     });
   }), function(d) {
     return promesa.protocols._mcat(promesa.protocols._promise(null), function(k) {
       return promesa.protocols._mcat(
-        promesa.protocols._promise(cljs.core.seq(a2) ? paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2025$patch, "/users/@me", a2) : null),
+        promesa.protocols._promise(cljs.core.seq(a2) ? paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2026$patch, "/users/@me", a2) : null),
         function(m) {
-          return promesa.protocols._promise(promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2025$patch, "/users/@me/profile", b2), function(g) {
+          return promesa.protocols._promise(promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(paradise.engine.fluxer.api.request_BANG_.cljs$core$IFn$_invoke$arity$3(cljs$cst$2026$patch, "/users/@me/profile", b2), function(g) {
             throw d;
           }));
         }
@@ -108167,7 +108177,7 @@ paradise.engine.fluxer.core.handle_update_profile = function(a2) {
                 null
               );
             };
-          })(), ea = new cljs.core.Delay(da, null), Ea = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.fluxer.core", "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/core.cljs", 842, 11, cljs$cst$1917$p, cljs$cst$1828$auto, ea, null, 32, null, null, null);
+          })(), ea = new cljs.core.Delay(da, null), Ea = taoensso.timbre._log_BANG_.cljs$core$IFn$_invoke$arity$14(taoensso.timbre._STAR_config_STAR_, cljs$cst$236$error, "paradise.engine.fluxer.core", "file:/workspace/Code/Fluxer-Engine/src/paradise/engine/fluxer/core.cljs", 842, 11, cljs$cst$1917$p, cljs$cst$1828$auto, ea, null, 25, null, null, null);
           J = [cljs$cst$109$status, cljs$cst$257$msg];
           var xa = Ua.message;
           t[19] = Ua;
@@ -108820,7 +108830,7 @@ paradise.engine.fluxer.core.handle_logout_client = function(a2) {
             cljs$cst$1828$auto,
             f,
             null,
-            33,
+            26,
             null,
             null,
             null
