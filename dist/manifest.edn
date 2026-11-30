@@ -22,9 +22,9 @@
  {:login
   {:requires-proxy true
    :fields
-   [{:id :homeserver      :label "Homeserver"           :type :text     :default "https://fluxer.app"}
-    {:id :username        :label "Email or Username"    :type :text}
-    {:id :password        :label "Password"             :type :password}
+   [{:id :homeserver      :label "Homeserver"           :type :text     :default "https://fluxer.app" :autocomplete "url" :input-mode "url"}
+    {:id :username        :label "Email or Username"    :type :text     :autocomplete "username" :input-mode "email"}
+    {:id :password        :label "Password"             :type :password :autocomplete "current-password"}
     {:id :browser-handoff :label "Sign in with Browser" :type :action   :action-id :browser-handoff}]
    :register {:prompt    "Need an account? "
               :label     "Register"
