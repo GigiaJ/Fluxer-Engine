@@ -1,0 +1,1 @@
+{:id :fluxer-core-settings, :name "Fluxer Core Settings", :version "0.1.0", :description "Fluxer sign-in info, MFA & active sessions, privacy controls, connected accounts, and developer applications.", :author "Paradise Chat", :path "plugin.edn"}

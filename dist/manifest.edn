@@ -7,6 +7,8 @@
  :deps-sym paradise/fluxer-engine
  :config-key "fluxer"
  :path "/engine-fluxer.js"
+ :wasm "/engine-fluxer.wasm"
+ :native {:linux-x86_64 "/engine-fluxer-linux-x86_64.so"}
  :i18n "./i18n-fluxer.edn"
  :shadow-module {:entries [paradise.engine.fluxer.core]
                  :web-worker true
@@ -18,6 +20,9 @@
                :to "call-driver-fluxer.js"}
               {:from "dist/call-encoder-fluxer.js"
                :to "call-encoder-fluxer.js"}]
+ :plugins [{:id :fluxer-core-settings
+            :manifest "./plugins/fluxer-core-settings/manifest.edn"
+            :default-enabled? true}]
  :engine-config
  {:login
   {:requires-proxy true
