@@ -15117,10 +15117,23 @@ var qK = function(a) {
 var xO = function(a) {
   return zg(a) ? (a = oK(Sk(a, Ega), 0), zg(a) && y(a) ? a : null) : null;
 };
+var yO = function(a) {
+  if (zg(a)) {
+    var b = R.g(a);
+    switch (b instanceof H ? b.fa : null) {
+      case "success":
+        return a = zg(Ep.g(a)) ? oK(Sk(Ep.g(a), Fga), 0) : null, new r(null, 2, [R, bL, Ep, u(a) ? a : di], null);
+      case "error":
+        return new r(null, 1, [R, Ui], null);
+      default:
+        return null;
+    }
+  } else return null;
+};
 var CO = function(a) {
   if (zg(a)) {
-    var b = F(a, yO) ? M.j(di, yO, Ig(yO.g(a))) : di;
-    a = F(a, zO) ? M.j(b, zO, Ig(zO.g(a))) : b;
+    var b = F(a, zO) ? M.j(di, zO, Ig(zO.g(a))) : di;
+    a = F(a, DO) ? M.j(b, DO, Ig(DO.g(a))) : b;
     return y(a) ? a : null;
   }
   return null;
@@ -15131,11 +15144,11 @@ var rK = function(a) {
 var lP = function(a) {
   if (zg(a)) switch (vO.g(a)) {
     case 2:
-      return zg(DO.g(a)) ? a : null;
+      return zg(EO.g(a)) ? a : null;
     case 1:
-      var b = EO.g(a), e = FO.g(a), l = lO.g(a), n = GO.g(a), p = HO.g(a), f = (function() {
-        var d = new r(null, 6, [IO, sj((function() {
-          var c = IO.g(a);
+      var b = FO.g(a), e = GO.g(a), l = lO.g(a), n = HO.g(a), p = IO.g(a), f = (function() {
+        var d = new r(null, 6, [KO, sj((function() {
+          var c = KO.g(a);
           return u(c) ? c : Qi;
         })()), gF, (function() {
           var c = gF.g(a);
@@ -15150,163 +15163,167 @@ var lP = function(a) {
           var c = dF.g(a);
           return u(c) ? c : Qi;
         })()), JO, (function() {
-          var c = KO.g(a);
+          var c = LO.g(a);
           return u(c) ? c : di;
         })()], null);
-        d = zg(b) ? M.j(d, EO, b) : d;
-        d = y(e) ? M.j(d, FO, sj(e)) : d;
-        d = zg(l) ? M.j(d, LO, l) : d;
-        d = null != n ? M.j(d, QO, n) : d;
-        return "string" === typeof p ? M.j(d, $O, p) : d;
+        d = zg(b) ? M.j(d, FO, b) : d;
+        d = y(e) ? M.j(
+          d,
+          GO,
+          sj(e)
+        ) : d;
+        d = zg(l) ? M.j(d, QO, l) : d;
+        d = null != n ? M.j(d, $O, n) : d;
+        return "string" === typeof p ? M.j(d, dP, p) : d;
       })();
-      f = new r(null, 5, [vO, 2, dP, dP.g(a), Ox, Ox.g(a), uO, Ig(uO.g(a)), DO, f], null);
-      return zg(hP.g(a)) ? M.j(f, uL, hP.g(a)) : f;
+      f = new r(null, 5, [vO, 2, hP, hP.g(a), Ox, Ox.g(a), uO, Ig(uO.g(a)), EO, f], null);
+      return zg(oP.g(a)) ? M.j(f, uL, oP.g(a)) : f;
     default:
       return null;
   }
   else return null;
 };
 var rP = function(a) {
-  var b = zg(a) ? DO.g(a) : null;
-  return u(b) ? F(b, oP) || F(b, pP) || F(b, qP) ? new r(null, 3, [cF, (function() {
-    var e = qP.g(b);
-    e = null == e ? null : v.g(e);
-    return null == e ? null : gi(e);
-  })(), Bx, (function() {
-    var e = pP.g(b);
-    e = null == e ? null : v.g(e);
-    return null == e ? null : gi(e);
-  })(), wO, (function() {
-    var e = oP.g(b);
-    e = null == e ? null : v.g(e);
-    e = null == e ? null : gi(e);
-    return u(e) ? e : "people";
-  })()], null) : null : null;
+  var b = zg(a) ? EO.g(a) : null;
+  return u(b) ? F(b, pP) || F(b, qP) || F(b, tP) ? new r(null, 3, [
+    cF,
+    (function() {
+      var e = tP.g(b);
+      e = null == e ? null : v.g(e);
+      return null == e ? null : gi(e);
+    })(),
+    Bx,
+    (function() {
+      var e = qP.g(b);
+      e = null == e ? null : v.g(e);
+      return null == e ? null : gi(e);
+    })(),
+    wO,
+    (function() {
+      var e = pP.g(b);
+      e = null == e ? null : v.g(e);
+      e = null == e ? null : gi(e);
+      return u(e) ? e : "people";
+    })()
+  ], null) : null : null;
 };
 var sP = function(a) {
   return [v.g(a), "::vzl1"].join("");
 };
 var Gga = function(a, b) {
   return "string" === typeof a && 0 < If(a) && zg(b) && IL.g(b) instanceof ArrayBuffer && 0 < IL.g(b).byteLength && 1 >= (function() {
-    var e = Fga.g(b);
+    var e = Hga.g(b);
     return u(e) ? e : 0;
   })() ? { roomId: a, buffer: IL.g(b), abiVersion: (function() {
-    var e = tP.g(b);
+    var e = FP.g(b);
     return u(e) ? e : 0;
-  })(), totalCount: FP.g(b), firstId: JP.g(b), lastId: SP.g(b) } : null;
+  })(), totalCount: JP.g(b), firstId: SP.g(b), lastId: UP.g(b) } : null;
 };
 var hL = function(a, b) {
   if (jN()) {
     var e = DK.l(Vf([a]));
     if (u(e)) {
       var l = Iz(a), n = (function() {
-        var ea = DO.g(b);
-        return u(ea) ? ea : b;
+        var T = EO.g(b);
+        return u(T) ? T : b;
       })();
       a = (function() {
-        var ea = uL.g(b);
-        return u(ea) ? ea : hP.g(b);
+        var T = uL.g(b);
+        return u(T) ? T : oP.g(b);
       })();
       var p = zg(a) ? HK.l(Vf([a])) : null;
-      a = u(u(p) ? zg(a) : p) ? Gga(Bx.g(p), UP.g(a)) : null;
+      a = u(u(p) ? zg(a) : p) ? Gga(Bx.g(p), VP.g(a)) : null;
       var f = (function() {
-        var ea = LO.g(n);
-        return u(ea) ? ea : lO.g(n);
-      })(), d = TK.l(Vf([f])), c = FO.g(n), g = y(c) ? (function() {
-        var ea = oK(sj(c), 0);
-        return y(ea) ? ea : null;
-      })() : null, h = EO.g(n), m = zg(h) && (y(Gz.g(h)) || y(VD.g(h))) ? (function() {
-        var ea = oK(h, 0);
-        return zg(ea) && y(ea) ? ea : null;
-      })() : null, q = F(n, QO) ? QO.g(n) : GO.g(n), t = F(n, $O) ? $O.g(n) : HO.g(n), x = (function() {
-        var ea = JO.g(n);
-        return u(ea) ? ea : KO.g(n);
+        var T = QO.g(n);
+        return u(T) ? T : lO.g(n);
+      })(), d = TK.l(Vf([f])), c = GO.g(n), g = y(c) ? (function() {
+        var T = oK(sj(c), 0);
+        return y(T) ? T : null;
+      })() : null, h = FO.g(n), m = zg(h) && (y(Gz.g(h)) || y(VD.g(h))) ? (function() {
+        var T = oK(h, 0);
+        return zg(T) && y(T) ? T : null;
+      })() : null, q = F(n, $O) ? $O.g(n) : HO.g(n), t = F(n, dP) ? dP.g(n) : IO.g(n), x = (function() {
+        var T = JO.g(n);
+        return u(T) ? T : LO.g(n);
       })();
-      f = VP.g(n);
-      var A = y(f) ? Xj.j(Qi, qA.h(ti(function(ea) {
-        ea = null == ea ? null : v.g(ea);
-        return null == ea ? null : gi(ea);
+      f = dQ.g(n);
+      var A = y(f) ? Xj.j(Qi, qA.h(ti(function(T) {
+        T = null == T ? null : v.g(T);
+        return null == T ? null : gi(T);
       }), Dga()), f) : null;
       f = XP.g(n);
-      var E = zg(f) ? ah(
-        function(ea, T, ua) {
-          ua = cQ.l(Vf([ua]));
-          return u(ua) ? M.j(ea, T, ua) : ea;
-        },
-        di,
-        f
-      ) : null;
-      f = dQ.g(n);
-      var C = zg(f) ? ah(function(ea, T, ua) {
-        ua = eQ.l(Vf([ua]));
-        return u(ua) ? M.j(ea, T, ua) : ea;
-      }, di, f) : null, G = F(n, oP) || F(n, pP) || F(n, qP), P = (function() {
-        var ea = qP.g(n);
-        ea = null == ea ? null : v.g(ea);
-        return null == ea ? null : gi(ea);
-      })(), W = (function() {
-        var ea = pP.g(n);
-        ea = null == ea ? null : v.g(ea);
-        return null == ea ? null : gi(ea);
+      var E = zg(f) ? ah(function(T, ua, xa) {
+        xa = cQ.l(Vf([xa]));
+        return u(xa) ? M.j(T, ua, xa) : T;
+      }, di, f) : null;
+      f = gQ.g(n);
+      var C = zg(f) ? ah(function(T, ua, xa) {
+        xa = eQ.l(Vf([xa]));
+        return u(xa) ? M.j(T, ua, xa) : T;
+      }, di, f) : null;
+      f = rT.g(n);
+      var G = zg(f) ? ah(function(T, ua, xa) {
+        return "string" === typeof ua && 50 > If(T) ? (xa = hQ.l(Vf([xa])), u(xa) ? M.j(T, ua, xa) : T) : T;
+      }, di, f) : null, P = F(n, pP) || F(n, qP) || F(n, tP), W = (function() {
+        var T = tP.g(n);
+        T = null == T ? null : v.g(T);
+        return null == T ? null : gi(T);
       })(), U = (function() {
-        var ea = oP.g(n);
-        ea = null == ea ? null : v.g(ea);
-        ea = null == ea ? null : gi(ea);
-        return u(ea) ? ea : "people";
+        var T = qP.g(n);
+        T = null == T ? null : v.g(T);
+        return null == T ? null : gi(T);
       })(), Y = (function() {
-        var ea = new r(null, 6, [
-          IO,
-          Ri(gL, (function() {
-            var T = IO.g(n);
-            return u(T) ? T : Qi;
-          })()),
-          gF,
-          ah(function(T, ua, xa) {
-            xa = gL.l(Vf([xa]));
-            return u(xa) ? M.j(T, ua, xa) : T;
-          }, di, (function() {
-            var T = gF.g(n);
-            return u(T) ? T : di;
-          })()),
-          iO,
-          (function() {
-            var T = iO.g(n);
-            return u(T) ? T : di;
-          })(),
-          qO,
-          (function() {
-            var T = qO.g(n);
-            return u(T) ? T : di;
-          })(),
-          dF,
-          Ri(gL, (function() {
-            var T = dF.g(n);
-            return u(T) ? T : Qi;
-          })()),
-          JO,
-          ah(function(T, ua, xa) {
-            xa = gL.l(Vf([xa]));
-            return u(xa) ? M.j(T, ua, xa) : T;
-          }, di, u(x) ? x : di)
-        ], null);
-        ea = u(m) ? M.j(ea, EO, m) : ea;
-        ea = u(g) ? M.j(ea, FO, g) : ea;
-        ea = u(d) ? M.j(ea, LO, d) : ea;
-        ea = null != q ? M.j(ea, QO, q) : ea;
-        ea = "string" === typeof t ? M.j(ea, $O, t) : ea;
-        ea = y(A) ? M.j(ea, VP, A) : ea;
-        ea = y(E) ? M.j(ea, XP, E) : ea;
-        ea = y(C) ? M.j(ea, dQ, C) : ea;
-        return G ? M.l(ea, qP, P, Vf([pP, W, oP, U])) : ea;
+        var T = pP.g(n);
+        T = null == T ? null : v.g(T);
+        T = null == T ? null : gi(T);
+        return u(T) ? T : "people";
       })(), V = (function() {
-        var ea = new r(null, 5, [vO, 2, dP, yh(), Ox, l, uO, Ig(uO.g(b)), DO, Y], null);
-        return u(p) ? M.j(ea, uL, p) : ea;
+        var T = new r(null, 6, [KO, Ri(gL, (function() {
+          var ua = KO.g(n);
+          return u(ua) ? ua : Qi;
+        })()), gF, ah(function(ua, xa, ya) {
+          ya = gL.l(Vf([ya]));
+          return u(ya) ? M.j(ua, xa, ya) : ua;
+        }, di, (function() {
+          var ua = gF.g(n);
+          return u(ua) ? ua : di;
+        })()), iO, (function() {
+          var ua = iO.g(n);
+          return u(ua) ? ua : di;
+        })(), qO, (function() {
+          var ua = qO.g(n);
+          return u(ua) ? ua : di;
+        })(), dF, Ri(gL, (function() {
+          var ua = dF.g(n);
+          return u(ua) ? ua : Qi;
+        })()), JO, ah(function(ua, xa, ya) {
+          ya = gL.l(Vf([ya]));
+          return u(ya) ? M.j(ua, xa, ya) : ua;
+        }, di, u(x) ? x : di)], null);
+        T = u(m) ? M.j(T, FO, m) : T;
+        T = u(g) ? M.j(T, GO, g) : T;
+        T = u(d) ? M.j(T, QO, d) : T;
+        T = null != q ? M.j(T, $O, q) : T;
+        T = "string" === typeof t ? M.j(T, dP, t) : T;
+        T = y(A) ? M.j(T, dQ, A) : T;
+        T = y(E) ? M.j(T, XP, E) : T;
+        T = y(C) ? M.j(T, gQ, C) : T;
+        T = y(G) ? M.j(T, rT, G) : T;
+        return P ? M.l(T, tP, W, Vf([qP, U, pP, Y])) : T;
+      })(), ea = (function() {
+        var T = new r(
+          null,
+          5,
+          [vO, 2, hP, yh(), Ox, l, uO, Ig(uO.g(b)), EO, V],
+          null
+        );
+        return u(p) ? M.j(T, uL, p) : T;
       })();
       f = mK();
-      V = mN(f, "shells", Yl.l(Vf([V])), e);
+      ea = mN(f, "shells", Yl.l(Vf([ea])), e);
       e = sP(e);
       e = u(a) ? mN(f, "shells", a, e) : qN(f, "shells", e);
-      return Re(Ie(Cp(new I(null, 2, 5, J, [V, Zo(e, qi(null))], null)), z), qi(null));
+      return Re(Ie(Cp(new I(null, 2, 5, J, [ea, Zo(e, qi(null))], null)), z), qi(null));
     }
   }
   return S(null);
@@ -15329,25 +15346,25 @@ var nP = function(a, b) {
   return tga(a, b);
 };
 var NN = function(a, b) {
-  return u(u(b) ? oa(b, "data-emote") || oa(b, "mention://") : b) ? dp(Mn(Mn(
-    Mn(Mn(Mn(Mn(Mn(Mn(Mn(Mn(b, /<img[^>]*?alt=":?([A-Za-z0-9_]+):?"[^>]*?src="([^"]+)"[^>]*?>/, function(e) {
-      var l = jg(e, 0, null), n = jg(e, 1, null);
-      e = jg(e, 2, null);
-      l = Xf(tl(/data-emote-id="(\d+)"/, l));
-      l = u(l) ? l : Xf(tl(/\/emojis\/(\d+)/, e));
-      e = oa(e, ".gif");
-      return u(l) ? ["<", e ? "a" : null, ":", v.g(n), ":", v.g(l), ">"].join("") : [":", v.g(n), ":"].join("");
-    }), /<img[^>]*?src="([^"]+)"[^>]*?alt=":?([A-Za-z0-9_]+):?"[^>]*?>/, function(e) {
-      var l = jg(e, 0, null), n = jg(e, 1, null);
-      e = jg(e, 2, null);
-      l = Xf(tl(/data-emote-id="(\d+)"/, l));
-      l = u(l) ? l : Xf(tl(/\/emojis\/(\d+)/, n));
-      n = oa(n, ".gif");
-      return u(l) ? ["<", n ? "a" : null, ":", v.g(e), ":", v.g(l), ">"].join("") : [":", v.g(e), ":"].join("");
-    }), /<a[^>]*?href="mention:\/\/([^"]+)"[^>]*?>.*?<\/a>/, "<@$1>"), /<br\s*\/?>/, "\n"), /<\/p>\s*<p[^>]*>/, "\n\n"), /<[^>]+>/, ""), "&lt;", "<"), "&gt;", ">"),
-    "&quot;",
-    '"'
-  ), "&amp;", "&")) : u(a) ? a : "";
+  return u(u(b) ? oa(b, "data-emote") || oa(b, "mention://") : b) ? dp(Mn(Mn(Mn(Mn(Mn(Mn(Mn(Mn(Mn(Mn(b, /<img[^>]*?alt=":?([A-Za-z0-9_]+):?"[^>]*?src="([^"]+)"[^>]*?>/, function(e) {
+    var l = jg(e, 0, null), n = jg(e, 1, null);
+    e = jg(e, 2, null);
+    l = Xf(tl(/data-emote-id="(\d+)"/, l));
+    l = u(l) ? l : Xf(tl(/\/emojis\/(\d+)/, e));
+    e = oa(e, ".gif");
+    return u(l) ? ["<", e ? "a" : null, ":", v.g(n), ":", v.g(l), ">"].join("") : [":", v.g(n), ":"].join("");
+  }), /<img[^>]*?src="([^"]+)"[^>]*?alt=":?([A-Za-z0-9_]+):?"[^>]*?>/, function(e) {
+    var l = jg(e, 0, null), n = jg(e, 1, null);
+    e = jg(
+      e,
+      2,
+      null
+    );
+    l = Xf(tl(/data-emote-id="(\d+)"/, l));
+    l = u(l) ? l : Xf(tl(/\/emojis\/(\d+)/, n));
+    n = oa(n, ".gif");
+    return u(l) ? ["<", n ? "a" : null, ":", v.g(e), ":", v.g(l), ">"].join("") : [":", v.g(e), ":"].join("");
+  }), /<a[^>]*?href="mention:\/\/([^"]+)"[^>]*?>.*?<\/a>/, "<@$1>"), /<br\s*\/?>/, "\n"), /<\/p>\s*<p[^>]*>/, "\n\n"), /<[^>]+>/, ""), "&lt;", "<"), "&gt;", ">"), "&quot;", '"'), "&amp;", "&")) : u(a) ? a : "";
 };
 var AO = function(a) {
   var b = Yi(w(qB), new I(null, 2, 5, J, [aE, vp], null));
@@ -15365,31 +15382,22 @@ var MO = function(a) {
   })(), n = gD(b, (function() {
     var d = XE.g(e);
     return u(d) ? d : XE.g(a);
-  })()), p = gQ.g(a), f = xC.g(a);
+  })()), p = iQ.g(a), f = xC.g(a);
   p = ob.j(function(d, c) {
     var g = v.g(vp.g(c));
     var h = bE.g(c);
     h = u(h) ? h : g;
     c = iD(g, HI.g(c));
-    return M.j(
-      d,
-      Dl.g(h),
-      new r(null, 4, [Uy, c, hQ, g, iQ, new I(null, 1, 5, J, ["emoticon"], null), My, [":", v.g(h), ":"].join("")], null)
-    );
+    return M.j(d, Dl.g(h), new r(null, 4, [Uy, c, tQ, g, uQ, new I(null, 1, 5, J, ["emoticon"], null), My, [":", v.g(h), ":"].join("")], null));
   }, di, p);
   f = ob.j(function(d, c) {
     var g = v.g(vp.g(c));
     var h = bE.g(c);
     h = u(h) ? h : g;
     c = kD(c);
-    return M.j(d, Dl.g(["sticker_", g].join("")), new r(null, 5, [Uy, c, tQ, g, iQ, new I(null, 1, 5, J, ["sticker"], null), My, h, jJ, new r(null, 2, [yJ, 160, zJ, 160], null)], null));
+    return M.j(d, Dl.g(["sticker_", g].join("")), new r(null, 5, [Uy, c, wQ, g, uQ, new I(null, 1, 5, J, ["sticker"], null), My, h, jJ, new r(null, 2, [yJ, 160, zJ, 160], null)], null));
   }, p, f);
-  return y(f) ? new r(
-    null,
-    2,
-    [BO, b, Ep, new r(null, 2, [uQ, new r(null, 5, [wQ, l, EQ, n, WD, b, FQ, true, iQ, new I(null, 2, 5, J, ["emoticon", "sticker"], null)], null), GQ, f], null)],
-    null
-  ) : null;
+  return y(f) ? new r(null, 2, [BO, b, Ep, new r(null, 2, [EQ, new r(null, 5, [FQ, l, GQ, n, WD, b, JQ, true, uQ, new I(null, 2, 5, J, ["emoticon", "sticker"], null)], null), KQ, f], null)], null) : null;
 };
 var NO = function(a) {
   a = dp(Mn(Mn(Mn(v.g(u(a) ? a : ""), /^:+|:+$/, ""), /[^A-Za-z0-9_]/, "_"), /_+/, "_"));
@@ -15411,7 +15419,7 @@ var OO = function(a, b) {
 var SO = function(a, b) {
   a = ei(a);
   var e = D(a, ip);
-  a = D(a, JQ);
+  a = D(a, Iga);
   var l = u(a) ? a : 0;
   a = (function() {
     var n = b - l;
@@ -15434,22 +15442,22 @@ var UO = function() {
         var p = bE.g(l);
         return u(p) ? p : n;
       })(), JI, Ig(HI.g(l)), Uy, iD(n, HI.g(l))], null)) : e;
-    }, a, gQ.g(b));
+    }, a, iQ.g(b));
   }, di, Qk(w(sB)));
 };
 var YO = function(a) {
   var b = yh(), e = UO();
   return sj(el.h(36, Vg(function(l) {
-    return -KQ.g(l);
+    return -LQ.g(l);
   }, Bi.h(function(l) {
     var n = (function() {
-      var d = hQ.g(l);
+      var d = tQ.g(l);
       d = u(d) ? d : vp.g(l);
       return null == d ? null : v.g(d);
     })(), p = u((function() {
-      var d = Xa(LQ.g(l));
+      var d = Xa(MQ.g(l));
       return d ? n : d;
-    })()) ? D(e, n) : null, f = M.j(l, KQ, SO(l, b));
+    })()) ? D(e, n) : null, f = M.j(l, LQ, SO(l, b));
     return u(p) ? M.l(f, OC, Uy.g(p), Vf([Uy, Uy.g(p), II, bE.g(p)])) : f;
   }, Qk(a)))));
 };
@@ -15470,30 +15478,26 @@ var ZO = function() {
 };
 var aP = function(a) {
   var b = yh(), e = ZO();
-  return sj(el.h(24, Vg(function(l) {
-    return -KQ.g(l);
-  }, Bi.h(function(l) {
-    var n = tQ.g(l);
-    n = u(n) ? n : vp.g(l);
-    n = null == n ? null : v.g(n);
-    n = u(n) ? D(e, n) : null;
-    l = M.l(l, kp, MQ, Vf([KQ, SO(l, b)]));
-    return u(n) ? M.l(l, OC, Uy.g(n), Vf([Uy, Uy.g(n), II, bE.g(n), My, bE.g(n)])) : l;
-  }, Qk(a)))));
+  return sj(el.h(
+    24,
+    Vg(function(l) {
+      return -LQ.g(l);
+    }, Bi.h(function(l) {
+      var n = wQ.g(l);
+      n = u(n) ? n : vp.g(l);
+      n = null == n ? null : v.g(n);
+      n = u(n) ? D(e, n) : null;
+      l = M.l(l, kp, NQ, Vf([LQ, SO(l, b)]));
+      return u(n) ? M.l(l, OC, Uy.g(n), Vf([Uy, Uy.g(n), II, bE.g(n), My, bE.g(n)])) : l;
+    }, Qk(a)))
+  ));
 };
 var bP = function(a) {
   return ["fluxer_frequent_emotes_", v.g(u(a) ? a : "default")].join("");
 };
 var cP = function() {
   var a = (function() {
-    var e = Yi(w(qB), new I(
-      null,
-      2,
-      5,
-      J,
-      [aE, vp],
-      null
-    ));
+    var e = Yi(w(qB), new I(null, 2, 5, J, [aE, vp], null));
     return null == e ? null : v.g(e);
   })(), b = w(PB);
   if (u((function() {
@@ -15511,7 +15515,7 @@ var cP = function() {
               return zg(g) ? M.j(d, c instanceof H ? al(c) : v.g(c), g) : d;
             }, di, f) : di;
           }
-          var n = zg(e) && F(e, gQ) ? l(gQ.g(e)) : l(e), p = zg(e) && F(e, xC) ? l(xC.g(e)) : di;
+          var n = zg(e) && F(e, iQ) ? l(iQ.g(e)) : l(e), p = zg(e) && F(e, xC) ? l(xC.g(e)) : di;
           n = new r(null, 5, [Px, a, LC, true, kq, n, xC, p, IC, null], null);
           xi(PB, n);
           return n;
@@ -15525,10 +15529,10 @@ var cP = function() {
   }
 };
 var eP = function(a) {
-  if (B.h(Dl.g(kp.g(a)), MQ)) {
+  if (B.h(Dl.g(kp.g(a)), NQ)) {
     var b = (function() {
       var e = gi(v.g((function() {
-        var l = tQ.g(a);
+        var l = wQ.g(a);
         return u(l) ? l : "";
       })()));
       if (u(e)) return e;
@@ -15545,15 +15549,15 @@ var eP = function(a) {
     })();
     return u(b) ? ["s:", v.g(b)].join("") : null;
   }
-  if (u(LQ.g(a))) return b = gi(v.g((function() {
-    var e = NQ.g(a);
+  if (u(MQ.g(a))) return b = gi(v.g((function() {
+    var e = PQ.g(a);
     if (u(e)) return e;
     e = II.g(a);
     return u(e) ? e : "";
   })())), u(b) ? ["u:", v.g(b)].join("") : null;
   b = (function() {
     var e = gi(v.g((function() {
-      var l = hQ.g(a);
+      var l = tQ.g(a);
       return u(l) ? l : "";
     })()));
     if (u(e)) return e;
@@ -15598,23 +15602,26 @@ var iP = function(a, b) {
       var d = u(wE.g(a)) ? cD(e, wE.g(a)) : null;
       return u(d) ? d : wE.g(l);
     })();
-    return new r(null, 7, [Px, e, sG, p, qG, n, PO, u(gi(n)) ? ["@", v.g(n)].join("") : e, xE, f, PQ, Ig(b), RO, D(w(VB), e)], null);
+    return new r(null, 7, [Px, e, sG, p, qG, n, PO, u(gi(n)) ? ["@", v.g(n)].join("") : e, xE, f, UQ, Ig(b), RO, D(w(VB), e)], null);
   }
   return null;
 };
 var jP = function() {
-  return y(w(DB)) ? S(w(DB)) : Re(Ie(eC(VC, "/users/@me/relationships"), function(a) {
-    a = y(a);
-    for (var b = null, e = 0, l = 0; ; ) if (l < e) {
-      var n = b.H(null, l);
-      KH(n);
-      l += 1;
-    } else if (a = y(a)) b = a, Dg(b) ? (a = pe(b), l = qe(b), b = a, e = If(a), a = l) : (a = z(b), KH(a), a = ff(b), b = null, e = 0), l = 0;
-    else break;
-    return w(DB);
-  }), function() {
-    return w(DB);
-  });
+  return y(w(DB)) ? S(w(DB)) : Re(
+    Ie(eC(VC, "/users/@me/relationships"), function(a) {
+      a = y(a);
+      for (var b = null, e = 0, l = 0; ; ) if (l < e) {
+        var n = b.H(null, l);
+        KH(n);
+        l += 1;
+      } else if (a = y(a)) b = a, Dg(b) ? (a = pe(b), l = qe(b), b = a, e = If(a), a = l) : (a = z(b), KH(a), a = ff(b), b = null, e = 0), l = 0;
+      else break;
+      return w(DB);
+    }),
+    function() {
+      return w(DB);
+    }
+  );
 };
 var kP = function(a) {
   if (u(u(a) ? !Rn(v.g(a)) : a)) {
@@ -15632,12 +15639,12 @@ var vP = function(a) {
   })();
   return u(b) ? K([TO, VO, bE, AE, BH, WO, vp, wE, XO], [
     (function() {
-      var e = UQ.g(a);
-      return u(e) ? e : Hga.g(a);
+      var e = gR.g(a);
+      return u(e) ? e : Jga.g(a);
     })(),
     (function() {
-      var e = gR.g(a);
-      return u(e) ? e : Iga.g(a);
+      var e = jR.g(a);
+      return u(e) ? e : Kga.g(a);
     })(),
     (function() {
       var e = bE.g(a);
@@ -15649,8 +15656,8 @@ var vP = function(a) {
     b,
     gD(b, XE.g(a)),
     (function() {
-      var e = Jga.g(a);
-      u(e) || (e = Kga.g(a), e = u(e) ? e : XO.g(a));
+      var e = Lga.g(a);
+      u(e) || (e = Mga.g(a), e = u(e) ? e : XO.g(a));
       return u(e) ? dD(b, e) : null;
     })()
   ]) : null;
@@ -15658,13 +15665,13 @@ var vP = function(a) {
 var AP = function(a, b) {
   switch ((u(a) ? a : 0) | 0) {
     case 1:
-      return Lga;
+      return Nga;
     case 2:
       return fP;
     case 3:
-      return Mga;
+      return Oga;
     case 4:
-      return Nga;
+      return Pga;
     default:
       return u(b) ? fP : null;
   }
@@ -15675,66 +15682,45 @@ var BP = function() {
     return null == l ? null : v.g(l);
   })();
   return sj(Vg(function(l) {
-    return new I(
-      null,
-      2,
-      5,
-      J,
-      [(function() {
-        var n = Sp.g(l);
-        switch (n instanceof H ? n.fa : null) {
-          case "incoming":
-            return 0;
-          case "outgoing":
-            return 1;
-          case "friend":
-            return 2;
-          case "blocked":
-            return 3;
-          default:
-            return 4;
-        }
-      })(), On((function() {
-        var n = sG.g(l);
-        if (u(n)) return n;
-        n = Px.g(l);
-        return u(n) ? n : "";
-      })())],
-      null
-    );
-  }, ui(function(l) {
-    var n = jg(l, 0, null);
-    l = jg(l, 1, null);
-    n = v.g(n);
-    var p = AP(Sp.g(l), yG.g(l));
-    if (u(u(p) ? fi(n, e) : p)) {
-      var f = D(a, n), d = qG.g(f);
-      var c = v;
-      var g = c.g, h = bE.g(f);
-      c = gi(g.call(c, u(h) ? h : ""));
-      c = u(c) ? c : u(d) ? d : n;
-      f = wE.g(f);
-      return new r(null, 8, [
-        Px,
-        n,
-        sG,
-        c,
-        qG,
-        d,
-        PO,
-        u(gi(d)) ? ["@", v.g(d)].join("") : n,
-        xE,
-        f,
-        Sp,
-        p,
-        yG,
-        Ig(yG.g(l)),
-        RO,
-        D(b, n)
-      ], null);
-    }
-    return null;
-  }, w(DB))));
+    return new I(null, 2, 5, J, [(function() {
+      var n = Sp.g(l);
+      switch (n instanceof H ? n.fa : null) {
+        case "incoming":
+          return 0;
+        case "outgoing":
+          return 1;
+        case "friend":
+          return 2;
+        case "blocked":
+          return 3;
+        default:
+          return 4;
+      }
+    })(), On((function() {
+      var n = sG.g(l);
+      if (u(n)) return n;
+      n = Px.g(l);
+      return u(n) ? n : "";
+    })())], null);
+  }, ui(
+    function(l) {
+      var n = jg(l, 0, null);
+      l = jg(l, 1, null);
+      n = v.g(n);
+      var p = AP(Sp.g(l), yG.g(l));
+      if (u(u(p) ? fi(n, e) : p)) {
+        var f = D(a, n), d = qG.g(f);
+        var c = v;
+        var g = c.g, h = bE.g(f);
+        c = gi(g.call(c, u(h) ? h : ""));
+        c = u(c) ? c : u(d) ? d : n;
+        f = wE.g(f);
+        return new r(null, 8, [Px, n, sG, c, qG, d, PO, u(gi(d)) ? ["@", v.g(d)].join("") : n, xE, f, Sp, p, yG, Ig(yG.g(l)), RO, D(b, n)], null);
+      }
+      return null;
+    },
+    w(DB)
+  )));
 };
 var DP = function() {
   return BA(Sx, new r(null, 2, [Sp, "relationships-sync", gP, BP()], null));
@@ -15773,15 +15759,12 @@ var HP = function(a, b) {
 var IP = function(a) {
   var b = GC.g(w(qB));
   u(b) && Lh(b);
-  b = uaa(
-    function() {
-      return HP(1, qE.g(w(qB)));
-    },
-    (function() {
-      var e = (u(a) ? a : 41250) | 0;
-      return 5e3 > e ? 5e3 : e;
-    })()
-  );
+  b = uaa(function() {
+    return HP(1, qE.g(w(qB)));
+  }, (function() {
+    var e = (u(a) ? a : 41250) | 0;
+    return 5e3 > e ? 5e3 : e;
+  })());
   fm.v(qB, M, GC, b);
 };
 var KP = function(a) {
@@ -15793,22 +15776,13 @@ var TP = function() {
   a = D(b, ez);
   var e = D(b, CP);
   b = D(b, qE);
-  u(u(e) ? b : e) ? a = HP(6, new r(null, 3, [ez, a, DD, e, qE, b], null)) : (e = R, b = w(WB), a = HP(2, new r(null, 3, [ez, a, RO, new r(null, 4, [e, u(b) ? b : "online", jR, 0, FH, KP(w(XB)), lR, false], null), UE, new r(null, 4, [
-    pD,
-    "Linux",
-    Oga,
-    "Paradise",
-    Pga,
-    "Paradise-Fluxer-Engine",
-    Qga,
-    true
-  ], null)], null)));
+  u(u(e) ? b : e) ? a = HP(6, new r(null, 3, [ez, a, DD, e, qE, b], null)) : (e = R, b = w(WB), a = HP(2, new r(null, 3, [ez, a, RO, new r(null, 4, [e, u(b) ? b : "online", lR, 0, FH, KP(w(XB)), Qga, false], null), UE, new r(null, 4, [pD, "Linux", Rga, "Paradise", Sga, "Paradise-Fluxer-Engine", Tga, true], null)], null)));
   return a;
 };
 var baa = function(a, b) {
   u(a) || (a = w(WB), a = u(a) ? a : "online");
   var e = B.h(a, "idle");
-  HP(3, new r(null, 4, [R, a, jR, e ? yh() : 0, FH, KP(b), lR, e], null));
+  HP(3, new r(null, 4, [R, a, lR, e ? yh() : 0, FH, KP(b), Qga, e], null));
 };
 var caa = function(a) {
   var b = (function() {
@@ -15831,7 +15805,14 @@ var caa = function(a) {
 var jaa = function(a, b) {
   switch (a) {
     case "READY":
-      var e = aE.g(b), l = Yi(b, new I(null, 2, 5, J, [mR, ME], null)), n = Yi(b, new I(null, 2, 5, J, [mR, OE], null)), p = eE(l, n);
+      var e = aE.g(b), l = Yi(b, new I(
+        null,
+        2,
+        5,
+        J,
+        [mR, ME],
+        null
+      )), n = Yi(b, new I(null, 2, 5, J, [mR, OE], null)), p = eE(l, n);
       if (u(e)) {
         IH(e);
         var f = v.g(vp.g(e)), d = (function() {
@@ -15841,10 +15822,7 @@ var jaa = function(a, b) {
         fm.l(qB, M, CP, DD.g(b), Vf([aE, Pq.l(Vf([d, new r(null, 5, [vp, f, qG, qG.g(e), WP, YG.g(e), sG, (function() {
           var Cb = YG.g(e);
           return u(Cb) ? Cb : qG.g(e);
-        })(), wE, cD(f, wE.g(e))], null), u(u(c) ? c : Xa(vR.g(d))) ? F(e, XO) ? new r(null, 1, [
-          XO,
-          c
-        ], null) : null : null, u(u(g) ? g : Xa(vR.g(d))) ? F(e, nR) || F(e, oR) ? new r(null, 1, [wP, g], null) : null : null, null != xP.g(e) ? new r(null, 1, [xP, xP.g(e)], null) : null, null != yP.g(e) ? new r(null, 1, [yP, yP.g(e)], null) : null]))]));
+        })(), wE, cD(f, wE.g(e))], null), u(u(c) ? c : Xa(vR.g(d))) ? F(e, XO) ? new r(null, 1, [XO, c], null) : null : null, u(u(g) ? g : Xa(vR.g(d))) ? F(e, nR) || F(e, oR) ? new r(null, 1, [wP, g], null) : null : null, null != xP.g(e) ? new r(null, 1, [xP, xP.g(e)], null) : null, null != yP.g(e) ? new r(null, 1, [yP, yP.g(e)], null) : null]))]));
       }
       y(p) && xi(tB, p);
       gE(l, n);
@@ -15871,7 +15849,7 @@ var jaa = function(a, b) {
           t = 0;
         } else break;
       }
-      for (var Y = Rga.g(b), V = zg(Y) ? zP.g(Y) : Y, ea = y(V), T = null, ua = 0, xa = 0; ; ) if (xa < ua) {
+      for (var Y = Uga.g(b), V = zg(Y) ? zP.g(Y) : Y, ea = y(V), T = null, ua = 0, xa = 0; ; ) if (xa < ua) {
         var ya = T.H(null, xa);
         bG(ya);
         xa += 1;
@@ -15895,8 +15873,8 @@ var jaa = function(a, b) {
         } else break;
       }
       for (var tb = y((function() {
-        var Cb = yR.g(b);
-        return u(Cb) ? Cb : Yi(b, new I(null, 2, 5, J, [yR, zP], null));
+        var Cb = Xga.g(b);
+        return u(Cb) ? Cb : Yi(b, new I(null, 2, 5, J, [Xga, zP], null));
       })()), yb = null, cb = 0, vb = 0; ; ) if (vb < cb) {
         var jc = yb.H(null, vb), kb = (function() {
           var Cb = vp.g(jc);
@@ -15926,7 +15904,7 @@ var jaa = function(a, b) {
           vb = 0;
         } else break;
       }
-      for (var Xb = y(Sga.g(b)), ub = null, Qb = 0, Pb = 0; ; ) if (Pb < Qb) {
+      for (var Xb = y(Yga.g(b)), ub = null, Qb = 0, Pb = 0; ; ) if (Pb < Qb) {
         var lc = ub.H(null, Pb);
         MH(lc);
         Pb += 1;
@@ -15949,12 +15927,12 @@ var jaa = function(a, b) {
           Pb = 0;
         } else break;
       }
-      for (var Fb = Tga.g(b), Sb = (function() {
+      for (var Fb = Zga.g(b), Sb = (function() {
         var Cb = vp.g(e);
         return null == Cb ? null : v.g(Cb);
-      })(), rb = y(si(Xt, Uga.g(b))), nc = null, fc = 0, sb = 0; ; ) if (sb < fc) {
+      })(), rb = y(si(Xt, $ga.g(b))), nc = null, fc = 0, sb = 0; ; ) if (sb < fc) {
         var Ab = nc.H(null, sb), gc = jg(Ab, 0, null), Ub = jg(Ab, 1, null);
-        if (!u(zR.g(Ub))) {
+        if (!u(yR.g(Ub))) {
           var Db = yg(Fb) && gc < If(Fb) ? Ri(/* @__PURE__ */ (function(Cb, cd, yd, Cd, Hd, Nd, Td, he, Ud) {
             return function(Rd) {
               var Id = aE.g(Rd);
@@ -15981,7 +15959,7 @@ var jaa = function(a, b) {
             fc = Qc;
           } else {
             var Lc = z(oc), Ib = jg(Lc, 0, null), Rc = jg(Lc, 1, null);
-            if (!u(zR.g(Rc))) {
+            if (!u(yR.g(Rc))) {
               var Lb = yg(Fb) && Ib < If(Fb) ? Ri(/* @__PURE__ */ (function(Cb, cd, yd, Cd, Hd, Nd, Td, he, Ud, Rd, Id) {
                 return function($d) {
                   var dK = aE.g($d);
@@ -16027,7 +16005,7 @@ var jaa = function(a, b) {
       return QH(b), ZG(gH.g(b)), HH();
     case "GUILD_DELETE":
       var nb = v.g(vp.g(b));
-      if (u(zR.g(b))) return null;
+      if (u(yR.g(b))) return null;
       fm.j(sB, Op, nb);
       fm.h(xB, function(Cb) {
         return Xj.h(di, Oi(function(cd) {
@@ -16038,14 +16016,9 @@ var jaa = function(a, b) {
       });
       return HH();
     case "GUILD_EMOJIS_UPDATE":
-      return nb = v.g(WD.g(b)), fm.v(sB, YA, new I(null, 2, 5, J, [nb, gQ], null), gQ.g(b));
+      return nb = v.g(WD.g(b)), fm.v(sB, YA, new I(null, 2, 5, J, [nb, iQ], null), iQ.g(b));
     case "GUILD_STICKERS_UPDATE":
-      return nb = v.g(WD.g(b)), fm.v(
-        sB,
-        YA,
-        new I(null, 2, 5, J, [nb, xC], null),
-        xC.g(b)
-      );
+      return nb = v.g(WD.g(b)), fm.v(sB, YA, new I(null, 2, 5, J, [nb, xC], null), xC.g(b));
     case "GUILD_ROLE_CREATE":
     case "GUILD_ROLE_UPDATE":
       nb = (function() {
@@ -16069,7 +16042,7 @@ var jaa = function(a, b) {
         var Cb = WD.g(b);
         return null == Cb ? null : v.g(Cb);
       })(), cc = (function() {
-        var Cb = Xga.g(b);
+        var Cb = aha.g(b);
         return null == Cb ? null : v.g(Cb);
       })(), u((function() {
         var Cb = nb;
@@ -16091,10 +16064,7 @@ var jaa = function(a, b) {
         Cb = u(Cb) ? Cb : mF.g(b);
         return null == Cb ? null : v.g(Cb);
       })(), Nb = (function() {
-        var Cb = Yi(w(qB), new I(null, 2, 5, J, [
-          aE,
-          vp
-        ], null));
+        var Cb = Yi(w(qB), new I(null, 2, 5, J, [aE, vp], null));
         return null == Cb ? null : v.g(Cb);
       })();
       u(e) && IH(e);
@@ -16174,7 +16144,10 @@ var jaa = function(a, b) {
         return u(Cb) ? F(w(BB), bb) : Cb;
       })()) ? (fm.v(BB, Xp, bb, function(Cb) {
         var cd = Oi(function(Hd) {
-          return B.h(v.g(vp.g(Hd)), Vb);
+          return B.h(
+            v.g(vp.g(Hd)),
+            Vb
+          );
         }, AG.g(Cb)), yd = Oi(function(Hd) {
           return B.h(v.g(Hd), Vb);
         }, SG.g(Cb)), Cd = B.h(a, "CHANNEL_RECIPIENT_ADD");
@@ -16215,12 +16188,9 @@ var jaa = function(a, b) {
         return u(Cb) ? mi(function(cd) {
           return B.h(v.g(vp.g(cd)), Nb);
         }, wc) : Cb;
-      })()), xc = Ig(Yga.g(b)), wd = Ig(Kc || xc);
+      })()), xc = Ig(bha.g(b)), wd = Ig(Kc || xc);
       $L(bb, b, new r(null, 1, [mL, B.h(a, "MESSAGE_CREATE")], null));
-      if (B.h(
-        a,
-        "MESSAGE_CREATE"
-      )) {
+      if (B.h(a, "MESSAGE_CREATE")) {
         var nd = v.g(vp.g(b)), sd = F(w(BB), bb);
         nb = sd ? null : (function() {
           var Cb = WD.g(b);
@@ -16266,7 +16236,10 @@ var jaa = function(a, b) {
             if (u(Cb)) return Cb;
             Cb = qG.g(md);
             if (u(Cb)) return Cb;
-            Cb = Yi(w(CB), new I(null, 2, 5, J, [Wb, bE], null));
+            Cb = Yi(
+              w(CB),
+              new I(null, 2, 5, J, [Wb, bE], null)
+            );
             return u(Cb) ? Cb : Wb;
           })(), hd = (function() {
             var Cb = u(md) ? cD(Wb, wE.g(md)) : null;
@@ -16280,14 +16253,7 @@ var jaa = function(a, b) {
               return u(yd) ? yd : bb;
             })(), cd = u(nb) ? (function() {
               var yd = Yi(w(sB), new I(null, 3, 5, J, [nb, UE, bE], null));
-              return u(yd) ? yd : Yi(w(sB), new I(
-                null,
-                2,
-                5,
-                J,
-                [nb, bE],
-                null
-              ));
+              return u(yd) ? yd : Yi(w(sB), new I(null, 2, 5, J, [nb, bE], null));
             })() : null;
             return u(cd) ? ["#", v.g(Cb), " \u2022 ", v.g(cd)].join("") : ["#", v.g(Cb)].join("");
           })();
@@ -16300,7 +16266,7 @@ var jaa = function(a, b) {
       return hM(v.g(XD.g(b)), v.g(vp.g(b)));
     case "MESSAGE_DELETE_BULK":
       bb = v.g(XD.g(b));
-      for (var dd = y(Zga.g(b)), id = null, td = 0, Ad = 0; ; ) if (Ad < td) {
+      for (var dd = y(cha.g(b)), id = null, td = 0, Ad = 0; ; ) if (Ad < td) {
         var ud = id.H(null, Ad);
         hM(bb, v.g(ud));
         Ad += 1;
@@ -16327,7 +16293,13 @@ var jaa = function(a, b) {
     case "MESSAGE_POLL_VOTE_REMOVE":
       bb = v.g(XD.g(b));
       var ka = v.g(GF.g(b));
-      return gM(bb, ka, KI.g(b), B.h(a, "MESSAGE_POLL_VOTE_ADD"), mF.g(b));
+      return gM(
+        bb,
+        ka,
+        KI.g(b),
+        B.h(a, "MESSAGE_POLL_VOTE_ADD"),
+        mF.g(b)
+      );
     case "MESSAGE_REACTION_ADD":
     case "MESSAGE_REACTION_REMOVE":
     case "MESSAGE_REACTION_REMOVE_ALL":
@@ -16345,14 +16317,10 @@ var jaa = function(a, b) {
       }
       else return null;
     case "TYPING_START":
-      return kM(
-        v.g(XD.g(b)),
-        v.g(mF.g(b)),
-        (function() {
-          var Cb = jF.g(b);
-          return u(Cb) ? Cb : aE.g(b);
-        })()
-      );
+      return kM(v.g(XD.g(b)), v.g(mF.g(b)), (function() {
+        var Cb = jF.g(b);
+        return u(Cb) ? Cb : aE.g(b);
+      })());
     case "VOICE_STATE_UPDATE":
       return caa(b);
     case "VOICE_SERVER_UPDATE":
@@ -16376,16 +16344,10 @@ var jaa = function(a, b) {
       return pc = (function() {
         var Cb = vp.g(b);
         return null == Cb ? null : v.g(Cb);
-      })(), u(pc) ? (Vb = pc, IH(b), B.h(Vb, Yi(w(qB), new I(null, 2, 5, J, [aE, vp], null))) ? fm.l(qB, Xp, aE, Pq, Vf([
-        new r(null, 5, [vp, Vb, qG, qG.g(b), WP, YG.g(b), sG, (function() {
-          var Cb = YG.g(b);
-          return u(Cb) ? Cb : qG.g(b);
-        })(), wE, cD(Vb, wE.g(b))], null),
-        F(b, XO) ? new r(null, 1, [XO, dD(Vb, XO.g(b))], null) : null,
-        F(b, nR) || F(b, oR) ? new r(null, 1, [wP, fD(nR.g(b), oR.g(b))], null) : null,
-        F(b, xP) ? new r(null, 1, [xP, xP.g(b)], null) : null,
-        F(b, yP) ? new r(null, 1, [yP, yP.g(b)], null) : null
-      ])) : null) : null;
+      })(), u(pc) ? (Vb = pc, IH(b), B.h(Vb, Yi(w(qB), new I(null, 2, 5, J, [aE, vp], null))) ? fm.l(qB, Xp, aE, Pq, Vf([new r(null, 5, [vp, Vb, qG, qG.g(b), WP, YG.g(b), sG, (function() {
+        var Cb = YG.g(b);
+        return u(Cb) ? Cb : qG.g(b);
+      })(), wE, cD(Vb, wE.g(b))], null), F(b, XO) ? new r(null, 1, [XO, dD(Vb, XO.g(b))], null) : null, F(b, nR) || F(b, oR) ? new r(null, 1, [wP, fD(nR.g(b), oR.g(b))], null) : null, F(b, xP) ? new r(null, 1, [xP, xP.g(b)], null) : null, F(b, yP) ? new r(null, 1, [yP, yP.g(b)], null) : null])) : null) : null;
     case "PRESENCE_UPDATE":
       return pc = (function() {
         var Cb = Yi(b, new I(null, 2, 5, J, [aE, vp], null));
@@ -16427,22 +16389,22 @@ var oQ = function() {
 };
 var bR = function(a, b) {
   try {
-    var e = "string" === typeof b ? b : u(b) ? b.data : null, l = "string" !== typeof e || Rn(e) ? null : Fi(e), n = ei(l), p = D(n, zD), f = D(n, $ga), d = D(n, aha), c = D(n, TD);
+    var e = "string" === typeof b ? b : u(b) ? b.data : null, l = "string" !== typeof e || Rn(e) ? null : Fi(e), n = ei(l), p = D(n, zD), f = D(n, dha), d = D(n, eha), c = D(n, TD);
     null != d && fm.v(qB, M, qE, d);
     switch (p) {
       case 0:
-        return jaa(
-          f,
-          c
-        );
+        return jaa(f, c);
       case 1:
         return HP(1, qE.g(w(qB)));
       case 7:
         return xy(a, 4e3, "reconnect");
       case 9:
-        return u(c) || fm.l(qB, M, CP, null, Vf([qE, null])), setTimeout(TP, 1200);
+        return u(c) || fm.l(qB, M, CP, null, Vf([
+          qE,
+          null
+        ])), setTimeout(TP, 1200);
       case 10:
-        return IP(bha.g(c)), TP();
+        return IP(fha.g(c)), TP();
       case 11:
         return null;
       default:
@@ -16456,33 +16418,16 @@ var bR = function(a, b) {
         z(null);
         Xf(null);
         Wu(new Uu(rx, "paradise.engine.fluxer.gateway", null, vx, new Rl(function() {
-          var q = new Su(
-            1,
-            m,
-            null,
-            "paradise.engine.fluxer.gateway",
-            new I(null, 2, 5, J, [557, 7], null),
-            null,
-            rx,
-            null,
-            vx,
-            null,
-            null,
-            null,
-            null,
-            null,
-            new Rl(function() {
-              return ar(new I(null, 2, 5, J, ["Fluxer Gateway message parse error:", Vi(g)], null));
-            }),
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
-          );
+          var q = new Su(1, m, null, "paradise.engine.fluxer.gateway", new I(null, 2, 5, J, [557, 7], null), null, rx, null, vx, null, null, null, null, null, new Rl(function() {
+            return ar(new I(
+              null,
+              2,
+              5,
+              J,
+              ["Fluxer Gateway message parse error:", Vi(g)],
+              null
+            ));
+          }), null, null, null, null, null, null, null, null);
           return u(null) ? null.g ? null.g(q) : null.call(null, q) : q;
         })));
         return u(null) ? null.m ? null.m() : null.call(null) : true;
@@ -16496,10 +16441,7 @@ var Vga = function(a, b, e, l) {
   var n = null != l ? gi(dp(v.g(l))) : null;
   if (null != l && null == n) return S(null);
   try {
-    return Ie(S(u(n) ? null : Re(
-      IN.l(Vf(["last_active_user"])),
-      qi(null)
-    )), function(p) {
+    return Ie(S(u(n) ? null : Re(IN.l(Vf(["last_active_user"])), qi(null))), function(p) {
       try {
         return Ie(S((function() {
           if (u(n)) return n;
@@ -16565,12 +16507,9 @@ var Wga = function(a, b, e, l, n, p) {
     try {
       return Ie(S(e.g ? e.g(l) : e.call(null, l)), function(g) {
         try {
-          return S(u(u(g) ? g : 0 >= c) ? g : Ie(
-            $o(p),
-            function() {
-              return nf(Vf([c - 1]));
-            }
-          ));
+          return S(u(u(g) ? g : 0 >= c) ? g : Ie($o(p), function() {
+            return nf(Vf([c - 1]));
+          }));
         } catch (h) {
           return Ao(h);
         }
@@ -16595,11 +16534,7 @@ var maa = function(a, b, e, l) {
     var p = Ag(a);
     p = null == p ? null : ig.g(p);
     p = null == p ? null : On(p);
-    b = n.call(
-      b,
-      "fluxerusercontent.com",
-      p
-    ) && !oa(a, "size=");
+    b = n.call(b, "fluxerusercontent.com", p) && !oa(a, "size=");
   } else b = l;
   else b = e;
   return u(b) ? (b = oa(a, "?") ? "&" : "?", [a, b, "width=", v.g(e | 0), "&height=", v.g(l | 0)].join("")) : a;
@@ -16610,35 +16545,35 @@ var rQ = function() {
 var naa = function() {
   Re((function() {
     try {
-      return Ie(S(IN.l(Vf(["fluxer_media_preview_policy"]))), function(a) {
-        try {
-          return Ie(S((function() {
-            switch (null == a ? null : al(a)) {
-              case "on":
-                return PP;
-              case "private":
-                return QP;
-              case "off":
-                return RP;
-              default:
-                return PP;
-            }
-          })()), function(b) {
-            try {
-              xi(
-                qQ,
-                b
-              );
-              var e = rQ();
-              return S(e);
-            } catch (l) {
-              return Ao(l);
-            }
-          });
-        } catch (b) {
-          return Ao(b);
+      return Ie(
+        S(IN.l(Vf(["fluxer_media_preview_policy"]))),
+        function(a) {
+          try {
+            return Ie(S((function() {
+              switch (null == a ? null : al(a)) {
+                case "on":
+                  return PP;
+                case "private":
+                  return QP;
+                case "off":
+                  return RP;
+                default:
+                  return PP;
+              }
+            })()), function(b) {
+              try {
+                xi(qQ, b);
+                var e = rQ();
+                return S(e);
+              } catch (l) {
+                return Ao(l);
+              }
+            });
+          } catch (b) {
+            return Ao(b);
+          }
         }
-      });
+      );
     } catch (a) {
       return Ao(a);
     }
@@ -16648,36 +16583,18 @@ var naa = function() {
         var b = /* @__PURE__ */ new Date();
         z(null);
         Xf(null);
-        Wu(new Uu(rx, "paradise.engine.fluxer.media-previews", null, vx, new Rl(function() {
-          var e = new Su(
-            1,
-            b,
-            null,
-            "paradise.engine.fluxer.media-previews",
-            new I(null, 2, 5, J, [23, 18], null),
-            null,
-            rx,
-            null,
-            vx,
-            null,
-            null,
-            null,
-            null,
-            null,
-            new Rl(function() {
+        Wu(new Uu(
+          rx,
+          "paradise.engine.fluxer.media-previews",
+          null,
+          vx,
+          new Rl(function() {
+            var e = new Su(1, b, null, "paradise.engine.fluxer.media-previews", new I(null, 2, 5, J, [23, 18], null), null, rx, null, vx, null, null, null, null, null, new Rl(function() {
               return ar(new I(null, 2, 5, J, ["Failed to hydrate Fluxer media preview policy:", a], null));
-            }),
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
-          );
-          return u(null) ? null.g ? null.g(e) : null.call(null, e) : e;
-        })));
+            }), null, null, null, null, null, null, null, null);
+            return u(null) ? null.g ? null.g(e) : null.call(null, e) : e;
+          })
+        ));
         return u(null) ? null.m ? null.m() : null.call(null) : true;
       }
       return null;
@@ -16699,14 +16616,7 @@ var oaa = function(a) {
   return Xj.h(di, Bi.h(function(e) {
     var l = jg(e, 0, null);
     e = jg(e, 1, null);
-    return new I(
-      null,
-      2,
-      5,
-      J,
-      [l, iR(b, e)],
-      null
-    );
+    return new I(null, 2, 5, J, [l, iR(b, e)], null);
   }, xQ));
 };
 var yQ = function(a) {
@@ -16756,12 +16666,7 @@ var HQ = function(a) {
   n = null == n ? null : v.g(n);
   n = u(n) ? n : l ? a : null;
   var p = u(n) ? D(w(sB), n) : null;
-  return new r(
-    null,
-    6,
-    [VR, a, aS, b, bS, e, cS, n, sQ, p, AE, Ig(l)],
-    null
-  );
+  return new r(null, 6, [zR, a, VR, b, aS, e, bS, n, sQ, p, AE, Ig(l)], null);
 };
 var IQ = function(a) {
   var b = D(w(sB), a);
@@ -16785,14 +16690,7 @@ var OQ = function(a, b) {
     q = u(q) ? q : Yi(b, new I(null, 2, 5, J, [UE, nF], null));
     return null == q ? null : v.g(q);
   })(), f = Xj.h(di, Bi.h(function(q) {
-    return new I(
-      null,
-      2,
-      5,
-      J,
-      [v.g(vp.g(q)), q],
-      null
-    );
+    return new I(null, 2, 5, J, [v.g(vp.g(q)), q], null);
   }, FE.g(b))), d = sj(Zk(Oi(function(q) {
     return B.h(q, e);
   }, Bi.h(v, FE.g(a))))), c = sj(Tg(function(q) {
@@ -16805,7 +16703,11 @@ var OQ = function(a, b) {
     q = uF.g(q);
     return new r(null, 4, [vp, t, bE, x, sE, A, uF, (u(q) ? q : 0) | 0], null);
   }, c);
-  c = ob.j(UJ, 0, Bi.h(CQ, c));
+  c = ob.j(
+    UJ,
+    0,
+    Bi.h(CQ, c)
+  );
   c = u(u(p) ? B.h(n, p) : p) ? 100 : c;
   var h = (function() {
     var q = CK.g(a);
@@ -16832,26 +16734,13 @@ var taa = function(a, b) {
     var n = KE.g(b);
     return u(n) ? n : "0";
   })());
-  return K([
-    KE,
-    sE,
-    bE,
-    cha,
-    fS,
-    dha,
-    $P,
-    vp,
-    eha,
-    uF,
-    kS,
-    mS
-  ], [oaa(l), AQ(sE.g(b)), (function() {
+  return K([KE, sE, bE, gha, cS, hha, $P, vp, iha, uF, fS, kS], [oaa(l), AQ(sE.g(b)), (function() {
     var n = bE.g(b);
     return u(n) ? n : "Role";
-  })(), !a && Xa(fha.g(b)), l, Ig(fha.g(b)), CQ(b), e, a, a ? -1 : (function() {
+  })(), !a && Xa(jha.g(b)), l, Ig(jha.g(b)), CQ(b), e, a, a ? -1 : (function() {
     var n = uF.g(b);
     return u(n) ? n : 0;
-  })() | 0, Ig(gha.g(b)), Ig(hha.g(b))]);
+  })() | 0, Ig(kha.g(b)), Ig(lha.g(b))]);
 };
 var waa = function(a, b, e) {
   var l = v.g(vp.g(e)), n = Sp.g(e);
@@ -16872,7 +16761,7 @@ var waa = function(a, b, e) {
     var c = cD(l, wE.g(f));
     return u(c) ? c : wE.g(f);
   })() : null;
-  return K([sE, bE, xE, Sp, pr, vp, iha, tr, jha], [u(p) ? AQ(sE.g(p)) : null, b, d, n, yQ(pr.g(e)), l, v.g((function() {
+  return K([sE, bE, xE, Sp, pr, vp, mha, tr, nha], [u(p) ? AQ(sE.g(p)) : null, b, d, n, yQ(pr.g(e)), l, v.g((function() {
     var c = tr.g(e);
     return u(c) ? c : "0";
   })()), yQ(tr.g(e)), v.g((function() {
@@ -16908,17 +16797,7 @@ var eR = function(a, b) {
                           return null;
                         })), function(d) {
                           try {
-                            return S(u(p) ? K([
-                              jQ,
-                              kQ,
-                              mQ,
-                              nQ,
-                              pQ,
-                              IS,
-                              PS,
-                              TS,
-                              kha
-                            ], [true, true, true, true, true, true, true, true, 100]) : (function() {
+                            return S(u(p) ? K([jQ, kQ, mQ, nQ, pQ, mS, IS, PS, oha], [true, true, true, true, true, true, true, true, 100]) : (function() {
                               var c = Yk(nh.h(Bi.h(v, FE.g(d)), v.g(a))), g = Ni(function(t) {
                                 return F(c, v.g(vp.g(t)));
                               }, b), h = ob.j(function(t, x) {
@@ -16926,7 +16805,7 @@ var eR = function(a, b) {
                               }, vQ(0), g), m = iR(h, 3);
                               g = ob.j(UJ, 0, Bi.h(CQ, g));
                               var q = null == d;
-                              return K([jQ, kQ, mQ, nQ, pQ, IS, PS, TS, kha], [(function() {
+                              return K([jQ, kQ, mQ, nQ, pQ, mS, IS, PS, oha], [(function() {
                                 if (u(m)) return m;
                                 var t = iR(h, 28);
                                 return u(t) ? t : q;
@@ -16991,19 +16870,19 @@ var eR = function(a, b) {
   }
 };
 var qR = function(a, b) {
-  a = new r(null, 3, [DQ, new r(null, 7, [VS, lha, mha, true, nha, true, oha, null, pha, new I(null, 2, 5, J, [new r(null, 3, [EC, kS, UH, qha, pI, rha], null), new r(null, 3, [EC, mS, UH, sha, pI, tha], null)], null), uha, new r(null, 3, [bE, "New Role", sE, "#818cf8", KE, new r(null, 6, [XQ, true, YQ, true, $Q, true, aR, true, cR, true, fR, true], null)], null), vha, pR], null), QQ, new r(null, 2, [VS, wha, xha, u(a) ? new I(null, 1, 5, J, [new r(null, 5, [vp, yha, Sp, zha, UH, Aha, RQ, b, vha, Laa], null)], null) : new I(null, 1, 5, J, [new r(null, 5, [vp, Bha, Sp, Cha, UH, Dha, Eha, Fha, Gha, new r(
+  a = new r(null, 3, [DQ, new r(null, 7, [TS, pha, qha, true, rha, true, sha, null, tha, new I(null, 2, 5, J, [new r(null, 3, [EC, fS, UH, uha, pI, vha], null), new r(null, 3, [EC, kS, UH, wha, pI, xha], null)], null), yha, new r(null, 3, [bE, "New Role", sE, "#818cf8", KE, new r(null, 6, [XQ, true, YQ, true, $Q, true, aR, true, cR, true, fR, true], null)], null), zha, pR], null), QQ, new r(null, 2, [TS, Aha, Bha, u(a) ? new I(null, 1, 5, J, [new r(null, 5, [vp, Cha, Sp, Dha, UH, Eha, RQ, b, zha, Laa], null)], null) : new I(null, 1, 5, J, [new r(null, 5, [vp, Fha, Sp, Gha, UH, Hha, Iha, Jha, Kha, new r(
     null,
     3,
-    [oI, Hha, XE, iI, Iha, FE],
+    [oI, Lha, XE, iI, Mha, FE],
     null
-  )], null)], null)], null), SQ, new r(null, 4, [VS, Jha, mha, true, Kha, false, Lha, Xaa], null)], null);
+  )], null)], null)], null), SQ, new r(null, 4, [TS, Nha, qha, true, Oha, false, Pha, Xaa], null)], null);
   return M.j(a, TQ, Yl.l(Vf([a])));
 };
 var sR = function(a) {
   a = HQ(a);
   a = ei(a);
-  var b = D(a, VR), e = D(a, bS), l = D(a, cS), n = D(a, AE);
-  if (Xa(l)) return S(Pq.l(Vf([new r(null, 7, [R, bL, Mha, true, AE, false, jQ, false, mQ, false, FE, Qi, RQ, Qi], null), qR(null, Qi)])));
+  var b = D(a, zR), e = D(a, aS), l = D(a, bS), n = D(a, AE);
+  if (Xa(l)) return S(Pq.l(Vf([new r(null, 7, [R, bL, Rha, true, AE, false, jQ, false, mQ, false, FE, Qi, RQ, Qi], null), qR(null, Qi)])));
   try {
     return Ie(S(IQ(l)), function(p) {
       try {
@@ -17013,7 +16892,7 @@ var sR = function(a) {
               var d = Xj.h(di, Bi.h(function(t) {
                 return new I(null, 2, 5, J, [v.g(vp.g(t)), t], null);
               }, p)), c = sj(Vg(function(t) {
-                return new I(null, 2, 5, J, [u(eha.g(t)) ? 1 : 0, -uF.g(t)], null);
+                return new I(null, 2, 5, J, [u(iha.g(t)) ? 1 : 0, -uF.g(t)], null);
               }, Bi.h(function(t) {
                 return taa(l, t);
               }, p))), g = u(e) ? kg(w(xB), b, e) : null, h = M.j(D(w(sB), l), FE, p), m = (function() {
@@ -17032,7 +16911,7 @@ var sR = function(a) {
                 g,
                 Qi
               )) : Qi;
-              return Pq.l(Vf([new r(null, 8, [R, bL, Mha, true, xF, l, Nha, u(g) ? b : null, Oha, bE.g(g), AE, n, FE, c, RQ, q], null), f, h, qR(g, q)]));
+              return Pq.l(Vf([new r(null, 8, [R, bL, Rha, true, xF, l, Sha, u(g) ? b : null, Tha, bE.g(g), AE, n, FE, c, RQ, q], null), f, h, qR(g, q)]));
             })());
           } catch (d) {
             return Ao(d);
@@ -17111,7 +16990,7 @@ var $aa = function(a) {
       l = D(b, "accessToken");
       return u(l) ? l : ez.g(b);
     })() : null;
-    return u(e) ? K([kR, qG, QC, Px, ez, wE, ZS, sG, lD, mD, nD, oD], [(function() {
+    return u(e) ? K([kR, qG, QC, Px, ez, wE, VS, sG, lD, mD, nD, oD], [(function() {
       var l = ZQ.g(b);
       if (u(l)) return l;
       l = D(b, "deviceId");
@@ -17120,7 +16999,7 @@ var $aa = function(a) {
       var l = qG.g(b);
       return u(l) ? l : D(b, "username");
     })(), (function() {
-      var l = $S.g(b);
+      var l = ZS.g(b);
       return u(l) ? l : D(b, "apiBase");
     })(), v.g((function() {
       var l = Qx.g(b);
@@ -17130,10 +17009,10 @@ var $aa = function(a) {
       l = Px.g(b);
       return u(l) ? l : "";
     })()), e, (function() {
-      var l = aT.g(b);
+      var l = $S.g(b);
       return u(l) ? l : D(b, "avatarUrl");
     })(), (function() {
-      var l = UT.g(b);
+      var l = aT.g(b);
       if (u(l)) return l;
       l = D(b, "serverUrl");
       if (u(l)) return l;
@@ -17142,19 +17021,19 @@ var $aa = function(a) {
       l = D(b, "homeserverUrl");
       return u(l) ? l : "https://fluxer.app";
     })(), (function() {
-      var l = VT.g(b);
+      var l = UT.g(b);
       return u(l) ? l : D(b, "displayName");
     })(), (function() {
-      var l = ZU.g(b);
+      var l = VT.g(b);
       return u(l) ? l : D(b, "cdnBase");
     })(), (function() {
-      var l = Pha.g(b);
+      var l = Vha.g(b);
       return u(l) ? l : D(b, "webappUrl");
     })(), (function() {
-      var l = Rha.g(b);
+      var l = Wha.g(b);
       return u(l) ? l : D(b, "inviteBase");
     })(), (function() {
-      var l = Sha.g(b);
+      var l = Xha.g(b);
       return u(l) ? l : D(b, "gatewayUrl");
     })()]) : null;
   }
@@ -17183,7 +17062,7 @@ var BR = function(a, b, e, l) {
   n = D(p, ZC);
   var f = D(p, mD), d = D(p, QC), c = D(p, lD), g = D(p, oD);
   p = D(p, nD);
-  b = K([ZU, Sha, UT, VT, $S, ZQ, qG, WQ, Rha, Qx, Pha, aT], [c, g, n, sG.g(l), d, e, qG.g(l), b, p, v.g(a), u(f) ? f : n, wE.g(l)]);
+  b = K([VT, Xha, aT, UT, ZS, ZQ, qG, WQ, Wha, Qx, Vha, $S], [c, g, n, sG.g(l), d, e, qG.g(l), b, p, v.g(a), u(f) ? f : n, wE.g(l)]);
   return zT.l(Vf([Sx, v.g(a), new r(null, 1, [NP, b], null), Qi]));
 };
 var CR = function(a, b) {
@@ -17194,8 +17073,8 @@ var CR = function(a, b) {
 };
 var FR = function(a) {
   if (zg(a)) {
-    var b = Tha.g(a);
-    b = u(b) ? b : Vha.g(a);
+    var b = $ha.g(a);
+    b = u(b) ? b : bia.g(a);
     return zg(b) ? b : a;
   }
   return null;
@@ -17203,21 +17082,21 @@ var FR = function(a) {
 var IR = function(a) {
   var b = zg(a) ? a : di;
   a = FR((function() {
-    var n = Wha.g(b);
-    if (u(n)) return n;
-    n = Xha.g(b);
-    if (u(n)) return n;
-    n = $ha.g(b);
-    return u(n) ? n : bia.g(b);
-  })());
-  var e = FR((function() {
     var n = dia.g(b);
     if (u(n)) return n;
     n = fia.g(b);
     if (u(n)) return n;
-    n = Tha.g(b);
+    n = kia.g(b);
+    return u(n) ? n : nia.g(b);
+  })());
+  var e = FR((function() {
+    var n = oia.g(b);
     if (u(n)) return n;
-    n = Vha.g(b);
+    n = uia.g(b);
+    if (u(n)) return n;
+    n = $ha.g(b);
+    if (u(n)) return n;
+    n = bia.g(b);
     return u(n) ? n : lO.g(b);
   })()), l = zg(aE.g(b)) ? aE.g(b) : di;
   return new r(null, 4, [RN, u(a) ? a : di, eS, u(e) ? e : di, aE, l, rR, b], null);
@@ -17482,7 +17361,7 @@ var YR = function(a, b) {
                                     a
                                   ], null);
                                   QR.g ? QR.g(d) : QR.call(null, d);
-                                  var c = new r(null, 4, [R, bL, Px, n, kia, p, nia, new r(null, 8, [ez, a, WQ, a, SN, f, dR, p, Qx, n, qG, qG.g(l), VT, sG.g(l), ZQ, e], null)], null);
+                                  var c = new r(null, 4, [R, bL, Px, n, xia, p, yia, new r(null, 8, [ez, a, WQ, a, SN, f, dR, p, Qx, n, qG, qG.g(l), UT, sG.g(l), ZQ, e], null)], null);
                                   return S(c);
                                 } catch (g) {
                                   return Ao(g);
@@ -17519,7 +17398,7 @@ var YR = function(a, b) {
 };
 var hS = function(a) {
   a = ei(a);
-  var b = D(a, tD), e = D(a, Do), l = D(a, oia), n = NR();
+  var b = D(a, tD), e = D(a, Do), l = D(a, Bia), n = NR();
   try {
     return Ie(S(YB(
       rD,
@@ -17532,7 +17411,7 @@ var hS = function(a) {
           try {
             return Ie(S(sD.g(p)), function(d) {
               try {
-                return Ie(S(hba(uia.g(p))), function(c) {
+                return Ie(S(hba(Cia.g(p))), function(c) {
                   try {
                     return Ie(S(aD(new r(null, 2, [$C, f, tD, b], null))), function(g) {
                       try {
@@ -17549,7 +17428,7 @@ var hS = function(a) {
                                   try {
                                     return Ie(S(u(l) ? ["Create ", v.g(q), " Account"].join("") : ["Sign in to ", v.g(q)].join("")), function(t) {
                                       try {
-                                        return Ie(S(K([DR, ER, GR, zz, HR, GA, kp, Uy, $C, TC], [c, xia, g, RR, u(l) ? Vl : yia, t, "browser-handoff", g, f, u(e) ? e : u(l) ? "Create your account in the browser window. Once registered, approve the sign-in handoff to continue into Paradise." : "Complete sign-in (password, SSO, MFA, or CAPTCHA) in the browser window \u2014 or scan the QR code with your phone \u2014 then click Approve."])), function(x) {
+                                        return Ie(S(K([DR, ER, GR, zz, HR, GA, kp, Uy, $C, TC], [c, Kia, g, RR, u(l) ? Vl : Oia, t, "browser-handoff", g, f, u(e) ? e : u(l) ? "Create your account in the browser window. Once registered, approve the sign-in handoff to continue into Paradise." : "Complete sign-in (password, SSO, MFA, or CAPTCHA) in the browser window \u2014 or scan the QR code with your phone \u2014 then click Approve."])), function(x) {
                                           try {
                                             return Ie(S(Sy(x)), function() {
                                               try {
@@ -17840,7 +17719,7 @@ var iS = function(a, b) {
                       }
                     })() : nf(Vf([p + 1])) : (function() {
                       var c = Sq.g(d);
-                      var g = Bia.g(c);
+                      var g = Sia.g(c);
                       g = u(g) ? !Rn(v.g(ez.g(c))) : g;
                       return u(g) ? YR(ez.g(c), aE.g(c)) : nf(Vf([0]));
                     })());
@@ -17869,7 +17748,7 @@ var lS = function(a) {
   a = D(b, R);
   b = D(b, My);
   var e = v.g(zg(b) ? $C.g(b) : null).toUpperCase();
-  return zg(b) && !Rn(v.g(vD.g(b))) && (B.h(e, "IP_AUTHORIZATION_REQUIRED") || true === Cia.g(b) || B.h(a, 403)) ? b : null;
+  return zg(b) && !Rn(v.g(vD.g(b))) && (B.h(e, "IP_AUTHORIZATION_REQUIRED") || true === Tia.g(b) || B.h(a, 403)) ? b : null;
 };
 var rba = function(a) {
   var b = ei(a), e = D(b, ZC);
@@ -17887,7 +17766,7 @@ var rba = function(a) {
       try {
         return S(null != c ? YR(c, null) : null == f && null != d ? YR(d, null) : null == f && null == d ? hS(new r(null, 1, [tD, null], null)) : Re(Ie(YB(rD, "/auth/login", new r(null, 2, [$R, f, ZR, u(n) ? n : ""], null), new r(null, 1, [qD, false], null)), function(g) {
           return Rn(v.g(ez.g(g))) ? u((function() {
-            var h = Cia.g(g);
+            var h = Tia.g(g);
             return u(h) ? !Rn(v.g(vD.g(g))) : h;
           })()) ? iS(vD.g(g), (function() {
             var h = WR.g(g);
@@ -17909,7 +17788,7 @@ var rba = function(a) {
           h = D(q, R);
           q = D(q, My);
           var t = On(v.g(zg(q) ? $C.g(q) : null)), x = On([zg(q) ? Yl.l(Vf([q])) : null, " ", v.g(Vi(g))].join("")), A = null != Yi(m, new I(null, 2, 5, J, [UC, Oz], null));
-          m = true === Yi(m, new I(null, 2, 5, J, [KC, Kia], null));
+          m = true === Yi(m, new I(null, 2, 5, J, [KC, Via], null));
           var E = v.g(zg(q) ? $C.g(q) : null).toUpperCase();
           return F(new Uk(null, new r(null, 7, [
             "ACCOUNT_DISABLED",
@@ -17926,7 +17805,7 @@ var rba = function(a) {
             null,
             "USER_BANNED",
             null
-          ], null), null), E) || F(new Uk(null, new r(null, 2, [401, null, 400, null], null), null), h) && (oa(x, "invalid login") || oa(x, "invalid email or password") || oa(x, "invalid username or password") || oa(x, "incorrect password")) || !(oa(t, "captcha") || oa(t, "altcha") || oa(t, "turnstile") || oa(t, "hcaptcha") || oa(t, "recaptcha") || oa(t, "mfa") || oa(t, "webauthn") || oa(t, "passkey") || oa(t, "email_code") || oa(t, "verification") || oa(x, "captcha") || oa(x, "altcha") || oa(x, "turnstile") || oa(x, "hcaptcha") || zg(q) && (F(q, Oia) || F(q, Sia) || F(q, Tia)) || F(new Uk(null, new r(null, 2, [400, null, 403, null], null), null), h) && (A || m)) ? Ao(g) : hS(new r(null, 2, [tD, f, Do, "This server requires interactive verification (CAPTCHA / email code). Sign in via the popup window and click Approve."], null));
+          ], null), null), E) || F(new Uk(null, new r(null, 2, [401, null, 400, null], null), null), h) && (oa(x, "invalid login") || oa(x, "invalid email or password") || oa(x, "invalid username or password") || oa(x, "incorrect password")) || !(oa(t, "captcha") || oa(t, "altcha") || oa(t, "turnstile") || oa(t, "hcaptcha") || oa(t, "recaptcha") || oa(t, "mfa") || oa(t, "webauthn") || oa(t, "passkey") || oa(t, "email_code") || oa(t, "verification") || oa(x, "captcha") || oa(x, "altcha") || oa(x, "turnstile") || oa(x, "hcaptcha") || zg(q) && (F(q, Wia) || F(q, Zia) || F(q, cja)) || F(new Uk(null, new r(null, 2, [400, null, 403, null], null), null), h) && (A || m)) ? Ao(g) : hS(new r(null, 2, [tD, f, Do, "This server requires interactive verification (CAPTCHA / email code). Sign in via the popup window and click Approve."], null));
         }));
       } catch (g) {
         return Ao(g);
@@ -17982,7 +17861,7 @@ var sba = function(a, b) {
 };
 var CT = function(a) {
   var b = ei(a);
-  a = D(b, FV);
+  a = D(b, ZU);
   var e = D(b, Bx);
   b = D(b, cF);
   var l = tT(u(a) ? a : u(b) ? b : e), n = (function() {
@@ -17997,7 +17876,7 @@ var CT = function(a) {
           return Ie(S(IR(p)), function(f) {
             try {
               return Ie(S((function() {
-                var d = Via.g(p);
+                var d = mja.g(p);
                 return u(d) ? d : jF.g(p);
               })()), function(d) {
                 try {
@@ -18025,7 +17904,7 @@ var CT = function(a) {
                                           return S(new r(null, 2, [R, bL, lO, new r(
                                             null,
                                             7,
-                                            [FV, l, CK, g, xE, h, dS, m, xP, q, yP, t, Wia, new r(null, 5, [Zia, Ig(g), cja, Ig(h), mja, Ig(m), nja, Ig(q), sja, Ig(t)], null)],
+                                            [ZU, l, CK, g, xE, h, dS, m, xP, q, yP, t, nja, new r(null, 5, [sja, Ig(g), tja, Ig(h), uja, Ig(m), Aja, Ig(q), Cja, Ig(t)], null)],
                                             null
                                           )], null));
                                         } catch (x) {
@@ -18071,7 +17950,7 @@ var CT = function(a) {
     return new r(null, 2, [R, Ui, Ti, Vi(p)], null);
   });
 };
-var YV = function() {
+var FV = function() {
   return Pq.l(Vf([new r(null, 4, [vp, Sx, gS, Maa, Tp, Pq.l(Vf([
     ola,
     bka,
@@ -24417,42 +24296,42 @@ var oE = new H(null, "guild_ids", "guild_ids", -681975868);
 var ez = new H(null, "token", "token", -1211463215);
 var pea = new H(null, "plain", "plain", 1368629269);
 var uea = new H(null, "api", "api", -899839580);
-var tja = new H(null, "sku_id", "sku_id", 797434156);
+var Cla = new H(null, "sku_id", "sku_id", 797434156);
 var nS = new H(null, "strict?", "strict?", 5378085);
 var oS = new H("paradise.engine.spec", "msg", "paradise.engine.spec/msg", 2021969756);
-var uja = new H(
+var Dja = new H(
   "room-settings.perms",
   "manage-emotes-desc",
   "room-settings.perms/manage-emotes-desc",
   -390743378
 );
 var Zha = new H("navigation.room-list.filters", "requests", "navigation.room-list.filters/requests", 1445739117);
-var Aja = new H("room-settings.perms", "manage-messages", "room-settings.perms/manage-messages", 101590865);
+var Eja = new H("room-settings.perms", "manage-messages", "room-settings.perms/manage-messages", 101590865);
 var Yha = new H("paradise.engine.spec", "search-hit", "paradise.engine.spec/search-hit", -1340594532);
 var aia = new H(null, "otpauth_url", "otpauth_url", -1144554200);
 var Fu = new H("taoensso.encore.signals", "default", "taoensso.encore.signals/default", -1402161769);
-var EO = new H(null, "space-layout", "space-layout", 608057849);
-var Cja = new H("room-settings.perms.groups", "text", "room-settings.perms.groups/text", 1048971127);
+var FO = new H(null, "space-layout", "space-layout", 608057849);
+var Nja = new H("room-settings.perms.groups", "text", "room-settings.perms.groups/text", 1048971127);
 var Vx = new H(null, "filters-edn", "filters-edn", -1696958196);
-var Dja = new H("room-settings.perms", "add-reactions-desc", "room-settings.perms/add-reactions-desc", -1181922876);
+var Rja = new H("room-settings.perms", "add-reactions-desc", "room-settings.perms/add-reactions-desc", -1181922876);
 var hO = new H(null, "stores", "stores", 1203804823);
 var pS = new H("login-mode", "username-hint", "login-mode/username-hint", 1311444581);
 var HS = new H("room", "is-bold?", "room/is-bold?", -1095196815);
-var sha = new H(
+var wha = new H(
   "room-settings.roles",
   "mentionable-label",
   "room-settings.roles/mentionable-label",
   405229723
 );
 var SI = new H(null, "is_finalized", "is_finalized", -76133986);
-var Nga = new H(null, "outgoing", "outgoing", 1124752575);
+var Pga = new H(null, "outgoing", "outgoing", 1124752575);
 var bT = new H(null, "manage-nicknames", "manage-nicknames", -175200179);
-var Eja = new H(null, "server-deafen", "server-deafen", 211887407);
+var Wja = new H(null, "server-deafen", "server-deafen", 211887407);
 var mr = new H(null, "any", "any", 1705907423);
 var JS = new H("plugin-ref", "id", "plugin-ref/id", -728137925);
 var KS = new H(null, "platforms", "platforms", 1418350461);
-var $O = new H(null, "own-status-message", "own-status-message", -685757370);
-var UT = new H(null, "serverUrl", "serverUrl", -127087388);
+var dP = new H(null, "own-status-message", "own-status-message", -685757370);
+var aT = new H(null, "serverUrl", "serverUrl", -127087388);
 var uI = new H(null, "html", "html", -998796897);
 var LS = new H("stream", "upserts", "stream/upserts", 539684154);
 var MS = new H(null, "pinned-ids", "pinned-ids", 2091600314);
@@ -24471,7 +24350,7 @@ var kT = new H(
 var QS = new H("stream", "has-more?", "stream/has-more?", 447547786);
 var cia = new Te("s", "coll-of", "s/coll-of", -1705285349, null);
 var FD = new H(null, "current?", "current?", -1139237662);
-var Nja = new H("room-settings.perms", "use-external-emojis-desc", "room-settings.perms/use-external-emojis-desc", 501681030);
+var Xja = new H("room-settings.perms", "use-external-emojis-desc", "room-settings.perms/use-external-emojis-desc", 501681030);
 var Dea = new H(null, "http", "http", 382524695);
 var eia = new Te(null, "nil?", "nil?", 1612038930, null);
 var PF = new H(null, "all", "all", 892129742);
@@ -24483,7 +24362,7 @@ var RS = new H(
 );
 var lia = new H(null, "no-room", "no-room", -1033884402);
 var nE = new H(null, "seq-idx", "seq-idx", -1488142100);
-var Sia = new H(null, "captcha_sitekey", "captcha_sitekey", -127181873);
+var Zia = new H(null, "captcha_sitekey", "captcha_sitekey", -127181873);
 var gia = new H(null, "prev-thread-id", "prev-thread-id", 809335314);
 var SS = new H(null, "draft", "draft", 1421831058);
 var nT = new H(null, "name-placeholder", "name-placeholder", 1103504256);
@@ -24497,14 +24376,14 @@ var XS = new H(null, "search-index-status", "search-index-status", -1021742002);
 var YS = new H(null, "typing", "typing", 1090632888);
 var uL = new H(null, "timeline", "timeline", 192903161);
 var jia = new H("arg", "thread-id", "arg/thread-id", 895772052);
-var Rja = new H("room-settings.perms", "manage-roles-desc", "room-settings.perms/manage-roles-desc", 444161645);
+var lka = new H("room-settings.perms", "manage-roles-desc", "room-settings.perms/manage-roles-desc", 444161645);
 var $fa = new H(null, "event-or-transaction-id", "event-or-transaction-id", -2784515);
 var TT = new H(null, "tokens", "tokens", -818939304);
-var aW = new H(null, "auto_archive_duration", "auto_archive_duration", -1199207961);
+var YV = new H(null, "auto_archive_duration", "auto_archive_duration", -1199207961);
 var wK = new H(null, "read-by", "read-by", 2097299479);
 var sJ = new H(null, "duration_secs", "duration_secs", 1483336234);
-var Wja = new H(null, "ensure!", "ensure!", -761174137);
-var Xja = new H("room-settings.perms", "create-threads", "room-settings.perms/create-threads", 1876114346);
+var nka = new H(null, "ensure!", "ensure!", -761174137);
+var oka = new H("room-settings.perms", "create-threads", "room-settings.perms/create-threads", 1876114346);
 var mia = new H("net", "clear-stream-url!", "net/clear-stream-url!", -1560334971);
 var ifa = new H(null, "showNotificationDecoration", "showNotificationDecoration", -1062642604);
 var pU = new H("paradise.shared.client.session-store", "save-nav-state!", "paradise.shared.client.session-store/save-nav-state!", 1702779910);
@@ -24529,14 +24408,14 @@ var tw = new H(null, "msg_", "msg_", -1925147e3);
 var Rfa = new H(null, "ended?", "ended?", -2117286250);
 var iT = new H("home-filter", "label-key", "home-filter/label-key", 161028252);
 var qia = new H("paradise.engine.spec", "ban-entry", "paradise.engine.spec/ban-entry", -484256153);
-var NQ = new H(null, "unicode", "unicode", -542572710);
-var lka = new H("room-settings.perms", "manage-guild", "room-settings.perms/manage-guild", -6232888);
+var PQ = new H(null, "unicode", "unicode", -542572710);
+var ska = new H("room-settings.perms", "manage-guild", "room-settings.perms/manage-guild", -6232888);
 var nH = new H(null, "status-msg", "status-msg", 1129401357);
 var qH = new H(null, "highlight?", "highlight?", 1074358487);
 var Bga = new H(null, "matrix", "matrix", 803137200);
 var sia = new H("stream", "spaces-rooms-map", "stream/spaces-rooms-map", -535966275);
 var xU = new H(null, "manage-channels", "manage-channels", 556495632);
-var VR = new H(null, "rid", "rid", 801761275);
+var zR = new H(null, "rid", "rid", 801761275);
 var KF = new H(null, "embeds", "embeds", 833349080);
 var PK = new H(null, "total_message_count", "total_message_count", 1727898137);
 var lT = new H(null, "query", "query", -1288509510);
@@ -24554,7 +24433,7 @@ var OI = new H(null, "poll-id", "poll-id", 53345548);
 var Qy = new H(null, "byte-length", "byte-length", -721827407);
 var FU = new H(null, "moderate-members", "moderate-members", 885196779);
 var wia = new H(null, "type-chat", "type-chat", 1921370737);
-var lR = new H(null, "afk", "afk", 704900411);
+var Qga = new H(null, "afk", "afk", 704900411);
 var oT = new H(
   "auth-challenge",
   "message",
@@ -24567,7 +24446,7 @@ var qT = new H(null, "matrix-rtc", "matrix-rtc", 1770405240);
 var rT = new H(null, "url-previews", "url-previews", -872278200);
 var sT = new H("notif", "toggles", "notif/toggles", 1182648471);
 var pA = new H(null, "external", "external", -1833995989);
-var nka = new H("navigation.room-list.social", "remove-friend", "navigation.room-list.social/remove-friend", -1050675361);
+var tka = new H("navigation.room-list.social", "remove-friend", "navigation.room-list.social/remove-friend", -1050675361);
 var uT = new Te(
   null,
   "config",
@@ -24580,7 +24459,7 @@ var ju = new H(null, "track-stats?", "track-stats?", -713524039);
 var vT = new H(null, "last-message-ts", "last-message-ts", -387776338);
 var Xz = new H(null, "extra-bridge-payload", "extra-bridge-payload", 362278974);
 var wT = new H("paradise.engine.spec", "args-paginate-timeline", "paradise.engine.spec/args-paginate-timeline", -1420104857);
-var mha = new H(null, "multi-role-assignment?", "multi-role-assignment?", 949188176);
+var qha = new H(null, "multi-role-assignment?", "multi-role-assignment?", 949188176);
 var xT = new H(
   "room-config",
   "tabs",
@@ -24589,7 +24468,7 @@ var xT = new H(
 );
 var AT = new H("room-config", "can-edit-topic?", "room-config/can-edit-topic?", 1000351950);
 var BT = new H(null, "vote-poll", "vote-poll", -459573893);
-var oka = new H(null, "target-user-id", "target-user-id", 1914852585);
+var vka = new H(null, "target-user-id", "target-user-id", 1914852585);
 var zia = new H(null, "show-activity?", "show-activity?", 2042789339);
 var Aia = new H("rooms", "toggle-forum-mode", "rooms/toggle-forum-mode", 258508204);
 var YH = new H(null, "can-edit-topic?", "can-edit-topic?", -107220318);
@@ -24604,7 +24483,7 @@ var MU = new H(null, "max_age", "max_age", 1943785533);
 var op = new H(null, "ret", "ret", -468222814);
 var To = new H(null, "req", "req", -326448303);
 var FT = new H("notif-ev", "room-name", "notif-ev/room-name", 441769097);
-var ska = new H(null, "layout_type", "layout_type", 661904169);
+var Eka = new H(null, "layout_type", "layout_type", 661904169);
 var Wea = new H(null, "e2ee_key", "e2ee_key", 636706452);
 var GT = new H(null, "livekit", "livekit", -118132630);
 var HT = new H(null, "running?", "running?", -257884763);
@@ -24615,7 +24494,7 @@ var xfa = new H(
   "room-settings.tabs/emotes",
   -568549440
 );
-var tka = new H("room-settings.perms", "view-audit-log", "room-settings.perms/view-audit-log", -869975344);
+var Fka = new H("room-settings.perms", "view-audit-log", "room-settings.perms/view-audit-log", -869975344);
 var IT = new H("stream", "layout", "stream/layout", -1212493561);
 var eba = new Te(null, "NaN", "NaN", 666918153, null);
 var Dia = new H(null, "type-forum", "type-forum", -452735046);
@@ -24630,7 +24509,7 @@ var LT = new H(
 );
 var Jz = new H(null, "fallback-proxy?", "fallback-proxy?", -1649658672);
 var MT = new H(null, "cancel-login", "cancel-login", -925541074);
-var nha = new H(null, "can-reorder?", "can-reorder?", 2063991860);
+var rha = new H(null, "can-reorder?", "can-reorder?", 2063991860);
 var Jp = new H(null, "capability", "capability", -223324340);
 var pK = new H(null, "send-error", "send-error", -1127508146);
 var ida = new H(null, "content-fn", "content-fn", -1280686114);
@@ -24642,8 +24521,8 @@ var gC = new H(
   "e2ee-recovery",
   1330958448
 );
-var gha = new H(null, "hoist", "hoist", 410423551);
-var Rga = new H(null, "user_guild_settings", "user_guild_settings", 1890062049);
+var kha = new H(null, "hoist", "hoist", 410423551);
+var Uga = new H(null, "user_guild_settings", "user_guild_settings", 1890062049);
 var Eia = new H(null, "http-error", "http-error", -1040049553);
 var uba = new H(null, "ready", "ready", 1086465795);
 var OT = new H(null, "offline", "offline", -107631935);
@@ -24659,7 +24538,7 @@ var RT = new H(
 var qO = new H(null, "space-orders", "space-orders", -1657441113);
 var ST = new Te(null, "driver-url", "driver-url", 1527500437, null);
 var Fia = new H(null, "arglists", "arglists", 1661989754);
-var SW = new H("paradise.shared.client.session-store", "save-session!", "paradise.shared.client.session-store/save-session!", 263959831);
+var aW = new H("paradise.shared.client.session-store", "save-session!", "paradise.shared.client.session-store/save-session!", 263959831);
 var ay = new H(null, "edn-path", "edn-path", -1282501380);
 var Gia = new H(null, "end-column", "end-column", 1425389514);
 var eV = new H(null, "create-space", "create-space", 1170007165);
@@ -24684,7 +24563,7 @@ var UI = new H(
   847866627
 );
 var zq = new H(null, "int", "int", -1741416922);
-var vka = new H("settings.profile", "bio-label", "settings.profile/bio-label", -1724629278);
+var Gka = new H("settings.profile", "bio-label", "settings.profile/bio-label", -1724629278);
 var Mia = new H(null, "no-emotes", "no-emotes", -1943819888);
 var WT = new H(null, "search-index-clear", "search-index-clear", -1906156373);
 var XT = new H("session", "thumbnail-template", "session/thumbnail-template", -881076692);
@@ -24713,7 +24592,7 @@ var lw = new H(
 var dU = new H("profile", "profile-schema-edn", "profile/profile-schema-edn", 883918404);
 var TM = new H(null, "direction", "direction", -633359395);
 var Xea = new H(null, "space_ids", "space_ids", 1597268484);
-var Eka = new H(null, "delete-overwrite", "delete-overwrite", 2088768844);
+var Ika = new H(null, "delete-overwrite", "delete-overwrite", 2088768844);
 var ZC = new H(null, "homeserver", "homeserver", -640429941);
 var eU = new H("paradise.engine.spec", "session-data", "paradise.engine.spec/session-data", -1227268792);
 var Pia = new H(null, "empty-rooms", "empty-rooms", 36564170);
@@ -24729,7 +24608,7 @@ var dba = new H(null, "param-tags", "param-tags", 250134169);
 var hU = new H(null, "get-room-preview", "get-room-preview", 1674608450);
 var iU = new H("stream", "event", "stream/event", -1557775438);
 var og = new H(null, "search", "search", 1564939822);
-var Fka = new H("room-settings.perms", "add-reactions", "room-settings.perms/add-reactions", 912408643);
+var Kka = new H("room-settings.perms", "add-reactions", "room-settings.perms/add-reactions", 912408643);
 var aba = new H(null, "illegal-argument", "illegal-argument", -1845493170);
 var cca = new H("limiter", "reset", "limiter/reset", -960491330);
 var NP = new H(null, "session", "session", 1008279103);
@@ -24737,16 +24616,16 @@ var jU = new H(null, "fetch-profile", "fetch-profile", 1280512009);
 var Kz = new H(null, "direct-first", "direct-first", 1716617579);
 var kU = new H(null, "send-message", "send-message", 185030731);
 var lU = new H(null, "dictionary", "dictionary", -2013643865);
-var Pha = new H(null, "webappUrl", "webappUrl", -67093893);
+var Vha = new H(null, "webappUrl", "webappUrl", -67093893);
 var mU = new H("profile-field", "key", "profile-field/key", 637067923);
 var ZP = new H(null, "role-ids", "role-ids", 652985101);
-var Gka = new H(null, "target-event-id", "target-event-id", -332176047);
+var Qka = new H(null, "target-event-id", "target-event-id", -332176047);
 var Qia = new Te("cljs.core", "sequential?", "cljs.core/sequential?", 1777854658, null);
 var qD = new H(null, "auth?", "auth?", -1680451378);
 var nU = new H("room-option", "command", "room-option/command", 19872005);
 var oU = new H("shadow-module", "web-worker", "shadow-module/web-worker", 960711300);
 var Ria = new H(null, "high+", "high+", 1276710996);
-var Ika = new H(
+var Tka = new H(
   "room-settings.perms",
   "administrator-desc",
   "room-settings.perms/administrator-desc",
@@ -24756,7 +24635,7 @@ var jV = new H(null, "plus-circle", "plus-circle", 383515542);
 var oI = new H(null, "label-key", "label-key", 1868394642);
 var kV = new H(null, "backdrop-props", "backdrop-props", 1695558947);
 var YP = new H(null, "sort-name", "sort-name", 1156393255);
-var Kka = new H("room-settings.perms", "speak-voice", "room-settings.perms/speak-voice", 617414425);
+var Xka = new H("room-settings.perms", "speak-voice", "room-settings.perms/speak-voice", 617414425);
 var Fq = new H(null, "param", "param", 2013631823);
 var rU = new H("login-register", "prompt", "login-register/prompt", -1237444006);
 var sU = new H(
@@ -24767,7 +24646,7 @@ var sU = new H(
 );
 var Uia = new H(null, "has-workers?", "has-workers?", 147574985);
 var tU = new Te("cljs.spec.alpha", "or", "cljs.spec.alpha/or", -831679639, null);
-var Qka = new H("room-settings.perms", "mute-members", "room-settings.perms/mute-members", -128481022);
+var Zka = new H("room-settings.perms", "mute-members", "room-settings.perms/mute-members", -128481022);
 var uU = new H("emote-caps", "requires-server?", "emote-caps/requires-server?", -518743051);
 var km = new H(null, "descendants", "descendants", 1824886031);
 var $ia = new H(null, "placeholder-rooms", "placeholder-rooms", 2132510460);
@@ -24781,7 +24660,7 @@ var wU = new H(
 var Taa = new Te("cljs.spec.alpha", "alt", "cljs.spec.alpha/alt", -2130750332, null);
 var Xia = new H(null, "ios-runtime?", "ios-runtime?", -63478332);
 var yV = new H(null, "backup_codes", "backup_codes", -604242413);
-var Fga = new H(null, "bottom-gap", "bottom-gap", -74171929);
+var Hga = new H(null, "bottom-gap", "bottom-gap", -74171929);
 var yU = new H("room", "pinnedEventIds", "room/pinnedEventIds", -2145848379);
 var Yia = new H(null, "low---", "low---", 346223190);
 var Mfa = new H("room-settings.notifications", "mobile-push", "room-settings.notifications/mobile-push", 422615503);
@@ -24802,24 +24681,24 @@ var CU = new H(
 var Lx = new H(null, "encoder-url", "encoder-url", 1010396684);
 var DU = new Te("cljs.core", "contains?", "cljs.core/contains?", -976526835, null);
 var EU = new H("member", "power-level", "member/power-level", -1784046155);
-var XW = new H(null, "placeholder-key", "placeholder-key", 968681483);
+var SW = new H(null, "placeholder-key", "placeholder-key", 968681483);
 var GU = new H("emote-caps", "supports-packs?", "emote-caps/supports-packs?", -36622889);
 var Tp = new H(null, "handlers", "handlers", 79528781);
 var bja = new H(null, "kick-desc", "kick-desc", -25302712);
-var Tka = new H(
+var $ka = new H(
   "room-settings.perms",
   "attach-files",
   "room-settings.perms/attach-files",
   122986855
 );
 var HU = new H("paradise.engine.spec", "args-search-room", "paradise.engine.spec/args-search-room", 702323046);
-var $S = new H(null, "apiBase", "apiBase", -497396376);
+var ZS = new H(null, "apiBase", "apiBase", -497396376);
 var IU = new Te("cljs.spec.alpha", "and", "cljs.spec.alpha/and", -2060279705, null);
 var gja = new H(null, "room-title", "room-title", -622454285);
 var ija = new H(null, "event_id", "event_id", -767275570);
 var dja = new H(null, "native-platform?", "native-platform?", -905263615);
 var JU = new H("timeline", "sender-avatar", "timeline/sender-avatar", 1772658903);
-var VP = new H(null, "closed-drawers", "closed-drawers", -1459203731);
+var dQ = new H(null, "closed-drawers", "closed-drawers", -1459203731);
 var jba = new H(null, "pred-kind", "pred-kind", 138885083);
 var TI = new H(null, "height", "height", 1025178622);
 var KU = new H("stream", "challenge", "stream/challenge", -126457645);
@@ -24827,7 +24706,7 @@ var $ba = new Te(null, "vector", "vector", -751469611, null);
 var LU = new H("taoensso.encore.signals", "handler-error", "taoensso.encore.signals/handler-error", 1772750988);
 var ig = new H(null, "hostname", "hostname", 2105669933);
 var GV = new H(null, "deafen-members", "deafen-members", -699706003);
-var Zga = new H(
+var cha = new H(
   null,
   "ids",
   "ids",
@@ -24847,7 +24726,7 @@ var kK = new H(
   "content-tag",
   -862598650
 );
-var Rha = new H(null, "inviteBase", "inviteBase", 769316527);
+var Wha = new H(null, "inviteBase", "inviteBase", 769316527);
 var QU = new Te(null, "config-edn", "config-edn", 1727300635, null);
 var RU = new H(null, "fetch-bans", "fetch-bans", -272997322);
 var SU = new H("paradise.engine.spec", "login-field", "paradise.engine.spec/login-field", 891669102);
@@ -24862,19 +24741,19 @@ var UU = new H(null, "scan-qr-code", "scan-qr-code", -1830838245);
 var hja = new H(null, "input", "input", 556931961);
 var kja = new H(null, "administrator-desc", "administrator-desc", 963414285);
 var VU = new H("paradise.engine.spec", "args-set-presence-map", "paradise.engine.spec/args-set-presence-map", -845850719);
-var qP = new H(
+var tP = new H(
   null,
   "active-space-id",
   "active-space-id",
   1786201962
 );
 var WU = new H(null, "rooms-total", "rooms-total", -47208113);
-var Xka = new H("settings.profile", "display-name-label", "settings.profile/display-name-label", -1956189695);
+var cla = new H("settings.profile", "display-name-label", "settings.profile/display-name-label", -1956189695);
 var oL = new H(null, "nonce", "nonce", 564330331);
 var XU = new H("profile-schema", "display-name-key", "profile-schema/display-name-key", 1289273539);
 var YU = new H(null, "confirm", "confirm", -2004000608);
 var QV = new H(null, "topic-label", "topic-label", -770638099);
-var Zka = new H(
+var jla = new H(
   "room-settings.perms",
   "moderate-members-desc",
   "room-settings.perms/moderate-members-desc",
@@ -24894,13 +24773,13 @@ var WG = new H(
   "is_message_request",
   -1716051533
 );
-var Sha = new H(null, "gatewayUrl", "gatewayUrl", 951910019);
+var Xha = new H(null, "gatewayUrl", "gatewayUrl", 951910019);
 var WC = new H(null, "sso", "sso", -542700606);
 var dV = new H("timeline", "internal-id", "timeline/internal-id", 1912558271);
 var eL = new H(null, "_send_error", "_send_error", -1770239520);
 var xz = new H(null, "max-backoff-ms", "max-backoff-ms", 2083773634);
-var $ka = new H(null, "100", "100", 943295053);
-var cla = new H(null, "moderate-member", "moderate-member", -1427537493);
+var nla = new H(null, "100", "100", 943295053);
+var tla = new H(null, "moderate-member", "moderate-member", -1427537493);
 var ZW = new Te(null, "fn*", "fn*", -752876845, null);
 var gV = new H(
   "session",
@@ -24935,7 +24814,7 @@ var TC = new H(null, "message", "message", -406056002);
 var pV = new H("search-doc", "room-id", "search-doc/room-id", 360282460);
 var Gq = new Te(null, "kind", "kind", 923265724, null);
 var zG = new H(null, "membership", "membership", 254556333);
-var jla = new H("navigation.room-list.social", "unblock", "navigation.room-list.social/unblock", 1764400837);
+var Ala = new H("navigation.room-list.social", "unblock", "navigation.room-list.social/unblock", 1764400837);
 var pja = new H("paradise.engine.spec", "manifest", "paradise.engine.spec/manifest", 1085295068);
 var qV = new H(
   "paradise.engine.spec",
@@ -24948,7 +24827,7 @@ var BI = new H("creation.room", "topic-label", "creation.room/topic-label", -512
 var jE = new H(null, "e2ee-key", "e2ee-key", 942553674);
 var qja = new H(null, "transfer", "transfer", 327423400);
 var aga = new H(null, "read_by", "read_by", -1121690235);
-var Zia = new H(null, "nick?", "nick?", -1618597660);
+var sja = new H(null, "nick?", "nick?", -1618597660);
 var Bfa = new H("room-settings", "members-desc", "room-settings/members-desc", -1510088513);
 var yea = new H(
   null,
@@ -24960,8 +24839,8 @@ var rV = new H("directory", "avatar", "directory/avatar", -699423942);
 var DJ = new H(null, "display-mime", "display-mime", -1838656095);
 var OE = new H(null, "guild_positions", "guild_positions", 1669430599);
 var sV = new H("room", "unreadMentionsCount", "room/unreadMentionsCount", -312824967);
-var nla = new H("room-settings.perms", "deafen-members", "room-settings.perms/deafen-members", -911955369);
-var Tha = new H(null, "user_profile", "user_profile", 1177658512);
+var Jla = new H("room-settings.perms", "deafen-members", "room-settings.perms/deafen-members", -911955369);
+var $ha = new H(null, "user_profile", "user_profile", 1177658512);
 var sK = new H(null, "is-local?", "is-local?", 547656463);
 var tV = new H(
   "timeline",
@@ -24972,7 +24851,7 @@ var tV = new H(
 var uV = new H(null, "clan-tag", "clan-tag", -297398478);
 var oA = new H(null, "external?", "external?", 579765478);
 var vV = new H("profile", "banner-url", "profile/banner-url", -1109250442);
-var tla = new H(null, "is-native", "is-native", -1797717934);
+var Pla = new H(null, "is-native", "is-native", -1797717934);
 var Gca = new H(null, "errors", "errors", -908790718);
 var wV = new H("paradise.engine.spec", "timestamp-ms", "paradise.engine.spec/timestamp-ms", -1883942233);
 var yD = new H(null, "mfa-ticket", "mfa-ticket", -1594513195);
@@ -24986,13 +24865,13 @@ var WI = new H(null, "total-votes", "total-votes", -957110252);
 var by = new H(null, "when-any", "when-any", 108322980);
 var wja = new H("fluxer-settings", "get-settings", "fluxer-settings/get-settings", 738945037);
 var fga = new H(null, "root-avatar", "root-avatar", -1326406134);
-var Ala = new H("settings.profile", "pronouns-placeholder", "settings.profile/pronouns-placeholder", 465569964);
+var Tla = new H("settings.profile", "pronouns-placeholder", "settings.profile/pronouns-placeholder", 465569964);
 var Bja = new H("navigation.room-list.filters", "unread", "navigation.room-list.filters/unread", 27049223);
 var Nba = new H(null, "whitelist", "whitelist", -979294437);
 var xja = new H(null, "fatal", "fatal", 1874419888);
 var zja = new H("proxy", "mount-host-bridge!", "proxy/mount-host-bridge!", 2137492043);
 var xV = new H(null, "profile-schema-edn", "profile-schema-edn", -20840203);
-var Cla = new H(null, "sku-id", "sku-id", -1898857853);
+var Vla = new H(null, "sku-id", "sku-id", -1898857853);
 var rea = new H(null, "api_code_version", "api_code_version", 587029055);
 var EW = new H(null, "delete", "delete", -1768633620);
 var zV = new Te("cljs.core", "and", "cljs.core/and", -6692549, null);
@@ -25005,7 +24884,7 @@ var aI = new H(
 );
 var AV = new H("paradise.engine.spec", "args-space-child", "paradise.engine.spec/args-space-child", 1667109163);
 var Jaa = new H(null, "gen-max", "gen-max", -793680445);
-var TS = new H(null, "can-move-members?", "can-move-members?", 674271030);
+var PS = new H(null, "can-move-members?", "can-move-members?", 674271030);
 var aea = new H(null, "responseType", "responseType", 1311665779);
 var Gfa = new H("room-settings", "space-title", "room-settings/space-title", -113415738);
 var GH = new H(null, "custom_status", "custom_status", 2101429695);
@@ -25015,9 +24894,9 @@ var Ffa = new H(
   "creation.space/name-label",
   -1579251966
 );
-var Jla = new H("room-settings.perms", "create-invite", "room-settings.perms/create-invite", 1071161256);
+var Xla = new H("room-settings.perms", "create-invite", "room-settings.perms/create-invite", 1071161256);
 var oG = new H(null, "message_notifications", "message_notifications", 871146087);
-var Pla = new H(null, "event-type", "event-type", 319722813);
+var Yla = new H(null, "event-type", "event-type", 319722813);
 var BV = new H("room", "can-send-messages?", "room/can-send-messages?", 421097355);
 var qr = new Te(null, "<spec>", "<spec>", 1165019597, null);
 var Hfa = new H("creation.space", "topic-label", "creation.space/topic-label", 992311238);
@@ -25027,11 +24906,11 @@ var yI = new H(
   "invites/room",
   -1284575020
 );
-var dQ = new H("rooms", "security", "rooms/security", 106521743);
+var gQ = new H("rooms", "security", "rooms/security", 106521743);
 var CV = new H("dm-pop", "mentions", "dm-pop/mentions", -303317132);
 var OH = new H(null, "notifications", "notifications", 1685638001);
 var DV = new Te("s", "nilable", "s/nilable", -812128520, null);
-var GO = new H(null, "own-status", "own-status", 331285217);
+var HO = new H(null, "own-status", "own-status", 331285217);
 var xP = new H(null, "bio", "bio", -331851886);
 var Gja = new H("navigation.room-list.filters", "people", "navigation.room-list.filters/people", -814909697);
 var EV = new H(
@@ -25042,11 +24921,11 @@ var EV = new H(
 );
 var QW = new H(null, "is-encrypted", "is-encrypted", 2077697550);
 var Qaa = new Te("cljs.spec.alpha", "cat", "cljs.spec.alpha/cat", -1471398329, null);
-var cX = new H("paradise.shared.client.session-store", "slim-profile", "paradise.shared.client.session-store/slim-profile", -332890284);
+var XW = new H("paradise.shared.client.session-store", "slim-profile", "paradise.shared.client.session-store/slim-profile", -332890284);
 var Hja = new H("fluxer-settings", "get-harvest-status", "fluxer-settings/get-harvest-status", 307853508);
 var jx = new H(null, "form", "form", -1624062471);
 var fE = new H(null, "group", "group", 582596132);
-var tP = new H(null, "abi-version", "abi-version", -794254299);
+var FP = new H(null, "abi-version", "abi-version", -794254299);
 var Pu = new H(null, "stats-fn", "stats-fn", 745608177);
 var HV = new H("notif", "note", "notif/note", 1312367872);
 var sH = new H(null, "msg-count", "msg-count", -157767819);
@@ -25061,7 +24940,7 @@ var JV = new H("paradise.engine.spec", "directory-item", "paradise.engine.spec/d
 var Kja = new H(null, "group-name-placeholder", "group-name-placeholder", 1544373893);
 var KV = new H("dm-pop", "recipient-avatars", "dm-pop/recipient-avatars", 1126543698);
 var LJ = new H(null, "display-uri", "display-uri", -1376540626);
-var pP = new H(null, "active-room-id", "active-room-id", -1478494323);
+var qP = new H(null, "active-room-id", "active-room-id", -1478494323);
 var LV = new H(null, "config", "config", 994861415);
 var Lja = new H(
   "fluxer-settings",
@@ -25069,7 +24948,7 @@ var Lja = new H(
   "fluxer-settings/update-account",
   -781895042
 );
-var LO = new H(null, "current-user", "current-user", -868792091);
+var QO = new H(null, "current-user", "current-user", -868792091);
 var MV = new H("stream", "relationships", "stream/relationships", 600108059);
 var NV = new H("directory", "joined?", "directory/joined?", 1190464922);
 var Zda = new H("cljc-mesh", "error?", "cljc-mesh/error?", 607243153);
@@ -25078,7 +24957,7 @@ var OV = new H(null, "end-inst", "end-inst", 496357156);
 var PV = new H("paradise.engine.spec", "notification-mode", "paradise.engine.spec/notification-mode", -77707734);
 var Jja = new H(null, "alias", "alias", -2039751630);
 var Mja = new H(null, "otpauth-url", "otpauth-url", -1018738831);
-var Tla = new H("room-settings.perms.groups", "general", "room-settings.perms.groups/general", -848130690);
+var Zla = new H("room-settings.perms.groups", "general", "room-settings.perms.groups/general", -848130690);
 var mq = new H(null, "keyword", "keyword", 811389747);
 var VW = new H("container", "set-side-panel", "container/set-side-panel", 1057079242);
 var Wx = new H("paradise.engine.spec", "stream-event", "paradise.engine.spec/stream-event", -1851649060);
@@ -25091,7 +24970,7 @@ var SV = new Te(
   null
 );
 var TV = new H("paradise.engine.spec", "ret-emotes", "paradise.engine.spec/ret-emotes", -1796706086);
-var bia = new H(null, "member_profile", "member_profile", -1269458046);
+var nia = new H(null, "member_profile", "member_profile", -1269458046);
 var Yy = new H(null, "fetch-opts", "fetch-opts", -1704398338);
 var UV = new H(null, "list-threads", "list-threads", 677261062);
 var Qja = new H(null, "room-type", "room-type", -708376173);
@@ -25103,15 +24982,15 @@ var XV = new H(
   "debug",
   -1608172596
 );
-var Vla = new H(null, "remove-banner?", "remove-banner?", -77956262);
-var Xla = new H(null, "require-non-empty?", "require-non-empty?", 1292693858);
+var $la = new H(null, "remove-banner?", "remove-banner?", -77956262);
+var dma = new H(null, "require-non-empty?", "require-non-empty?", 1292693858);
 var aL = new H(null, "force?", "force?", 1839038675);
 var Oja = new H(null, "else", "else", -1508377146);
 var ZV = new H("stream", "dms", "stream/dms", 534753253);
 var qE = new H(null, "seq", "seq", -1817803783);
 var iO = new H(null, "space-children", "space-children", -1617818854);
 var Vja = new H("fluxer-settings", "delete-account", "fluxer-settings/delete-account", 144375707);
-var bha = new H(
+var fha = new H(
   null,
   "heartbeat_interval",
   "heartbeat_interval",
@@ -25119,12 +24998,12 @@ var bha = new H(
 );
 var nq = new H(null, "set", "set", 304602554);
 var $V = new H("engine-def", "id", "engine-def/id", 1132181562);
-var Yla = new H(null, "theme_colors", "theme_colors", 1102901196);
+var gma = new H(null, "theme_colors", "theme_colors", 1102901196);
 var bW = new H("auth-challenge", "url", "auth-challenge/url", -311316524);
 var cW = new H(null, "kick-member", "kick-member", 1377550414);
 var dW = new H(null, "username-hint", "username-hint", -1598507810);
 var gg = new H(null, "protocol", "protocol", 652470118);
-var Zla = new H(null, "fallback-direct?", "fallback-direct?", 1720978041);
+var sma = new H(null, "fallback-direct?", "fallback-direct?", 1720978041);
 var vJ = new H(
   null,
   "is-own?",
@@ -25137,15 +25016,15 @@ var Tja = new H(null, "mime-type", "mime-type", 1058646439);
 var Sea = new H(null, "created_at", "created_at", 1484050750);
 var Uja = new H(null, "_otel-context", "_otel-context", -1187753645);
 var fW = new H("room", "hasRoomCall", "room/hasRoomCall", -1232316603);
-var $la = new H(null, "ban", "ban", -352358297);
+var vma = new H(null, "ban", "ban", -352358297);
 var AI = new H("room-settings", "room-title", "room-settings/room-title", 1056823040);
 var gW = new Te(null, "options", "options", 1740170016, null);
 var Yja = new H(null, "bar", "bar", -1386246584);
-var EQ = new H(null, "avatar_url", "avatar_url", 1520721439);
+var GQ = new H(null, "avatar_url", "avatar_url", 1520721439);
 var hW = new H(null, "gif-trending", "gif-trending", -1524165111);
 var iW = new H("nano", "secure", "nano/secure", 174489112);
 var kka = new H(null, "node", "node", 581201198);
-var dma = new H(null, "delete-days", "delete-days", 1218372411);
+var wma = new H(null, "delete-days", "delete-days", 1218372411);
 var vD = new H(null, "ticket", "ticket", 1810559700);
 var dI = new H(null, "edit", "edit", -1641834166);
 var Na = new H(null, "print-length", "print-length", 1931866356);
@@ -25155,7 +25034,7 @@ var gO = new H(
   "has-unread?",
   750242732
 );
-var yha = new H(null, "channel-overwrites", "channel-overwrites", 1080230389);
+var Cha = new H(null, "channel-overwrites", "channel-overwrites", 1080230389);
 var jW = new H(null, "update-profile", "update-profile", 1458083625);
 var Zja = new H(null, "engine-url", "engine-url", 1865698202);
 var kW = new H(null, "keys", "keys", 1068423698);
@@ -25166,17 +25045,17 @@ var $C = new H(null, "code", "code", 1586293142);
 var Kba = new Te(null, "filter-spec", "filter-spec", 539212879, null);
 var VN = new H(null, "unread-count", "unread-count", 1531862965);
 var Saa = new Te("cljs.spec.alpha", "?", "cljs.spec.alpha/?", 1605136319, null);
-var Wha = new H(null, "server_profile", "server_profile", -741103748);
+var dia = new H(null, "server_profile", "server_profile", -741103748);
 var Paa = new Te("cljs.spec.alpha", "&", "cljs.spec.alpha/&", 1635809823, null);
 var nW = new H(null, "search-crawler-set-enabled", "search-crawler-set-enabled", -310409808);
-var gma = new H(
+var zma = new H(
   "settings.profile",
   "pronouns-label",
   "settings.profile/pronouns-label",
   -509054649
 );
 var oW = new H(null, "options", "options", 99638489);
-var sma = new H("room-settings.perms", "mute-members-desc", "room-settings.perms/mute-members-desc", 320715596);
+var Bma = new H("room-settings.perms", "mute-members-desc", "room-settings.perms/mute-members-desc", 320715596);
 var Uaa = new Te("cljs.spec.alpha", "*", "cljs.spec.alpha/*", -1238084288, null);
 var Ip = new Te("cljs.spec.alpha", "+", "cljs.spec.alpha/+", 2101263265, null);
 var pW = new Te(null, "packs", "packs", 591998620, null);
@@ -25193,7 +25072,7 @@ var Qea = new H(null, "approx_last_used_time", "approx_last_used_time", 40456923
 var tW = new H(null, "list-handlers", "list-handlers", 1130999815);
 var SF = new H(null, "ch-id", "ch-id", -1479857969);
 var DG = new H(null, "isDirect", "isDirect", -5543478);
-var vma = new H(null, "apply!", "apply!", -499657945);
+var Dma = new H(null, "apply!", "apply!", -499657945);
 var HE = new H(null, "seen", "seen", -518999789);
 var vW = new H(
   "paradise.engine.spec",
@@ -25203,7 +25082,7 @@ var vW = new H(
 );
 var mka = new H("arg", "event-id", "arg/event-id", 2130305756);
 var Vea = new H(null, "self_video", "self_video", 495823095);
-var dia = new H(null, "global_profile", "global_profile", -2018353796);
+var oia = new H(null, "global_profile", "global_profile", -2018353796);
 var wW = new H("paradise.engine.spec", "rpc-args-any", "paradise.engine.spec/rpc-args-any", -852710830);
 var xW = new H("directory", "banner", "directory/banner", 871597038);
 var yW = new H(null, "save-emote-pack-meta", "save-emote-pack-meta", 684479711);
@@ -25231,10 +25110,10 @@ var CW = new H(
 var DW = new H("room", "isSpace", "room/isSpace", -579326832);
 var Gea = new H(null, "auth_sessions", "auth_sessions", -543112698);
 var cga = new H(null, "read_states", "read_states", 768009658);
-var dX = new H(null, "retries", "retries", 1888092808);
+var cX = new H(null, "retries", "retries", 1888092808);
 var pka = new Te("taoensso.encore", "substr", "taoensso.encore/substr", 852382831, null);
 var FW = new H(null, "notification-script", "notification-script", 670616190);
-var Mha = new H(null, "can-act-on-equal-rank?", "can-act-on-equal-rank?", 707216669);
+var Rha = new H(null, "can-act-on-equal-rank?", "can-act-on-equal-rank?", 707216669);
 var lea = new H(
   null,
   "rpc-error",
@@ -25244,8 +25123,8 @@ var lea = new H(
 var GW = new H("paradise.engine.spec", "room-summary", "paradise.engine.spec/room-summary", 1631142174);
 var AK = new H(null, "thumbnail", "thumbnail", -867906798);
 var BL = new H(null, "reply", "reply", 1144328671);
-var wma = new H(null, "role-id", "role-id", 1939795e3);
-var zma = new H("navigation.room-list.social", "cancel", "navigation.room-list.social/cancel", 142919987);
+var Jma = new H(null, "role-id", "role-id", 1939795e3);
+var Lma = new H("navigation.room-list.social", "cancel", "navigation.room-list.social/cancel", 142919987);
 var xA = new H(null, "close-prefix", "close-prefix", -706647378);
 var HW = new H(null, "placeholder", "placeholder", -104873083);
 var uka = new H(
@@ -25255,7 +25134,7 @@ var uka = new H(
   -540344057
 );
 var SH = new H("paradise.engine.fluxer.rooms", "absent", "paradise.engine.fluxer.rooms/absent", 1309106329);
-var Bma = new H("room-settings.perms", "send-in-threads", "room-settings.perms/send-in-threads", -494219639);
+var Nma = new H("room-settings.perms", "send-in-threads", "room-settings.perms/send-in-threads", -494219639);
 var IW = new H("login-field", "id", "login-field/id", -1334155106);
 var wka = new H(null, "space-title", "space-title", 2106912499);
 var JW = new H("paradise.engine.spec", "media-preview-policy", "paradise.engine.spec/media-preview-policy", -208519482);
@@ -25305,8 +25184,8 @@ var zka = new H(null, "has-opfs?", "has-opfs?", 1986851613);
 var HX = new H(null, "manage-emotes", "manage-emotes", -2047966013);
 var vC = new H(null, "wants-auth?", "wants-auth?", 1973697967);
 var WW = new H("call", "driver-signal", "call/driver-signal", -2040514264);
-var Dma = new H(null, "engine-kw", "engine-kw", -128497904);
-var Jma = new H(
+var Rma = new H(null, "engine-kw", "engine-kw", -128497904);
+var Sma = new H(
   null,
   "send",
   "send",
@@ -25316,10 +25195,10 @@ var YW = new H("manifest", "id", "manifest/id", -1248470011);
 var $W = new H("paradise.engine.spec", "direction", "paradise.engine.spec/direction", 887522797);
 var aX = new H(null, "set-room-filter", "set-room-filter", -1558191245);
 var bX = new H(null, "set-session-context", "set-session-context", 1568250969);
-var Lma = new H(null, "disconnect", "disconnect", -132009289);
-var Nma = new H(null, "copy", "copy", -1077617309);
+var Tma = new H(null, "disconnect", "disconnect", -132009289);
+var Uma = new H(null, "copy", "copy", -1077617309);
 var Cka = new Te(null, "paradise.engine.spec", "paradise.engine.spec", -691202487, null);
-var Rma = new H(
+var Vma = new H(
   null,
   "handle-clear-media-session",
   "handle-clear-media-session",
@@ -25330,9 +25209,9 @@ var VQ = new H(null, "enabled", "enabled", 1195909756);
 var ZD = new H(null, "endpoint", "endpoint", 447890044);
 var Dka = new H(null, "noop", "noop", -673731258);
 var Mda = new H(null, "fallback-fn", "fallback-fn", -278133346);
-var iX = new H("paradise.shared.client.session-store", "normalize-shell-cache-snapshot", "paradise.shared.client.session-store/normalize-shell-cache-snapshot", 1952054730);
-var jR = new H(null, "since", "since", 315379842);
-var Sma = new H(
+var dX = new H("paradise.shared.client.session-store", "normalize-shell-cache-snapshot", "paradise.shared.client.session-store/normalize-shell-cache-snapshot", 1952054730);
+var lR = new H(null, "since", "since", 315379842);
+var Wma = new H(
   null,
   "og:image",
   "og:image",
@@ -25345,7 +25224,7 @@ var fX = new H("notif-toggle", "id", "notif-toggle/id", -1089398365);
 var EI = new H(null, "eventId", "eventId", 378389360);
 var gX = new H("poll", "answers", "poll/answers", -2066083243);
 var hX = new Te("cljs.core", "pos-int?", "cljs.core/pos-int?", -2115888030, null);
-var Tma = new H(
+var dna = new H(
   null,
   "trash",
   "trash",
@@ -25359,14 +25238,14 @@ var kX = new H(null, "gallery", "gallery", 1782868083);
 var lX = new H("dm-pop", "highlight?", "dm-pop/highlight?", -1261692468);
 var Sp = new H(null, "type", "type", 1174270348);
 var mX = new H("notif-toggle", "desc-key", "notif-toggle/desc-key", -467293229);
-var Uma = new H(
+var gna = new H(
   "room-settings.moderation",
   "keep-messages",
   "room-settings.moderation/keep-messages",
   -116087948
 );
 var nX = new H("profile", "room-profile-schema-edn", "profile/room-profile-schema-edn", 1806144524);
-var Vma = new H(null, "mic-off", "mic-off", -499360326);
+var ina = new H(null, "mic-off", "mic-off", -499360326);
 var Wda = new H(null, "captured-value", "captured-value", 1670328894);
 var Uea = new H(null, "self_deaf", "self_deaf", -1775418414);
 var nr = new H(null, "none", "none", 1333468478);
@@ -25385,8 +25264,8 @@ var uF = new H(null, "position", "position", -2011731912);
 var Jka = new H("proxy", "clear-websocket", "proxy/clear-websocket", 468122982);
 var rI = new H(null, "event-id", "event-id", 2130210178);
 var qX = new Te(null, "p1__22775#", "p1__22775#", 1167684988, null);
-var oP = new H(null, "active-filter-id", "active-filter-id", -1190515453);
-var Kga = new H(null, "splash", "splash", -1122760796);
+var pP = new H(null, "active-filter-id", "active-filter-id", -1190515453);
+var Mga = new H(null, "splash", "splash", -1122760796);
 var Ix = new H(
   null,
   "push",
@@ -25395,8 +25274,8 @@ var Ix = new H(
 );
 var rX = new H("paradise.engine.spec", "room-type", "paradise.engine.spec/room-type", 1998714755);
 var sX = new H("login-field", "mode", "login-field/mode", 1531360785);
-var Gha = new H(null, "cta", "cta", -97890728);
-var fia = new H(null, "globalProfile", "globalProfile", -492182027);
+var Kha = new H(null, "cta", "cta", -97890728);
+var uia = new H(null, "globalProfile", "globalProfile", -492182027);
 var Gr = new H(null, "len", "len", 1423657078);
 var tX = new H("room", "can-send-reason", "room/can-send-reason", -852890731);
 var ofa = new H("room-settings.tabs", "notifications", "room-settings.tabs/notifications", -989351828);
@@ -25408,13 +25287,13 @@ var Pka = new H(
 );
 var uX = new H("login-field", "default", "login-field/default", -1664734354);
 var aJ = new H(null, "size", "size", 1098693007);
-var vha = new H(null, "permission-groups", "permission-groups", 672021590);
+var zha = new H(null, "permission-groups", "permission-groups", 672021590);
 var vX = new H(null, "requires-server?", "requires-server?", 1025074655);
 var Kea = new H(null, "device_name", "device_name", -1698423955);
 var Qw = new H(null, "ctx", "ctx", -493610118);
 var Fea = new H(null, "methods", "methods", 453930866);
 var wX = new H(null, "deps-sym", "deps-sym", -1768077006);
-var Wma = new H(
+var jna = new H(
   "room-settings.perms",
   "speak-voice-desc",
   "room-settings.perms/speak-voice-desc",
@@ -25422,7 +25301,7 @@ var Wma = new H(
 );
 var Mka = new Te(null, "js", "js", -886355190, null);
 var Ur = new Te("taoensso.encore", "rate-limiter", "taoensso.encore/rate-limiter", 1705152470, null);
-var dna = new H(null, "pronouns-changed?", "pronouns-changed?", -1297836360);
+var ona = new H(null, "pronouns-changed?", "pronouns-changed?", -1297836360);
 var yX = new H("login-mode", "id", "login-mode/id", 944657613);
 var Nka = new Te("clojure.string", "lower-case", "clojure.string/lower-case", 1816618551, null);
 var zX = new H("search-idx", "indexed-events", "search-idx/indexed-events", -2011391394);
@@ -25449,7 +25328,7 @@ var Ska = new H(
 var EX = new H(null, "requests", "requests", -733055638);
 var FX = new Te(null, "res", "res", 245523648, null);
 var zH = new H(null, "is-forum?", "is-forum?", 1108191817);
-var gna = new H("room-settings.perms", "create-invite-desc", "room-settings.perms/create-invite-desc", 102949300);
+var Ana = new H("room-settings.perms", "create-invite-desc", "room-settings.perms/create-invite-desc", 102949300);
 var Vka = new H(null, "send-messages-desc", "send-messages-desc", -1212654433);
 var Wka = new H(null, "dl-node", "dl-node", 1310667465);
 var GX = new Te(
@@ -25459,9 +25338,9 @@ var GX = new Te(
   1400713761,
   null
 );
-var ina = new H(null, "server-mute", "server-mute", 1016430391);
+var Nna = new H(null, "server-mute", "server-mute", 1016430391);
 var Uka = new H(null, "submit-label", "submit-label", -592743152);
-var jna = new H(null, "plan-only?", "plan-only?", 909586359);
+var Pna = new H(null, "plan-only?", "plan-only?", 909586359);
 var IX = new H(null, "electron", "electron", 1312019442);
 var JX = new H("creation-options", "show-history?", "creation-options/show-history?", -1298023625);
 var IC = new H(null, "save-timer", "save-timer", 716649834);
@@ -25484,8 +25363,8 @@ var PX = new Te(null, "dictionary-edn", "dictionary-edn", -80428691, null);
 var wG = new H(null, "mobile-push", "mobile-push", -355246496);
 var rJ = new H(null, "grid-column", "grid-column", -1086912770);
 var fq = new H(null, "col", "col", -1959363084);
-var ona = new H(null, "ordered-ids", "ordered-ids", 1193850578);
-var Ana = new H(null, "verification-data", "verification-data", -826064215);
+var Una = new H(null, "ordered-ids", "ordered-ids", 1193850578);
+var Wna = new H(null, "verification-data", "verification-data", -826064215);
 var Yka = new H(null, "join-rule", "join-rule", -1178073707);
 var Bz = new H(null, "failures", "failures", -912916356);
 var Ry = new H("net", "set-auth-challenge!", "net/set-auth-challenge!", -569189845);
@@ -25495,7 +25374,7 @@ var RX = new H("search-doc", "sender-avatar", "search-doc/sender-avatar", 470628
 var bla = new H(null, "relay", "relay", 257706994);
 var SX = new H("paradise.engine.spec", "event-timeline-item", "paradise.engine.spec/event-timeline-item", 1959691252);
 var CG = new H(null, "isFavourite", "isFavourite", -1410320765);
-var Nna = new H(null, "delete_message_seconds", "delete_message_seconds", 1399259066);
+var Xna = new H(null, "delete_message_seconds", "delete_message_seconds", 1399259066);
 var GA = new H(null, "title", "title", 636505583);
 var xZ = new H(
   "paradise.shared.client.session-store",
@@ -25541,8 +25420,8 @@ var ila = new H(
 );
 var fG = new H(null, "message-notifications", "message-notifications", 658834300);
 var jI = new H(null, "badge-key", "badge-key", -845275135);
-var Pna = new H("room-settings.perms", "use-external-emojis", "room-settings.perms/use-external-emojis", -2089612485);
-var Una = new H(null, "call-participant", "call-participant", -1574396593);
+var $na = new H("room-settings.perms", "use-external-emojis", "room-settings.perms/use-external-emojis", -2089612485);
+var coa = new H(null, "call-participant", "call-participant", -1574396593);
 var qla = new H(null, "connect-voice-desc", "connect-voice-desc", -799654351);
 var kla = new H("proxy", "prepare-websocket", "proxy/prepare-websocket", 203757217);
 var dY = new Te(null, "notifications", "notifications", -968797768, null);
@@ -25575,11 +25454,11 @@ var MZ = new H(
 );
 var PI = new H(null, "me_voted", "me_voted", -1771031047);
 var zP = new H(null, "entries", "entries", -86943161);
-var Wna = new H(null, "member-list", "member-list", 740848042);
+var doa = new H(null, "member-list", "member-list", 740848042);
 var BO = new H(null, "pack-id", "pack-id", 1286350411);
 var nY = new H(null, "invite-user", "invite-user", 1976483239);
 var oY = new H("arg", "action-id", "arg/action-id", -1727861576);
-var Hha = new H("room-settings.perms", "open-roles-btn", "room-settings.perms/open-roles-btn", -602583275);
+var Lha = new H("room-settings.perms", "open-roles-btn", "room-settings.perms/open-roles-btn", -602583275);
 var rla = new H(null, "ignored", "ignored", 1227374526);
 var pY = new Te(
   "cljs.spec.alpha",
@@ -25588,7 +25467,7 @@ var pY = new Te(
   1019430407,
   null
 );
-var Xna = new H(null, "avatar-buffer", "avatar-buffer", 1000670851);
+var koa = new H(null, "avatar-buffer", "avatar-buffer", 1000670851);
 var pQ = new H(null, "can-kick?", "can-kick?", 1029135567);
 var jG = new H(null, "suppress-everyone", "suppress-everyone", 2100678949);
 var rY = new H("room", "unread-count", "room/unread-count", 1536417362);
@@ -25625,15 +25504,15 @@ var BY = new H(null, "get-pinned-events", "get-pinned-events", 35646698);
 var bJ = new H(null, "content_type", "content_type", 52159344);
 var zga = new H(null, "root-ts", "root-ts", -43338636);
 var kI = new H(null, "name-label-key", "name-label-key", -884569596);
-var pha = new H(
+var tha = new H(
   null,
   "role-attribute-toggles",
   "role-attribute-toggles",
   -487398667
 );
 var CY = new H("room", "unreadMessagesCount", "room/unreadMessagesCount", -855733939);
-var $na = new H("container.member-actions", "server-deafen", "container.member-actions/server-deafen", 602226408);
-var HO = new H(null, "own-status-msg", "own-status-msg", 1365647037);
+var moa = new H("container.member-actions", "server-deafen", "container.member-actions/server-deafen", 602226408);
+var IO = new H(null, "own-status-msg", "own-status-msg", 1365647037);
 var xla = new Te("cljs.core", "list?", "cljs.core/list?", -684796618, null);
 var DY = new H(null, "capability-space", "capability-space", 1327761821);
 var Bla = new H("fluxer-settings", "revoke-session", "fluxer-settings/revoke-session", -1018556067);
@@ -25647,7 +25526,7 @@ var zla = new H(null, "sender-avatar-decoration", "sender-avatar-decoration", -2
 var FY = new H(null, "boot-timeline", "boot-timeline", -674687295);
 var wea = new H(null, "cdn", "cdn", -1077886978);
 var KC = new H(null, "features", "features", -1146962336);
-var yia = new H(null, "browser-handoff", "browser-handoff", 1455482727);
+var Oia = new H(null, "browser-handoff", "browser-handoff", 1455482727);
 var GY = new H("paradise.engine.spec", "room-settings-tab", "paradise.engine.spec/room-settings-tab", 393316525);
 var SC = new H(null, "referrerPolicy", "referrerPolicy", 1008691405);
 var HY = new Te(
@@ -25660,7 +25539,7 @@ var HY = new Te(
 var qea = new H(null, "endpoints", "endpoints", 274088209);
 var IY = new H(null, "module-id", "module-id", 376972113);
 var JY = new H("space-layout", "groups", "space-layout/groups", 1617265353);
-var coa = new H("room-settings.moderation", "delete-24h-long", "room-settings.moderation/delete-24h-long", -1486362414);
+var soa = new H("room-settings.moderation", "delete-24h-long", "room-settings.moderation/delete-24h-long", -1486362414);
 var KY = new H("arg", "room-id", "arg/room-id", -400209891);
 var Dla = new H(null, "raw-event", "raw-event", -1608623885);
 var Fla = new H(null, "moderation", "moderation", 235258928);
@@ -25687,9 +25566,9 @@ var QY = new H(null, "record-emote-usage", "record-emote-usage", 1932593267);
 var RY = new H("room-config", "topic", "room-config/topic", 1226383321);
 var p_ = new H(null, "channel", "channel", 734187692);
 var TY = new H("paradise.engine.spec", "args-update-room-notifications", "paradise.engine.spec/args-update-room-notifications", -451723641);
-var mS = new H(null, "mentionable?", "mentionable?", 1421507163);
+var kS = new H(null, "mentionable?", "mentionable?", 1421507163);
 var N_ = new H(null, "mute-members", "mute-members", 129458204);
-var Iha = new H(
+var Mha = new H(
   null,
   "tab",
   "tab",
@@ -25697,7 +25576,7 @@ var Iha = new H(
 );
 var VY = new H("stream", "space-children", "stream/space-children", -305742950);
 var WY = new H("paradise.engine.spec", "args-space-id", "paradise.engine.spec/args-space-id", 1594361845);
-var doa = new H("room-settings.perms", "stream-video", "room-settings.perms/stream-video", 1940814275);
+var toa = new H("room-settings.perms", "stream-video", "room-settings.perms/stream-video", 1940814275);
 var XY = new H("timeline", "id", "timeline/id", 705005075);
 var YY = new H(null, "target-room-id", "target-room-id", 905302686);
 var Gw = new H(null, "tag", "tag", -1290361223);
@@ -25724,8 +25603,8 @@ var cZ = new Te(
   null
 );
 var RO = new H(null, "presence", "presence", -1580756953);
-var ZS = new H(null, "homeserver-url", "homeserver-url", -2015042185);
-var kS = new H(null, "hoist?", "hoist?", -612984967);
+var VS = new H(null, "homeserver-url", "homeserver-url", -2015042185);
+var fS = new H(null, "hoist?", "hoist?", -612984967);
 var Nda = new H(null, "requestHeaders", "requestHeaders", -667127097);
 var JI = new H(null, "animated?", "animated?", -1143981820);
 var dZ = new H("room", "last-message-ts", "room/last-message-ts", -382894249);
@@ -25748,7 +25627,7 @@ var qfa = new H(null, "notifications-mode", "notifications-mode", -1287957196);
 var kZ = new H("call", "request-session", "call/request-session", 347433302);
 var Rk = new H("cljs.core", "not-found", "cljs.core/not-found", -1572889185);
 var nZ = new H(null, "online", "online", 868574801);
-var uQ = new H(null, "pack", "pack", -1240257891);
+var EQ = new H(null, "pack", "pack", -1240257891);
 var Mla = new H(null, "read-history-desc", "read-history-desc", 1733627858);
 var nB = new H(null, "body-encoding", "body-encoding", -1446963485);
 var oZ = new H("member", "display-name-style", "member/display-name-style", 262267733);
@@ -25760,7 +25639,7 @@ var Jw = new H(
 );
 var pZ = new H("auth-challenge", "qr-data", "auth-challenge/qr-data", -712206006);
 var QM = new H(null, "upload_url", "upload_url", -2019074749);
-var KX = new H("paradise.shared.client.session-store", "clear-shell-cache!", "paradise.shared.client.session-store/clear-shell-cache!", 2001572593);
+var iX = new H("paradise.shared.client.session-store", "clear-shell-cache!", "paradise.shared.client.session-store/clear-shell-cache!", 2001572593);
 var Tq = new H(null, "weeks", "weeks", 1844596125);
 var zfa = new H(null, "smiley", "smiley", -1248048043);
 var rZ = new H("login", "requires-proxy", "login/requires-proxy", 1234882402);
@@ -25800,10 +25679,10 @@ var Fca = new H(
 var Ola = new H(null, "align-items", "align-items", -267946462);
 var eS = new H(null, "global", "global", 93595047);
 var BZ = new H(null, "other", "other", 995793544);
-var Eha = new H(null, "body-key", "body-key", -1178198189);
+var Iha = new H(null, "body-key", "body-key", -1178198189);
 var tF = new H(null, "parent_id", "parent_id", -1999171020);
-var kia = new H(null, "hs-url", "hs-url", 955183864);
-var FV = new H(null, "scope-id", "scope-id", -1233824103);
+var xia = new H(null, "hs-url", "hs-url", 955183864);
+var ZU = new H(null, "scope-id", "scope-id", -1233824103);
 var CZ = new H("paradise.engine.spec", "profile", "paradise.engine.spec/profile", 1238527566);
 var DZ = new H(
   "paradise.engine.spec",
@@ -25813,11 +25692,11 @@ var DZ = new H(
 );
 var EZ = new H("stream", "space-id", "stream/space-id", -182081320);
 var FZ = new H("room", "avatar", "room/avatar", -1612053076);
-var koa = new H("room-settings.perms", "view-channels", "room-settings.perms/view-channels", 1021459764);
+var uoa = new H("room-settings.perms", "view-channels", "room-settings.perms/view-channels", 1021459764);
 var GZ = new H("stream", "status-messages", "stream/status-messages", -473706640);
 var Qla = new H(null, "mfa-code", "mfa-code", 56562010);
 var Rla = new H(null, "regenerate", "regenerate", -989809110);
-var moa = new H("room-settings.perms", "deafen-members-desc", "room-settings.perms/deafen-members-desc", -176771634);
+var Aoa = new H("room-settings.perms", "deafen-members-desc", "room-settings.perms/deafen-members-desc", -176771634);
 var HZ = new H("dm-pop", "name", "dm-pop/name", 1034852156);
 var Wy = new H(null, "on-progress", "on-progress", 1196110410);
 var IZ = new H(null, "max-length", "max-length", -254826109);
@@ -25833,10 +25712,10 @@ var LZ = new H(
   "room/is-space?",
   1160546150
 );
-var soa = new H("navigation.room-list.social", "add-friend", "navigation.room-list.social/add-friend", -895652976);
+var Coa = new H("navigation.room-list.social", "add-friend", "navigation.room-list.social/add-friend", -895652976);
 var lK = new H(null, "retry-payload", "retry-payload", 1026291019);
-var TX = new H("paradise.shared.client.session-store", "save-shell-cache!", "paradise.shared.client.session-store/save-shell-cache!", 1294259469);
-var Yga = new H(null, "mention_everyone", "mention_everyone", -1432076793);
+var KX = new H("paradise.shared.client.session-store", "save-shell-cache!", "paradise.shared.client.session-store/save-shell-cache!", 1294259469);
+var bha = new H(null, "mention_everyone", "mention_everyone", -1432076793);
 var cA = new H(null, "extra-rpc-args", "extra-rpc-args", -1837393366);
 var Wla = new H(
   "navigation.actions",
@@ -25844,10 +25723,10 @@ var Wla = new H(
   "navigation.actions/leave-space",
   2025567448
 );
-var toa = new H(null, "phone-hangup", "phone-hangup", 1775119830);
-var uoa = new H(null, "mainAccessToken", "mainAccessToken", -587104181);
+var Doa = new H(null, "phone-hangup", "phone-hangup", 1775119830);
+var Goa = new H(null, "mainAccessToken", "mainAccessToken", -587104181);
 var NZ = new H("room", "isSpam", "room/isSpam", 852855800);
-var Aoa = new H(null, "user-ids", "user-ids", -652076250);
+var Joa = new H(null, "user-ids", "user-ids", -652076250);
 var OZ = new H(null, "redirect", "redirect", -1975673286);
 var Gx = new H(null, "base-url", "base-url", 9540398);
 var EC = new H(null, "key", "key", -1516042587);
@@ -25859,12 +25738,12 @@ var PZ = new Te(
   -1550392028,
   null
 );
-var Coa = new H("dm", "open-with-user", "dm/open-with-user", -494273254);
+var Koa = new H("dm", "open-with-user", "dm/open-with-user", -494273254);
 var QZ = new H("stream", "space-orders", "stream/space-orders", 1382138919);
 var RZ = new H(null, "str", "str", 1089608819);
 var NH = new H(null, "emoji", "emoji", 1031230144);
 var ama = new H(null, "pinned", "pinned", -1216085339);
-var Xga = new H(null, "role_id", "role_id", 1603615897);
+var aha = new H(null, "role_id", "role_id", 1603615897);
 var Yca = new H(null, "format-inst-fn", "format-inst-fn", 518148350);
 var xn = new H("cljs.spec.alpha", "invalid", "cljs.spec.alpha/invalid", -1220295119);
 var SZ = new H(
@@ -25888,12 +25767,12 @@ var bma = new H(
   "keep-messages",
   380238739
 );
-var Oia = new H(null, "captcha_key", "captcha_key", -759057359);
+var Wia = new H(null, "captcha_key", "captcha_key", -759057359);
 var mG = new H(null, "channel_overrides", "channel_overrides", -579884921);
 var vL = new H(null, "upload-id", "upload-id", -698132438);
-var Doa = new H("container.member-actions", "view-profile", "container.member-actions/view-profile", 416876933);
+var Ooa = new H("container.member-actions", "view-profile", "container.member-actions/view-profile", 416876933);
 var fma = new H(null, "consent_status", "consent_status", -1385669868);
-var ZU = new H(null, "cdnBase", "cdnBase", -1561927645);
+var VT = new H(null, "cdnBase", "cdnBase", -1561927645);
 var WZ = new H("directory", "via", "directory/via", -1457773717);
 var cma = new H(
   "net",
@@ -25902,9 +25781,9 @@ var cma = new H(
   -796009448
 );
 var kL = new H(null, "senders", "senders", -1545898913);
-var Goa = new H(null, "headphones-off", "headphones-off", 1073660716);
+var Roa = new H(null, "headphones-off", "headphones-off", 1073660716);
 var XZ = new H("engine-def", "assets", "engine-def/assets", -1278634631);
-var cha = new H(null, "deletable?", "deletable?", 2134719819);
+var gha = new H(null, "deletable?", "deletable?", 2134719819);
 var ema = new H("proxy", "clear-frame", "proxy/clear-frame", -1144558069);
 var Qha = new Te(null, "uuid", "uuid", -504564192, null);
 var xG = new H(null, "mobile_push", "mobile_push", -1603974057);
@@ -25932,7 +25811,7 @@ var c_ = new H(
 );
 var d_ = new H("notif-toggle", "value", "notif-toggle/value", -275367424);
 var uD = new H(null, "mfa", "mfa", -1649446556);
-var Bha = new H(null, "server-wide", "server-wide", 33650944);
+var Fha = new H(null, "server-wide", "server-wide", 33650944);
 var aca = new H(null, "with-state?", "with-state?", 1044523183);
 var e_ = new H(null, "sub-id", "sub-id", -35437494);
 var f_ = new H("stream", "status-msg", "stream/status-msg", 304323725);
@@ -25961,7 +25840,7 @@ var l_ = new H("paradise.engine.spec", "member", "paradise.engine.spec/member", 
 var kma = new H(null, "high+++", "high+++", 2048295289);
 var lma = new H(null, "qr-image", "qr-image", -564068088);
 var Lfa = new H("room-settings.notifications", "suppress-roles-desc", "room-settings.notifications/suppress-roles-desc", -913249638);
-var cY = new H("paradise.shared.client.session-store", "extract-nav-from-shell", "paradise.shared.client.session-store/extract-nav-from-shell", -298860961);
+var TX = new H("paradise.shared.client.session-store", "extract-nav-from-shell", "paradise.shared.client.session-store/extract-nav-from-shell", -298860961);
 var m_ = new H(
   "paradise.engine.spec",
   "args-room-and-event",
@@ -25985,7 +25864,7 @@ var s_ = new H("manifest", "hash", "manifest/hash", -1225300141);
 var Vq = new H(null, "mins", "mins", 467369676);
 var CE = new H(null, "uncat", "uncat", -2042438166);
 var Jba = new Te(null, "filter-input-arg", "filter-input-arg", 1147690060, null);
-var qY = new H(null, "shell", "shell", 1402941019);
+var cY = new H(null, "shell", "shell", 1402941019);
 var t_ = new H("paradise.engine.spec", "ret-search-index", "paradise.engine.spec/ret-search-index", 1441985899);
 var oca = new H(null, "mad", "mad", -1963165801);
 var rO = new H(null, "doc-store", "doc-store", -582565623);
@@ -25994,7 +25873,7 @@ var gH = new H(null, "presences", "presences", 2123061338);
 var Pea = new H(null, "approx-last", "approx-last", -497444258);
 var kq = new H(null, "map", "map", 1371690461);
 var qma = new H(null, "view-audit-log-desc", "view-audit-log-desc", 1736195652);
-var nja = new H(null, "bio?", "bio?", 330602257);
+var Aja = new H(null, "bio?", "bio?", 330602257);
 var Dq = new H(null, "max", "max", 61366548);
 var zL = new H(null, "mime", "mime", -1846414642);
 var Qfa = new H(null, "my-votes", "my-votes", 598460649);
@@ -26004,7 +25883,7 @@ var OC = new H(
   "uri",
   -774711847
 );
-var KQ = new H(null, "score", "score", -1963588780);
+var LQ = new H(null, "score", "score", -1963588780);
 var Jca = new H(null, "handled", "handled", 1889700151);
 var Gy = new H(null, "cancelled?", "cancelled?", -293098402);
 var rma = new H(null, "no-servers", "no-servers", 1037854661);
@@ -26012,7 +25891,7 @@ var pma = new H(null, "doc", "doc", 1913296891);
 var sq = new H(null, "readers", "readers", -2118263030);
 var Vfa = new H(null, "emoji-url", "emoji-url", 642530002);
 var In = new H(null, "path", "path", -188191168);
-var Joa = new H(null, "preserve-attachments?", "preserve-attachments?", 707055245);
+var Soa = new H(null, "preserve-attachments?", "preserve-attachments?", 707055245);
 var v_ = new H(
   "timeline",
   "sender-id",
@@ -26024,7 +25903,7 @@ var w_ = new H(null, "gif-search", "gif-search", 622136152);
 var x_ = new H("profile", "username", "profile/username", -1866329055);
 var y_ = new H("search-idx", "enabled?", "search-idx/enabled?", 1938710007);
 var z_ = new H("shadow-module", "exports", "shadow-module/exports", -1876615257);
-var aT = new H(null, "avatarUrl", "avatarUrl", -1766641571);
+var $S = new H(null, "avatarUrl", "avatarUrl", -1766641571);
 var A_ = new H(null, "room-types", "room-types", -1234661231);
 var B_ = new H(null, "fetch-room-config", "fetch-room-config", -1587580493);
 var Iaa = new H(null, "max-count", "max-count", 1539185305);
@@ -26034,15 +25913,15 @@ var tma = new H("container.header", "start-call", "container.header/start-call",
 var xaa = new H(null, "missing-adapter", "missing-adapter", 1899416190);
 var uma = new H("navigation.actions", "chat-view", "navigation.actions/chat-view", -1239149469);
 var D_ = new H(null, "role-bitflags", "role-bitflags", -739660013);
-var $ha = new H(null, "guild_member_profile", "guild_member_profile", -1425777727);
-var fha = new H(null, "managed", "managed", 955899319);
+var kia = new H(null, "guild_member_profile", "guild_member_profile", -1425777727);
+var jha = new H(null, "managed", "managed", 955899319);
 var aR = new H(null, "add-reactions", "add-reactions", 707848541);
-var Lga = new H(null, "friend", "friend", -286879240);
+var Nga = new H(null, "friend", "friend", -286879240);
 var E_ = new H(null, "back", "back", -417520012);
 var F_ = new H("dm-pop", "is-dm?", "dm-pop/is-dm?", -959903282);
 var G_ = new H("directory", "online-count", "directory/online-count", 1550906544);
 var H_ = new H("paradise.engine.spec", "engine-config", "paradise.engine.spec/engine-config", 378970505);
-var Koa = new H(
+var Uoa = new H(
   "room-settings.perms",
   "attach-files-desc",
   "room-settings.perms/attach-files-desc",
@@ -26050,20 +25929,20 @@ var Koa = new H(
 );
 var I_ = new H(null, "show-visibility?", "show-visibility?", -207594523);
 var J_ = new H("stream", "type", "stream/type", -1738203124);
-var Ooa = new H("navigation.room-list.social", "incoming-request", "navigation.room-list.social/incoming-request", -586230021);
+var Yoa = new H("navigation.room-list.social", "incoming-request", "navigation.room-list.social/incoming-request", -586230021);
 var wH = new H(null, "dms", "dms", -357244827);
-var gQ = new H(null, "emojis", "emojis", -2098458463);
+var iQ = new H(null, "emojis", "emojis", -2098458463);
 var K_ = new H(null, "mutual-rooms", "mutual-rooms", 187362766);
 var TF = new H(null, "dm?", "dm?", 1268736443);
 var yma = new H("navigation.actions", "copy-link", "navigation.actions/copy-link", -174418769);
 var qu = new H(null, "sample", "sample", 79023601);
 var Lca = new H(null, "disallowed", "disallowed", 544208344);
-var Roa = new H("room-settings.moderation", "delete-24h", "room-settings.moderation/delete-24h", 1680224442);
+var Zoa = new H("room-settings.moderation", "delete-24h", "room-settings.moderation/delete-24h", 1680224442);
 var fba = new Te(null, "-Inf", "-Inf", -2123243689, null);
 var L_ = new H("room", "first-parent-id", "room/first-parent-id", 898330825);
 var DQ = new H(null, "roles-panel", "roles-panel", -1763445826);
 var M_ = new H(null, "schema", "schema", -1582001791);
-var Soa = new H(null, "deafened?", "deafened?", -55088951);
+var $oa = new H(null, "deafened?", "deafened?", -55088951);
 var jJ = new H(null, "info", "info", -317069002);
 var fA = new H(null, "miss-res", "miss-res", 1772516452);
 var O_ = new H("thread", "latest-sender", "thread/latest-sender", 314023374);
@@ -26079,7 +25958,7 @@ var P_ = new H(
   "manifest/deps-sym",
   1586869089
 );
-var Uoa = new H("room-settings.perms", "manage-nicknames-desc", "room-settings.perms/manage-nicknames-desc", 177965192);
+var epa = new H("room-settings.perms", "manage-nicknames-desc", "room-settings.perms/manage-nicknames-desc", 177965192);
 var Cma = new H(null, "avatar-uri", "avatar-uri", -1454862388);
 var cz = new H("net", "set-auth-context!", "net/set-auth-context!", 1941963156);
 var Dp = new H("cljs.spec.alpha", "amp", "cljs.spec.alpha/amp", 831147508);
@@ -26093,7 +25972,7 @@ var yx = new H(
 );
 var lu = new H(null, "kind-filter", "kind-filter", 2030810915);
 var S_ = new H(null, "paginate-timeline", "paginate-timeline", 1960277171);
-var Yoa = new H("room-settings.perms", "embed-links", "room-settings.perms/embed-links", 17186354);
+var fpa = new H("room-settings.perms", "embed-links", "room-settings.perms/embed-links", 17186354);
 var T_ = new H(null, "get-home-filters", "get-home-filters", -1393335262);
 var Hma = new H(null, "authorize_url", "authorize_url", 1231276049);
 var Rea = new H(null, "last_used_at", "last_used_at", 1282163531);
@@ -26106,7 +25985,7 @@ var b1 = new H(
 );
 var V_ = new H("stream", "data", "stream/data", -902009409);
 var W_ = new H("directory", "join-rule", "directory/join-rule", 1890051880);
-var iQ = new H(null, "usage", "usage", -1583752910);
+var uQ = new H(null, "usage", "usage", -1583752910);
 var rB = new H(null, "explicit-auth?", "explicit-auth?", 804980551);
 var X_ = new H("paradise.engine.spec", "args-login-action", "paradise.engine.spec/args-login-action", 1473419192);
 var Y_ = new H(null, "friends", "friends", -127631374);
@@ -26120,33 +25999,33 @@ var No = new H(
 );
 var rG = new H(null, "suppress_everyone", "suppress_everyone", -562948022);
 var Cw = new H(null, "uid", "uid", -1447769400);
-var oia = new H(null, "register?", "register?", 1696269391);
+var Bia = new H(null, "register?", "register?", 1696269391);
 var Z_ = new H("paradise.engine.spec", "capabilities", "paradise.engine.spec/capabilities", 1326632657);
 var QG = new H(null, "recipientAvatars", "recipientAvatars", 370512968);
 var d1 = new H(null, "phone", "phone", -763596057);
 var Ema = new H(null, "native-e2ee", "native-e2ee", -1538846785);
 var LP = new H(null, "is-mention?", "is-mention?", 1926903724);
-var dha = new H(null, "managed?", "managed?", -1222195407);
+var hha = new H(null, "managed?", "managed?", -1222195407);
 var EE = new H(null, "members", "members", 159001018);
 var wfa = new H(null, "lock", "lock", -488188066);
 var bz = new H(null, "text", "text", -1790561697);
 var Es = new H(null, "mad-sum", "mad-sum", -768606937);
-var gR = new H(null, "approximate_member_count", "approximate_member_count", -1624478051);
+var jR = new H(null, "approximate_member_count", "approximate_member_count", -1624478051);
 var Fma = new H(null, "prompt", "prompt", -78109487);
 var a0 = new H("timeline", "sender-avatar-decoration", "timeline/sender-avatar-decoration", 206615512);
 var b0 = new H(null, "create-forum-thread", "create-forum-thread", -1770623305);
-var nia = new H(null, "session-data", "session-data", -331584648);
+var yia = new H(null, "session-data", "session-data", -331584648);
 var qt = new H(null, "level", "level", 1290497552);
 var c0 = new H("auth-challenge-input", "input-mode", "auth-challenge-input/input-mode", -1637589145);
 var d0 = new H("session", "auth-media?", "session/auth-media?", 1006044202);
 var e0 = new H(null, "fetch-room-security", "fetch-room-security", -373131939);
 var Gma = new H(null, "disabled?", "disabled?", -1523234181);
-var Zoa = new H(null, "answer_ids", "answer_ids", -1161187632);
+var ipa = new H(null, "answer_ids", "answer_ids", -1161187632);
 var Dca = new H(null, "wrapped-handler-fn", "wrapped-handler-fn", -1449520424);
 var LC = new H(null, "loaded?", "loaded?", -1108015206);
 var ega = new H(null, "root-sender-id", "root-sender-id", -1757721440);
-var $oa = new H(null, "danger?", "danger?", 181682216);
-var Hga = new H(null, "presence_count", "presence_count", 1752052427);
+var kpa = new H(null, "danger?", "danger?", 181682216);
+var Jga = new H(null, "presence_count", "presence_count", 1752052427);
 var g0 = new H("paradise.engine.spec", "ret-member-options", "paradise.engine.spec/ret-member-options", -297432300);
 var h0 = new H(null, "display-name-key", "display-name-key", -955036920);
 var i0 = new H("notif", "default-mode", "notif/default-mode", 283645338);
@@ -26167,14 +26046,14 @@ var l0 = new H(
   "emote-pack/data",
   636980209
 );
-var epa = new H("room-settings.perms.groups", "admin", "room-settings.perms.groups/admin", 1558501997);
+var rpa = new H("room-settings.perms.groups", "admin", "room-settings.perms.groups/admin", 1558501997);
 var RA = new H(null, "probe-timeout-ms", "probe-timeout-ms", -1855270448);
 var Qba = new H(null, "disallow-spec", "disallow-spec", -16464308);
 var KM = new H(null, "progress-room-id", "progress-room-id", -1045163383);
 var TQ = new H(null, "panels-edn", "panels-edn", 40444131);
-var fpa = new H(null, "open-url", "open-url", -1504173381);
+var vpa = new H(null, "open-url", "open-url", -1504173381);
 var Ica = new H(null, "filtered", "filtered", -437499761);
-var Kia = new H(
+var Via = new H(
   null,
   "identifier_first",
   "identifier_first",
@@ -26195,12 +26074,12 @@ var mea = new H(
 );
 var yaa = new H(null, "registered", "registered", -388600037);
 var Nfa = new H("room-settings.notifications", "mobile-push-desc", "room-settings.notifications/mobile-push-desc", 653782790);
-var yR = new H(null, "read_state", "read_state", 1114134660);
+var Xga = new H(null, "read_state", "read_state", 1114134660);
 var UM = new H(null, "buffer-b64", "buffer-b64", -673272724);
 var CH = new H(null, "overview", "overview", -435037267);
 var p0 = new H("profile-field", "type", "profile-field/type", -992385678);
 var vba = new H(null, "keyword-fn", "keyword-fn", -64566675);
-var ipa = new H(
+var Fpa = new H(
   "room-settings.perms.groups",
   "voice",
   "room-settings.perms.groups/voice",
@@ -26208,7 +26087,7 @@ var ipa = new H(
 );
 var q0 = new H("room", "activeRoomCallParticipants", "room/activeRoomCallParticipants", 1825570433);
 var r0 = new H(null, "knock-room", "knock-room", 331894904);
-var kpa = new H("room-settings.perms", "manage-guild-desc", "room-settings.perms/manage-guild-desc", 416815297);
+var Gpa = new H("room-settings.perms", "manage-guild-desc", "room-settings.perms/manage-guild-desc", 416815297);
 var mp = new H(null, "into", "into", -150836029);
 var pp = new H("cljs.spec.alpha", "rep", "cljs.spec.alpha/rep", 1483217317);
 var s0 = new H("login-field", "platforms", "login-field/platforms", 1237811223);
@@ -26235,7 +26114,7 @@ var dca = new H(
 );
 var x0 = new H("space-unread", "mentions", "space-unread/mentions", 143712939);
 var y0 = new H(null, "nameplate", "nameplate", 1511258584);
-var rpa = new H("room-settings.moderation", "manage-roles", "room-settings.moderation/manage-roles", 178602157);
+var Hpa = new H("room-settings.moderation", "manage-roles", "room-settings.moderation/manage-roles", 178602157);
 var z0 = new H("stream", "participant-id", "stream/participant-id", -1954349355);
 var tca = new H(null, "name-filter", "name-filter", -205720878);
 var rx = new H(null, "log", "log", -1595516004);
@@ -26246,19 +26125,19 @@ var A0 = new H(
   "session/userId",
   -1468113663
 );
-var vpa = new H("room-settings.perms", "ban-members", "room-settings.perms/ban-members", -503395201);
+var Npa = new H("room-settings.perms", "ban-members", "room-settings.perms/ban-members", -503395201);
 var B0 = new H("paradise.engine.spec", "args-create-poll", "paradise.engine.spec/args-create-poll", 1385346249);
-var Fpa = new H(null, "og:description", "og:description", 2121562668);
+var Rpa = new H(null, "og:description", "og:description", 2121562668);
 var C0 = new H("engine-config", "notifications", "engine-config/notifications", -711389178);
 var D0 = new H("session", "base-url", "session/base-url", -1759452764);
 var E0 = new H("search-doc", "is-edited?", "search-doc/is-edited?", -2076711887);
 var Qx = new H(null, "userId", "userId", 575594135);
 var F0 = new H(null, "android", "android", -2084094573);
-var cja = new H(null, "avatar?", "avatar?", -195115191);
+var tja = new H(null, "avatar?", "avatar?", -195115191);
 var G0 = new H("notif", "mode", "notif/mode", 616765851);
 var Uda = new H(null, "callback-url", "callback-url", -2640317);
 var H0 = new H(null, "fetch-power-level-tags", "fetch-power-level-tags", 194766823);
-var Gpa = new H("room-settings.perms", "connect-voice-desc", "room-settings.perms/connect-voice-desc", -1081861945);
+var Ypa = new H("room-settings.perms", "connect-voice-desc", "room-settings.perms/connect-voice-desc", -1081861945);
 var Zma = new H(null, "overrides-title", "overrides-title", -377700601);
 var Gaa = new Te(
   "cljs.core",
@@ -26270,7 +26149,7 @@ var Gaa = new Te(
 var uda = new H(null, "account-id", "account-id", -860833743);
 var I0 = new H("engine-def", "on-preload", "engine-def/on-preload", 1725719971);
 var EG = new H(null, "unreadMessagesCount", "unreadMessagesCount", -864746836);
-var QO = new H(null, "own-presence", "own-presence", 461874384);
+var $O = new H(null, "own-presence", "own-presence", 461874384);
 var J0 = new H("thread", "latest-ts", "thread/latest-ts", 706682222);
 var ana = new H("container.header", "search", "container.header/search", -1643531956);
 var vK = new H(null, "sender-avatar", "sender-avatar", -168661738);
@@ -26285,7 +26164,7 @@ var Yz = new H(null, "parse-res", "parse-res", -1388873329);
 var Xma = new H(null, "capacitor-mobile?", "capacitor-mobile?", 1805310439);
 var Ufa = new H(null, "emoji-id", "emoji-id", -1329581482);
 var Yma = new H("paradise.engine.spec", "unknown", "paradise.engine.spec/unknown", -258913673);
-var Hpa = new H("social", "unblock-user", "social/unblock-user", 1346957040);
+var Zpa = new H("social", "unblock-user", "social/unblock-user", 1346957040);
 var J1 = new H(null, "general", "general", 380803686);
 var N0 = new H(
   "room",
@@ -26316,14 +26195,14 @@ var V0 = new H(null, "register-pusher", "register-pusher", -1754466752);
 var qq = new H(null, "namespaced-map", "namespaced-map", 1235665380);
 var cna = new H(null, "exception", "exception", -335277064);
 var W0 = new H(null, "supports-packs?", "supports-packs?", -1309837267);
-var Npa = new H(null, "muted?", "muted?", -692634461);
+var aqa = new H(null, "muted?", "muted?", -692634461);
 var Y0 = new H(null, "get-member-options", "get-member-options", -493963187);
 var Z0 = new H("directory", "id", "directory/id", -203502649);
 var AH = new H(null, "threads", "threads", -1717798734);
 var $0 = new H("manifest", "path", "manifest/path", -318571505);
 var a1 = new H("manifest", "module-id", "manifest/module-id", 264631560);
 var h2 = new H(null, "attach-auth?", "attach-auth?", -1600750481);
-var Rpa = new H(
+var bqa = new H(
   "paradise.media.session",
   "default",
   "paradise.media.session/default",
@@ -26343,7 +26222,7 @@ var kO = new H(
   "index-name",
   -297122515
 );
-var Ypa = new H("container.member-actions", "message", "container.member-actions/message", -74548571);
+var iqa = new H("container.member-actions", "message", "container.member-actions/message", -74548571);
 var h1 = new H("calling", "native-e2ee", "calling/native-e2ee", -2053900037);
 var ku = new H(null, "id-filter", "id-filter", -572281277);
 var i1 = new H("hex", "insecure", "hex/insecure", -1411913130);
@@ -26358,7 +26237,7 @@ var hg = new H(
   -1420497528
 );
 var j1 = new H("timeline", "read-by", "timeline/read-by", -121009334);
-var Zpa = new H(null, "connecting", "connecting", -1347943866);
+var jqa = new H(null, "connecting", "connecting", -1347943866);
 var k1 = new H("stream", "spaces", "stream/spaces", 1525558451);
 var qL = new H(null, "content-type", "content-type", -508222634);
 var JO = new H(null, "rooms-unfiltered-cache", "rooms-unfiltered-cache", -1181620186);
@@ -26373,8 +26252,8 @@ var aQ = new H(
 );
 var m1 = new H(null, "nil", "nil", 99600501);
 var n1 = new H(null, "redaction", "redaction", -1724903642);
-var Lha = new H(null, "ban-history-options", "ban-history-options", 1551920044);
-var GQ = new H(null, "images", "images", 1757475080);
+var Pha = new H(null, "ban-history-options", "ban-history-options", 1551920044);
+var KQ = new H(null, "images", "images", 1757475080);
 var MP = new H(null, "room-name", "room-name", 2027339575);
 var nna = new H("room", "fetch-pinned-events", "room/fetch-pinned-events", -204515981);
 var kna = new Te("paradise.engine.spec", "valid-statuses", "paradise.engine.spec/valid-statuses", -187237068, null);
@@ -26387,9 +26266,9 @@ var o1 = new H(
 var gK = new H(null, "image", "image", -58725096);
 var p1 = new H("creation-options", "room-types", "creation-options/room-types", 459543105);
 var bq = new H(null, "reader-exception", "reader-exception", -1938323098);
-var aqa = new H("room-settings.perms", "view-channels-desc", "room-settings.perms/view-channels-desc", -1068172863);
+var nqa = new H("room-settings.perms", "view-channels-desc", "room-settings.perms/view-channels-desc", -1068172863);
 var kR = new H(null, "device-id", "device-id", 1535359525);
-var lha = new H("room-settings.roles", "lead", "room-settings.roles/lead", -104712517);
+var pha = new H("room-settings.roles", "lead", "room-settings.roles/lead", -104712517);
 var mna = new H(null, "capacitor?", "capacitor?", 1404459943);
 var pna = new H(
   null,
@@ -26400,7 +26279,7 @@ var pna = new H(
 var qna = new H("container.header", "member-list", "container.header/member-list", -345241512);
 var q1 = new H("room", "unreadNotificationsCount", "room/unreadNotificationsCount", 342087880);
 var wI = new H(null, "topic-label-key", "topic-label-key", 78098769);
-var tha = new H("room-settings.roles", "mentionable-desc", "room-settings.roles/mentionable-desc", -1694322008);
+var xha = new H("room-settings.roles", "mentionable-desc", "room-settings.roles/mentionable-desc", -1694322008);
 var rna = new H(null, "manage-nicknames-desc", "manage-nicknames-desc", 418279838);
 var r1 = new H(
   null,
@@ -26417,7 +26296,7 @@ var Xba = new H(null, "spec", "spec", 347520401);
 var v1 = new H("arg", "user-id", "arg/user-id", -206779741);
 var tna = new H(null, "delete-space", "delete-space", 705890002);
 var hG = new H(null, "default_message_notifications", "default_message_notifications", 1993205187);
-var OY = new H(null, "long-label-key", "long-label-key", 1286769188);
+var qY = new H(null, "long-label-key", "long-label-key", 1286769188);
 var x1 = new H(null, "teardown-widget", "teardown-widget", -1978737835);
 var TB = new H(null, "has-auth-hdr?", "has-auth-hdr?", -1688786355);
 var Qo = new H(null, "req-specs", "req-specs", 553962313);
@@ -26436,10 +26315,10 @@ var Zt = new H(null, "priority", "priority", 1431093715);
 var wL = new H(null, "file-count", "file-count", 1062407070);
 var B1 = new H(null, "supports-group-dm?", "supports-group-dm?", -2126673475);
 var uE = new H(null, "folders", "folders", 44248772);
-var PQ = new H(null, "is-friend?", "is-friend?", 1704522365);
+var UQ = new H(null, "is-friend?", "is-friend?", 1704522365);
 var sna = new H(null, "thumbnail-template", "thumbnail-template", 1097619862);
 var Mea = new H(null, "current", "current", -1088038603);
-var FO = new H(null, "home-filters", "home-filters", -52389334);
+var GO = new H(null, "home-filters", "home-filters", -52389334);
 var C1 = new H(
   "thread",
   "thread-id",
@@ -26449,7 +26328,7 @@ var C1 = new H(
 var C2 = new H(null, "embed-links", "embed-links", -1370477464);
 var E1 = new H(null, "answer-ids", "answer-ids", -160071263);
 var F1 = new H(null, "set-member-nickname", "set-member-nickname", -1136126656);
-var Jga = new H(null, "discovery_splash", "discovery_splash", 1588913962);
+var Lga = new H(null, "discovery_splash", "discovery_splash", 1588913962);
 var G1 = new H("login-field", "action-id", "login-field/action-id", -2075712648);
 var Dy = new H(null, "net", "net", 344042539);
 var bI = new H(null, "accent", "accent", -1826298468);
@@ -26460,14 +26339,14 @@ var H1 = new H(
   "get-event",
   -169118051
 );
-var bqa = new H(null, "p256dh", "p256dh", -108685062);
+var oqa = new H(null, "p256dh", "p256dh", -108685062);
 var O2 = new H(null, "class", "class", -2030961996);
 var saa = new H(null, "port", "port", 1534937262);
 var DR = new H(null, "expires-at", "expires-at", 1654982210);
 var iJ = new H(null, "grid-template-columns", "grid-template-columns", -594112133);
 var K1 = new H("room", "notification-count", "room/notification-count", 1367639876);
 var vm = new H(null, "default", "default", -1987822328);
-var Cha = new H(null, "info-card", "info-card", 1415103106);
+var Gha = new H(null, "info-card", "info-card", 1415103106);
 var Rz = new H(null, "url-or-host", "url-or-host", -1748976177);
 var Yaa = new H(null, "ex-kind", "ex-kind", 1581199296);
 var NG = new H(null, "unreadNotificationsCount", "unreadNotificationsCount", 340867547);
@@ -26485,7 +26364,7 @@ var vz = new H(
 var Q1 = new H(null, "forward", "forward", -557345303);
 var R1 = new H("call", "request-sfu-token", "call/request-sfu-token", -522372820);
 var vfa = new H("room-settings", "permissions-desc", "room-settings/permissions-desc", -1827955866);
-var Dha = new H("room-settings.perms", "server-wide-heading", "room-settings.perms/server-wide-heading", -1079883163);
+var Hha = new H("room-settings.perms", "server-wide-heading", "room-settings.perms/server-wide-heading", -1079883163);
 var mR = new H(null, "user_settings", "user_settings", 1735975074);
 var UR = new H(null, "err", "err", -2089457205);
 var S1 = new H("timeline", "content", "timeline/content", -2068274119);
@@ -26495,7 +26374,7 @@ var KG = new H(null, "canSendMessages", "canSendMessages", -268948747);
 var hp = new H("cljs.spec.alpha", "kfn", "cljs.spec.alpha/kfn", 672643897);
 var T1 = new H("timeline", "sender-clan-tag", "timeline/sender-clan-tag", 853531102);
 var U1 = new H("paradise.engine.spec", "room-notification-settings", "paradise.engine.spec/room-notification-settings", -1245084329);
-var mja = new H(null, "banner?", "banner?", 1923269429);
+var uja = new H(null, "banner?", "banner?", 1923269429);
 var V1 = new H(
   "room",
   "dm-peer-id",
@@ -26507,19 +26386,19 @@ var xna = new H(null, "data-channel", "data-channel", 229687792);
 var Sba = new H(null, "nanoid", "nanoid", -90964628);
 var V2 = new H(null, "kick-members", "kick-members", -1625876421);
 var X1 = new H(null, "mutual-friends", "mutual-friends", -212578277);
-var MQ = new H(null, "sticker", "sticker", -1721688125);
+var NQ = new H(null, "sticker", "sticker", -1721688125);
 var $G = new H(null, "thread_metadata", "thread_metadata", 1556946772);
 var Y1 = new H(null, "set-media-session", "set-media-session", 359273611);
 var tH = new H(null, "is-dm?", "is-dm?", -107814241);
 var yna = new H(null, "background", "background", -863952629);
-var Vha = new H(null, "userProfile", "userProfile", 1874962618);
+var bia = new H(null, "userProfile", "userProfile", 1874962618);
 var d3 = new H(null, "applications", "applications", -247251069);
 var AF = new H(null, "content", "content", 15833224);
 var vna = new H(null, "sender-display-name-style", "sender-display-name-style", 836485461);
 var $1 = new H("member", "status-msg", "member/status-msg", 51566947);
-var FQ = new H(null, "editable?", "editable?", -1805477333);
+var JQ = new H(null, "editable?", "editable?", -1805477333);
 var a2 = new H("home-filter", "id", "home-filter/id", 872055342);
-var UY = new H(null, "nav", "nav", 719540477);
+var OY = new H(null, "nav", "nav", 719540477);
 var b2 = new Te(
   "cljs.core",
   "nil?",
@@ -26530,96 +26409,97 @@ var b2 = new Te(
 var wna = new Te(null, "non-blank-string?", "non-blank-string?", 1234265440, null);
 var c2 = new H("dm-pop", "is-group-dm?", "dm-pop/is-group-dm?", -1487828276);
 var gq = new H(null, "eof", "eof", -489063237);
-var Via = new H(null, "guild_member", "guild_member", 849715201);
+var mja = new H(null, "guild_member", "guild_member", 849715201);
+var UY = new H("paradise.shared.client.session-store", "slim-url-preview", "paradise.shared.client.session-store/slim-url-preview", -1266463797);
 var zna = new H(null, "placeholder-users", "placeholder-users", 1688690432);
-var Pfa = new H(null, "end-ts", "end-ts", -249708060);
-var iqa = new H("room-settings.perms", "embed-links-desc", "room-settings.perms/embed-links-desc", -1103489995);
-var Bna = new H(
+var Pfa = new H(
   null,
-  "target-space-id",
-  "target-space-id",
-  -2071154759
+  "end-ts",
+  "end-ts",
+  -249708060
 );
+var tqa = new H("room-settings.perms", "embed-links-desc", "room-settings.perms/embed-links-desc", -1103489995);
+var Bna = new H(null, "target-space-id", "target-space-id", -2071154759);
 var d2 = new H(null, "checkbox", "checkbox", 1612615655);
 var XH = new H(null, "subtitle-key", "subtitle-key", 2028002);
 var bfa = new H(null, "isMention", "isMention", -1505882936);
 var Ho = new H(null, "req-un", "req-un", 1074571008);
 var Dna = new H(null, "open-roles-btn", "open-roles-btn", -893798461);
 var yf = new H(null, "env", "env", -1815813235);
-var Oz = new H(null, "provider", "provider", -302056900);
+var Oz = new H(
+  null,
+  "provider",
+  "provider",
+  -302056900
+);
 var e2 = new H(null, "join-room", "join-room", -1262893833);
 var Do = new H(null, "reason", "reason", -2070751759);
-var Ena = new H(
-  "fluxer-settings",
-  "trigger-message-deletion",
-  "fluxer-settings/trigger-message-deletion",
-  -26798025
-);
+var Ena = new H("fluxer-settings", "trigger-message-deletion", "fluxer-settings/trigger-message-deletion", -26798025);
 var Cna = new H(null, "no-wrap?", "no-wrap?", 2080720814);
 var Tea = new H(null, "self_mute", "self_mute", 1297462167);
 var UE = new H(null, "properties", "properties", 685819552);
 var rD = new H(null, "post", "post", 269697687);
 var dfa = new H(null, "isActivityNotification", "isActivityNotification", -1883801197);
-var f2 = new H("search-doc", "sender-id", "search-doc/sender-id", -1847781908);
-var g2 = new H(null, "remove-pusher", "remove-pusher", 290794525);
-var jm = new H(
-  null,
-  "parents",
-  "parents",
-  -2027538891
+var f2 = new H(
+  "search-doc",
+  "sender-id",
+  "search-doc/sender-id",
+  -1847781908
 );
+var g2 = new H(null, "remove-pusher", "remove-pusher", 290794525);
+var jm = new H(null, "parents", "parents", -2027538891);
 var h3 = new H(null, "create-invite", "create-invite", 1890190926);
 var i2 = new H(null, "save-space-layout", "save-space-layout", -931635286);
 var Fna = new H("proxy", "open-auth-window", "proxy/open-auth-window", 212780555);
 var WJ = new H(null, "reply-count", "reply-count", 452851747);
 var Hna = new H("rooms", "mark-read", "rooms/mark-read", 440638513);
-var EF = new H(null, "message_reference", "message_reference", -2008207798);
-var j2 = new H("login-field", "type", "login-field/type", 1379630642);
-var k2 = new H(
-  "paradise.engine.spec",
-  "args-room-id",
-  "paradise.engine.spec/args-room-id",
-  324032932
+var EF = new H(
+  null,
+  "message_reference",
+  "message_reference",
+  -2008207798
 );
+var j2 = new H("login-field", "type", "login-field/type", 1379630642);
+var k2 = new H("paradise.engine.spec", "args-room-id", "paradise.engine.spec/args-room-id", 324032932);
 var l2 = new Te(null, "symbol?", "symbol?", 1820680511, null);
 var m2 = new H(null, "supports-usage?", "supports-usage?", 1445872408);
 var n2 = new H("paradise.engine.spec", "ret-creation-options", "paradise.engine.spec/ret-creation-options", -794184497);
 var TO = new H(null, "online-count", "online-count", -1743778367);
-var Jna = new H("proxy", "auth-challenge", "proxy/auth-challenge", -325022001);
+var Jna = new H(
+  "proxy",
+  "auth-challenge",
+  "proxy/auth-challenge",
+  -325022001
+);
 var fH = new H(null, "last_message_id", "last_message_id", -87713049);
 var XD = new H(null, "channel_id", "channel_id", 1180018383);
-var Gna = new H(
-  null,
-  "ios-native?",
-  "ios-native?",
-  -226071439
-);
+var Gna = new H(null, "ios-native?", "ios-native?", -226071439);
 var o2 = new H("search-doc", "id", "search-doc/id", -119406943);
 var yF = new H(null, "fields", "fields", -1932066230);
 var DI = new H(null, "results", "results", -1134170113);
 var OK = new H(null, "message_count", "message_count", 1614961575);
 var p2 = new H(null, "gif-favorite-toggle", "gif-favorite-toggle", 991853692);
-var UZ = new H("paradise.shared.client.session-store", "load-shell-cache", "paradise.shared.client.session-store/load-shell-cache", -29896784);
-var $z = new H(null, "rpc-handler", "rpc-handler", 136840489);
-var r2 = new H(
-  "space-unread",
-  "highlight?",
-  "space-unread/highlight?",
-  -1452724479
+var UZ = new H(
+  "paradise.shared.client.session-store",
+  "load-shell-cache",
+  "paradise.shared.client.session-store/load-shell-cache",
+  -29896784
 );
+var $z = new H(null, "rpc-handler", "rpc-handler", 136840489);
+var r2 = new H("space-unread", "highlight?", "space-unread/highlight?", -1452724479);
 var Mna = new H(null, "move-members-desc", "move-members-desc", -1519447611);
 var ZN = new H(null, "phase", "phase", 575722892);
 var s2 = new H(null, "auth-media?", "auth-media?", -1238986348);
 var Ina = new H("paradise.engine.spec", "account-summary", "paradise.engine.spec/account-summary", 464154228);
-var cy = new H(null, "select", "select", 1147833503);
-var uha = new H(null, "default-new-role", "default-new-role", -1955540518);
-var Px = new H(null, "user-id", "user-id", -206822291);
-var t2 = new H(
-  "profile",
-  "banner-color",
-  "profile/banner-color",
-  785003938
+var cy = new H(
+  null,
+  "select",
+  "select",
+  1147833503
 );
+var yha = new H(null, "default-new-role", "default-new-role", -1955540518);
+var Px = new H(null, "user-id", "user-id", -206822291);
+var t2 = new H("profile", "banner-color", "profile/banner-color", 785003938);
 var Tca = new H(null, "last-only?", "last-only?", 159474618);
 var lda = new H(null, "output-fn", "output-fn", 1600951539);
 var m3 = new H(null, "manage-roles", "manage-roles", -318052404);
@@ -26628,13 +26508,8 @@ var v22 = new H("paradise.engine.spec", "search-doc", "paradise.engine.spec/sear
 var w2 = new H(null, "show-history?", "show-history?", -947014265);
 var x2 = new H(null, "incomplete", "incomplete", -998567478);
 var Fs = new H(null, "via", "via", -1904457336);
-var Sz = new H(
-  null,
-  "urlOrHost",
-  "urlOrHost",
-  1651353342
-);
-var jqa = new H(null, "mxc", "mxc", -1573668754);
+var Sz = new H(null, "urlOrHost", "urlOrHost", 1651353342);
+var zqa = new H(null, "mxc", "mxc", -1573668754);
 var Kna = new H(null, "high++", "high++", 2122734286);
 var Cfa = new H(null, "members-count", "members-count", -1182131537);
 var Lna = new H(null, "relay-url", "relay-url", -1403536868);
@@ -26642,64 +26517,54 @@ var $J = new H(null, "latest-body", "latest-body", -342736877);
 var JF = new H(null, "channel-mutes", "channel-mutes", 1443529011);
 var RG = new H(null, "first-parent-id", "first-parent-id", 899411460);
 var y2 = new H(null, "remove-relationship", "remove-relationship", -1158920717);
-var z2 = new H(
-  null,
-  "send-typing",
-  "send-typing",
-  -1149565694
-);
+var z2 = new H(null, "send-typing", "send-typing", -1149565694);
 var ep = new H("cljs.spec.alpha", "kind-form", "cljs.spec.alpha/kind-form", -1047104697);
 var A2 = new H("notif", "modes", "notif/modes", -1876159396);
 var B22 = new H("paradise.engine.spec", "status", "paradise.engine.spec/status", 1577652707);
 var ZI = new H(null, "referenced_message", "referenced_message", 180044800);
-var JE = new H(null, "used-ids", "used-ids", -1009093374);
+var JE = new H(
+  null,
+  "used-ids",
+  "used-ids",
+  -1009093374
+);
 var Ona = new H(null, "select-override", "select-override", -115213542);
 var t3 = new H(null, "header", "header", 119441134);
-var D2 = new H(
-  "space-unread",
-  "notif-count",
-  "space-unread/notif-count",
-  -1482032292
-);
+var D2 = new H("space-unread", "notif-count", "space-unread/notif-count", -1482032292);
 var E2 = new H(null, "update-room-profile", "update-room-profile", 743175646);
 var Kx = new H(null, "driver", "driver", 1515263546);
 var WQ = new H(null, "accessToken", "accessToken", 1833707055);
 var NF = new H(null, "sticker_items", "sticker_items", -522783224);
 var FH = new H(null, "activities", "activities", 1654844313);
-var F2 = new H("stream", "key-array", "stream/key-array", 1354376831);
-var U_ = new H(
-  "paradise.shared.client.session-store",
-  "slim-room-preview",
-  "paradise.shared.client.session-store/slim-room-preview",
-  -1132030719
+var F2 = new H(
+  "stream",
+  "key-array",
+  "stream/key-array",
+  1354376831
 );
-var nqa = new H(null, "handle-set-media-session", "handle-set-media-session", 1992434447);
-var oqa = new H("room-settings.perms", "manage-channels", "room-settings.perms/manage-channels", 803580278);
+var U_ = new H("paradise.shared.client.session-store", "slim-room-preview", "paradise.shared.client.session-store/slim-room-preview", -1132030719);
+var Dqa = new H(null, "handle-set-media-session", "handle-set-media-session", 1992434447);
+var Fqa = new H("room-settings.perms", "manage-channels", "room-settings.perms/manage-channels", 803580278);
 var jF = new H(null, "member", "member", -2012020816);
 var KI = new H(null, "answer_id", "answer_id", -1126282024);
 var Vr = new H(null, "allow-basic?", "allow-basic?", -810481502);
 var My = new H(null, "body", "body", -2049205669);
 var H2 = new H("shadow-module", "entries", "shadow-module/entries", 2118011134);
 var FA = new H(null, "mode", "mode", 654403691);
-var I2 = new H(
-  "search-doc",
-  "msg-tag",
-  "search-doc/msg-tag",
-  1211754434
-);
+var I2 = new H("search-doc", "msg-tag", "search-doc/msg-tag", 1211754434);
 var hC = new H(null, "assets", "assets", 210278279);
 var J2 = new H("auth-challenge", "avatar-url", "auth-challenge/avatar-url", 262023499);
 var K2 = new H(null, "invisible", "invisible", 810504226);
 var Naa = new H(null, "distinct", "distinct", -1788879121);
-var Kfa = new H("room-settings.notifications", "suppress-roles", "room-settings.notifications/suppress-roles", 1937309720);
+var Kfa = new H(
+  "room-settings.notifications",
+  "suppress-roles",
+  "room-settings.notifications/suppress-roles",
+  1937309720
+);
 var Sna = new H(null, "duration-ms", "duration-ms", 1993555055);
 var iK = new H(null, "send-state", "send-state", -367028255);
-var Hl = new H(
-  null,
-  "fallback-impl",
-  "fallback-impl",
-  -1501286995
-);
+var Hl = new H(null, "fallback-impl", "fallback-impl", -1501286995);
 var bE = new H(null, "name", "name", 1843675177);
 var L2 = new Te(null, "map?", "map?", -1780568534, null);
 var M22 = new H(null, "set-presence", "set-presence", 2001641528);
@@ -26708,25 +26573,21 @@ var k0 = new H(null, "engine-rpc", "engine-rpc", 1231357855);
 var Tna = new H(null, "delete-7d-long", "delete-7d-long", 1260611100);
 var Fp = new H("cljs.spec.alpha", "pcat", "cljs.spec.alpha/pcat", 26406623);
 var P2 = new H(null, "paginate-room-list", "paginate-room-list", 418302266);
-var fL = new H(
-  null,
-  "_is_local",
-  "_is_local",
-  1582235777
-);
+var fL = new H(null, "_is_local", "_is_local", 1582235777);
 var aA = new H(null, "validate-fn", "validate-fn", 1430169944);
 var Qna = new Te("paradise.engine.spec", "all-capabilities", "paradise.engine.spec/all-capabilities", 56522770, null);
 var Q22 = new H("auth-challenge", "action-id", "auth-challenge/action-id", 1310555216);
 var cm = new H(null, "keywordize-keys", "keywordize-keys", 1310784252);
-var Rna = new Te(null, "inst", "inst", -2008473268, null);
+var Rna = new Te(
+  null,
+  "inst",
+  "inst",
+  -2008473268,
+  null
+);
 var Ti = new H(null, "msg", "msg", -1386103444);
 var II = new H(null, "shortcode", "shortcode", 2072340497);
-var tqa = new H(
-  null,
-  "typing?",
-  "typing?",
-  1497474101
-);
+var Gqa = new H(null, "typing?", "typing?", 1497474101);
 var R2 = new H("paradise.engine.spec", "shadow-module", "paradise.engine.spec/shadow-module", 313268222);
 var S2 = new H(null, "call", "call", -519999866);
 var Vna = new H("navigation.actions", "notification-settings", "navigation.actions/notification-settings", 1468125721);
@@ -26735,67 +26596,72 @@ var pz = new H(null, "auth-fn", "auth-fn", -677285384);
 var IL = new H(null, "buffer", "buffer", 617295198);
 var Vaa = new H("truss", "ctx", "truss/ctx", -336831129);
 var dS = new H(null, "banner-url", "banner-url", -1466915141);
-var zqa = new H(
-  null,
-  "kick",
-  "kick",
-  -1875581722
-);
+var Rqa = new H(null, "kick", "kick", -1875581722);
 var Hq = new H(null, "context", "context", -830191113);
 var nA = new H(null, "ext?", "ext?", 1962082168);
 var DE = new H(null, "flat-pos", "flat-pos", -2034945420);
 var T2 = new H("room", "dmPeerId", "room/dmPeerId", 1035222400);
-var Dqa = new H("room-settings.perms", "send-messages", "room-settings.perms/send-messages", 1798723715);
-var U2 = new H("notif-ev", "ts", "notif-ev/ts", -24452542);
+var Uqa = new H("room-settings.perms", "send-messages", "room-settings.perms/send-messages", 1798723715);
+var U2 = new H(
+  "notif-ev",
+  "ts",
+  "notif-ev/ts",
+  -24452542
+);
 var Po = new H(null, "opt-keys", "opt-keys", 1262688261);
 var SR = new H(null, "cancelled", "cancelled", 488726224);
-var VT = new H(
-  null,
-  "displayName",
-  "displayName",
-  -809144601
-);
+var UT = new H(null, "displayName", "displayName", -809144601);
 var Q3 = new H(null, "stream-video", "stream-video", 1683838197);
 var EH = new H(null, "is_marked_unread", "is_marked_unread", 1354525028);
 var W2 = new H("ban", "reason", "ban/reason", -2070857244);
 var Zna = new H("fluxer-settings", "patch-settings", "fluxer-settings/patch-settings", -1170276383);
-var Fqa = new H(null, "resolved-user-id", "resolved-user-id", -1317446690);
-var gS = new H(null, "i18n", "i18n", -563422499);
-var Yna = new H("paradise.engine.spec", "any", "paradise.engine.spec/any", 1225336975);
-var boa = new H(
+var Vqa = new H(null, "resolved-user-id", "resolved-user-id", -1317446690);
+var gS = new H(
   null,
-  "modal-edit-title",
-  "modal-edit-title",
-  1894555398
+  "i18n",
+  "i18n",
+  -563422499
 );
+var Yna = new H("paradise.engine.spec", "any", "paradise.engine.spec/any", 1225336975);
+var boa = new H(null, "modal-edit-title", "modal-edit-title", 1894555398);
 var GF = new H(null, "message_id", "message_id", 663757010);
 var X2 = new H("auth-challenge", "title", "auth-challenge/title", 1528431725);
-var UP = new H(null, "vzl1", "vzl1", 1155779817);
+var VP = new H(null, "vzl1", "vzl1", 1155779817);
 var ap = new H(null, "pred-forms", "pred-forms", 172611832);
 var Ds = new H(null, "val", "val", 128701612);
 var Ofa = new H(null, "expiry", "expiry", -1947452381);
-var nea = new H(null, "file-info", "file-info", 1492124461);
+var nea = new H(
+  null,
+  "file-info",
+  "file-info",
+  1492124461
+);
 var nca = new H(null, "var", "var", -769682797);
-var Gqa = new H("container.member-actions", "server-unmute", "container.member-actions/server-unmute", -592074847);
+var cra = new H("container.member-actions", "server-unmute", "container.member-actions/server-unmute", -592074847);
 var aoa = new Te("cljs.core", "let", "cljs.core/let", -308701135, null);
 var Y2 = new H(null, "invites", "invites", 1962160761);
 var Z2 = new H(null, "cleanup-timeline", "cleanup-timeline", -610311582);
 var Ia = new H(null, "flush-on-newline", "flush-on-newline", -151457939);
-var Rqa = new H("social", "accept-friend-request", "social/accept-friend-request", 1710906850);
-var $2 = new H("login-register", "action-id", "login-register/action-id", 1440430661);
+var hra = new H("social", "accept-friend-request", "social/accept-friend-request", 1710906850);
+var $2 = new H(
+  "login-register",
+  "action-id",
+  "login-register/action-id",
+  1440430661
+);
 var Af = new H(null, "caps", "caps", -183763072);
 var ffa = new H(null, "invited", "invited", -1657625727);
-var eoa = new H(
-  null,
-  "flex-direction",
-  "flex-direction",
-  364609438
-);
+var eoa = new H(null, "flex-direction", "flex-direction", 364609438);
 var a3 = new H("directory", "invite-code", "directory/invite-code", -268259691);
 var hoa = new H("navigation.actions", "join-room", "navigation.actions/join-room", -458951662);
 var lO = new H(null, "profile", "profile", -545963874);
-var Uqa = new H(null, "chat-bubble", "chat-bubble", -235349109);
-var b3 = new H(null, "get-asset-urls", "get-asset-urls", -47613597);
+var kra = new H(null, "chat-bubble", "chat-bubble", -235349109);
+var b3 = new H(
+  null,
+  "get-asset-urls",
+  "get-asset-urls",
+  -47613597
+);
 var hA = new H(null, "match-prefix", "match-prefix", -2121427860);
 var c3 = new H("paradise.engine.spec", "dm-pop-item", "paradise.engine.spec/dm-pop-item", -791418825);
 var X0 = new H(null, "all?", "all?", 1103779750);
@@ -26804,214 +26670,224 @@ var e3 = new H("call", "fetch-soundboard", "call/fetch-soundboard", -2036433790)
 var NA = new H(null, "timeout", "timeout", -318625318);
 var f3 = new H(null, "unread", "unread", -1950424572);
 var g3 = new H("directory", "server", "directory/server", 276575419);
-var loa = new H(null, "dispatch-many", "dispatch-many", 1077027922);
+var loa = new H(
+  null,
+  "dispatch-many",
+  "dispatch-many",
+  1077027922
+);
 var sG = new H(null, "display-name", "display-name", 694513143);
 var goa = new H(null, "access", "access", 2027349272);
-var VO = new H(
-  null,
-  "member-count",
-  "member-count",
-  753583042
-);
+var VO = new H(null, "member-count", "member-count", 753583042);
 var fO = new H(null, "is-bold?", "is-bold?", -1091100906);
 var V3 = new H("ui", "open-modal", "ui/open-modal", 947789880);
 var Yba = new Te(null, "rate-limiter-spec", "rate-limiter-spec", 1678589253, null);
 var j3 = new H(null, "upserts", "upserts", -351273798);
 var bda = new H(null, "raw-error?", "raw-error?", -39485940);
-var k3 = new H("paradise.engine.spec", "home-filter", "paradise.engine.spec/home-filter", -1551590100);
-var eO = new H(null, "is-marked-unread?", "is-marked-unread?", -694574353);
-var l3 = new H(
-  null,
-  "gif-favorites",
-  "gif-favorites",
-  929691515
+var k3 = new H(
+  "paradise.engine.spec",
+  "home-filter",
+  "paradise.engine.spec/home-filter",
+  -1551590100
 );
+var eO = new H(null, "is-marked-unread?", "is-marked-unread?", -694574353);
+var l3 = new H(null, "gif-favorites", "gif-favorites", 929691515);
 var sA = new H(null, "cb-prefix", "cb-prefix", -1457547434);
 var gI = new H(null, "can-manage-emotes?", "can-manage-emotes?", -910962788);
 var lq = new H(null, "symbol", "symbol", -1038572696);
-var Vqa = new H(null, "normalize", "normalize", -1904390051);
+var tra = new H(null, "normalize", "normalize", -1904390051);
 var n3 = new H(null, "room-profiles", "room-profiles", -2061696766);
-var noa = new H(null, "join-space", "join-space", 286296083);
+var noa = new H(
+  null,
+  "join-space",
+  "join-space",
+  286296083
+);
 var UD = new H(null, "items", "items", 1031954938);
 var AG = new H(null, "recipients", "recipients", 376779214);
 var Gz = new H(null, "order", "order", -1254677256);
-var o3 = new H(
-  "stream",
-  "engine-id",
-  "stream/engine-id",
-  851908072
-);
+var o3 = new H("stream", "engine-id", "stream/engine-id", 851908072);
 var p3 = new H("room", "timeoutUntil", "room/timeoutUntil", 840038853);
 var q3 = new H("paradise.engine.spec", "presence-status-arg", "paradise.engine.spec/presence-status-arg", -763848371);
 var $Q = new H(null, "read-history", "read-history", -1516860520);
 var r3 = new H("copy-file", "to", "copy-file/to", -654611981);
-var s3 = new H(null, "space-add-child", "space-add-child", -2083576581);
+var s3 = new H(
+  null,
+  "space-add-child",
+  "space-add-child",
+  -2083576581
+);
 var nJ = new H(null, "grid-template-rows", "grid-template-rows", -372292629);
-var Sga = new H(null, "private_channels", "private_channels", 168763271);
-var Uga = new H(null, "guilds", "guilds", -752993099);
+var Yga = new H(null, "private_channels", "private_channels", 168763271);
+var $ga = new H(null, "guilds", "guilds", -752993099);
 var Tr = new H(null, "entry", "entry", 505168823);
 var ioa = new H(null, "sender-avatar-border", "sender-avatar-border", 2124405486);
 var fca = new H(null, "req-id", "req-id", -471642231);
 var XK = new H(null, "archived", "archived", 1018596768);
 var As = new H(null, "min", "min", 444991522);
-var tC = new H(null, "safe-headers", "safe-headers", 1147239135);
+var tC = new H(
+  null,
+  "safe-headers",
+  "safe-headers",
+  1147239135
+);
 var Z3 = new H("rooms", "open-settings", "rooms/open-settings", 1718493985);
 var u3 = new H("notif", "can-edit?", "notif/can-edit?", -1881252416);
-var lI = new H(
-  null,
-  "supported?",
-  "supported?",
-  -202949746
-);
-var Qga = new H(null, "e2ee_capable", "e2ee_capable", -304008678);
+var lI = new H(null, "supported?", "supported?", -202949746);
+var Tga = new H(null, "e2ee_capable", "e2ee_capable", -304008678);
 var Xqa = new H(null, "is-announcement?", "is-announcement?", 1776264927);
 var FC = new H(null, "timer", "timer", -1266967739);
 var Gp = new H(null, "rep+", "rep+", -281382396);
 var v3 = new H("login", "modes", "login/modes", -1878346587);
-var hP = new H(null, "last-timeline", "last-timeline", 390396865);
+var oP = new H(null, "last-timeline", "last-timeline", 390396865);
 var joa = new H("proxy", "clear-stream", "proxy/clear-stream", 1962287727);
 var w3 = new H(null, "start-sync", "start-sync", -870607977);
 var x3 = new H(null, "previews", "previews", -388670715);
-var yP = new H(
-  null,
-  "pronouns",
-  "pronouns",
-  -653657334
-);
+var yP = new H(null, "pronouns", "pronouns", -653657334);
 var poa = new H(null, "category-name", "category-name", -1615496579);
 var y3 = new Te("cljs.spec.alpha", "map-of", "cljs.spec.alpha/map-of", 153715093, null);
 var mE = new H(null, "connection_id", "connection_id", -1637035907);
 var z3 = new H(null, "item", "item", 249373802);
 var mx = new H(null, "nsecs", "nsecs", 1510077757);
-var tL = new H(null, "mid", "mid", -2123385246);
+var tL = new H(
+  null,
+  "mid",
+  "mid",
+  -2123385246
+);
 var ER = new H(null, "qr-ecc", "qr-ecc", -1194553654);
 var qoa = new H(null, "no-overrides", "no-overrides", 1587475068);
-var cra = new H(null, "mic", "mic", 1504931893);
-var hra = new H(
-  "room-settings.perms",
-  "read-history",
-  "room-settings.perms/read-history",
-  -1759198546
-);
-var dP = new H(null, "saved-at", "saved-at", -1192920864);
+var zra = new H(null, "mic", "mic", 1504931893);
+var Ara = new H("room-settings.perms", "read-history", "room-settings.perms/read-history", -1759198546);
+var hP = new H(null, "saved-at", "saved-at", -1192920864);
 var vH = new H(null, "space-unreads", "space-unreads", -598375026);
 var a4 = new H(null, "check", "check", 1226308904);
 var QQ = new H(null, "permissions-panel", "permissions-panel", -801279947);
-var Jfa = new H("room-settings.notifications", "suppress-everyone-desc", "room-settings.notifications/suppress-everyone-desc", 894227559);
-var B3 = new H(
-  "paradise.engine.spec",
-  "args-get-url-preview",
-  "paradise.engine.spec/args-get-url-preview",
-  410171205
+var Jfa = new H(
+  "room-settings.notifications",
+  "suppress-everyone-desc",
+  "room-settings.notifications/suppress-everyone-desc",
+  894227559
 );
+var B3 = new H("paradise.engine.spec", "args-get-url-preview", "paradise.engine.spec/args-get-url-preview", 410171205);
 var C3 = new H("notif-toggle", "label-key", "notif-toggle/label-key", -625897215);
 var or = new Te(null, "set", "set", 1945134081, null);
 var ooa = new H(null, "handler-stats_", "handler-stats_", -831095881);
 var D3 = new H(null, "depends-on", "depends-on", -1448442022);
 var Zx = new H(null, "arguments", "arguments", -1182834456);
-var XJ = new H(null, "latest-sender", "latest-sender", 1452844456);
+var XJ = new H(
+  null,
+  "latest-sender",
+  "latest-sender",
+  1452844456
+);
 var WH = new H(null, "description", "description", -1428560544);
 var Rp = new H(null, "capabilities", "capabilities", 212739361);
-var E3 = new H(
-  "member",
-  "timeout-until",
-  "member/timeout-until",
-  -1920009143
-);
-var kra = new H("settings.context-menu", "copy-id", "settings.context-menu/copy-id", -1066822678);
+var E3 = new H("member", "timeout-until", "member/timeout-until", -1920009143);
+var Dra = new H("settings.context-menu", "copy-id", "settings.context-menu/copy-id", -1066822678);
 var Xy = new H(null, "cancel-ctx", "cancel-ctx", -1578092316);
 var Xfa = new H(null, "is-tie?", "is-tie?", 32302998);
 var F3 = new H(null, "set-media-preview-policy", "set-media-preview-policy", 1865433106);
-var G3 = new H("timeline", "spoiler?", "timeline/spoiler?", 294055838);
-var woa = new H(null, "include-archived?", "include-archived?", -400839141);
-var hQ = new H(null, "emote-id", "emote-id", 1834983592);
-var roa = new H(
-  null,
-  "active-call-participants",
-  "active-call-participants",
-  -1161934188
+var G3 = new H(
+  "timeline",
+  "spoiler?",
+  "timeline/spoiler?",
+  294055838
 );
+var woa = new H(null, "include-archived?", "include-archived?", -400839141);
+var tQ = new H(null, "emote-id", "emote-id", 1834983592);
+var roa = new H(null, "active-call-participants", "active-call-participants", -1161934188);
 var H3 = new H("engine-def", "handlers", "engine-def/handlers", 1527940439);
 var Lba = new Te(null, "regex", "regex", -1714946913, null);
 var xoa = new H(null, "el", "el", -1618201118);
 var UB = new H(null, "is-absolute?", "is-absolute?", 420975344);
 var yoa = new H(null, "en", "en", 88457073);
-var Wia = new H(null, "overrides", "overrides", 1738628867);
+var nja = new H(
+  null,
+  "overrides",
+  "overrides",
+  1738628867
+);
 var v4 = new H(null, "ok?", "ok?", 447310304);
 var cp = new Te("cljs.core", "count", "cljs.core/count", -921270233, null);
 var J3 = new H("thread", "title", "thread/title", 1775190001);
-var vda = new H(
-  null,
-  "virtualizer-pool",
-  "virtualizer-pool",
-  -1535139474
-);
+var vda = new H(null, "virtualizer-pool", "virtualizer-pool", -1535139474);
 var K3 = new H("dm-pop", "avatar-url", "dm-pop/avatar-url", -208558914);
 var L3 = new H("room", "is-favourite?", "room/is-favourite?", -1684530997);
 var FJ = new H(null, "overflow-count", "overflow-count", -1279043163);
 var M3 = new Te("cljs.core", "fn", "cljs.core/fn", -1065745098, null);
-var tra = new H("room-settings.moderation", "delete-7d-long", "room-settings.moderation/delete-7d-long", 746124601);
+var Fra = new H(
+  "room-settings.moderation",
+  "delete-7d-long",
+  "room-settings.moderation/delete-7d-long",
+  746124601
+);
 var N3 = new H(null, "fn", "fn", -1175266204);
 var kp = new H(null, "kind", "kind", -717265803);
 var voa = new H(null, "note-key", "note-key", 564064865);
-var nO = new H(
-  null,
-  "equals",
-  "equals",
-  -463033970
-);
+var nO = new H(null, "equals", "equals", -463033970);
 var VJ = new H(null, "grid-style", "grid-style", 438486422);
 var O3 = new H("auth-challenge", "qr-bytes", "auth-challenge/qr-bytes", -1602454895);
-var zra = new H(null, "open-profile-preview", "open-profile-preview", 791187762);
-var Ara = new H("container.member-actions", "disconnect-voice", "container.member-actions/disconnect-voice", 2111393335);
-var bS = new H(null, "ch", "ch", -554717905);
-var P3 = new H("paradise.engine.spec", "space-summary", "paradise.engine.spec/space-summary", 2057499118);
-var XE = new H(
-  null,
-  "icon",
-  "icon",
-  1679606541
+var Hra = new H(null, "open-profile-preview", "open-profile-preview", 791187762);
+var Ora = new H(
+  "container.member-actions",
+  "disconnect-voice",
+  "container.member-actions/disconnect-voice",
+  2111393335
 );
+var aS = new H(null, "ch", "ch", -554717905);
+var P3 = new H("paradise.engine.spec", "space-summary", "paradise.engine.spec/space-summary", 2057499118);
+var XE = new H(null, "icon", "icon", 1679606541);
 var w1 = new H(null, "deaf", "deaf", -494654591);
 var RP = new H(null, "off", "off", 606440789);
 var nD = new H(null, "invite-base", "invite-base", 1409582075);
 var Vt = new H(null, "dispatch-opts", "dispatch-opts", -1246785291);
 var R3 = new H(null, "confirming", "confirming", 2121693453);
-var A4 = new H("paradise.shared.client.session-store", "portable-setting-key?", "paradise.shared.client.session-store/portable-setting-key?", -1199342606);
-var DO = new H(null, "db", "db", 993250759);
+var A4 = new H(
+  "paradise.shared.client.session-store",
+  "portable-setting-key?",
+  "paradise.shared.client.session-store/portable-setting-key?",
+  -1199342606
+);
+var EO = new H(null, "db", "db", 993250759);
 var T3 = new H("login-field", "autocomplete", "login-field/autocomplete", 709623535);
 var mD = new H(null, "webapp-url", "webapp-url", -1974895078);
-var aS = new H(null, "dm", "dm", -775221560);
+var VR = new H(null, "dm", "dm", -775221560);
 var WO = new H(null, "joined?", "joined?", 274033679);
 var U3 = new H("paradise.engine.spec", "copy-file", "paradise.engine.spec/copy-file", -1907764961);
 var Eoa = new H("navigation.actions", "forum-view", "navigation.actions/forum-view", 1429934906);
 var Foa = new H(null, "name-label", "name-label", 1051389241);
-var W3 = new H("paradise.engine.spec", "ret-client-context", "paradise.engine.spec/ret-client-context", 304610182);
-var uia = new H(
-  null,
-  "expires_at",
-  "expires_at",
-  -423028958
+var W3 = new H(
+  "paradise.engine.spec",
+  "ret-client-context",
+  "paradise.engine.spec/ret-client-context",
+  304610182
 );
+var Cia = new H(null, "expires_at", "expires_at", -423028958);
 var X3 = new H(null, "update-room-notifications", "update-room-notifications", -1203494874);
-var JQ = new H(null, "last-used", "last-used", -2103101988);
+var Iga = new H(null, "last-used", "last-used", -2103101988);
 var Y3 = new H(null, "social", "social", -1560314971);
-var Dra = new H(null, "existed?", "existed?", -1218285568);
+var Sra = new H(null, "existed?", "existed?", -1218285568);
 var $3 = new H(null, "badges", "badges", -288609067);
 var TJ = new H(null, "visible-items", "visible-items", 1351335131);
-var zoa = new H("clank.platform.transport", "transport-pending-flush", "clank.platform.transport/transport-pending-flush", 737317101);
-var d5 = new H(
-  "paradise.shared.client.session-store",
-  "import-settings-map!",
-  "paradise.shared.client.session-store/import-settings-map!",
-  617811655
+var zoa = new H(
+  "clank.platform.transport",
+  "transport-pending-flush",
+  "clank.platform.transport/transport-pending-flush",
+  737317101
 );
+var d5 = new H("paradise.shared.client.session-store", "import-settings-map!", "paradise.shared.client.session-store/import-settings-map!", 617811655);
 var wda = new H(null, "process-timeline-diff", "process-timeline-diff", 1026323210);
 var b4 = new H(null, "as", "as", 1148689641);
 var GJ = new H(null, "media-tag", "media-tag", 1185591081);
 var c4 = new H(null, "empty", "empty", 767870958);
 var d4 = new H("login-field", "placeholder", "login-field/placeholder", -897420773);
-var zha = new H(null, "permission-overrides", "permission-overrides", -104161915);
+var Dha = new H(
+  null,
+  "permission-overrides",
+  "permission-overrides",
+  -104161915
+);
 var kfa = new H(null, "user_ignored", "user_ignored", 1442834667);
 var nu = new H(null, "rl-error", "rl-error", 1545982960);
 var Hoa = new H(null, "justify-content", "justify-content", -1990475787);
@@ -27020,39 +26896,34 @@ var e4 = new H("login", "username-hint", "login/username-hint", -1222163321);
 var Wfa = new H(null, "winners", "winners", -1791403926);
 var cG = new H(null, "mention-roles?", "mention-roles?", 1170613037);
 var f4 = new H("thread", "latest-body", "thread/latest-body", 263278085);
-var PS = new H(null, "can-mute-members?", "can-mute-members?", -934900811);
-var Boa = new H(
-  null,
-  "pinned-event-ids",
-  "pinned-event-ids",
-  1904463978
-);
+var IS = new H(null, "can-mute-members?", "can-mute-members?", -934900811);
+var Boa = new H(null, "pinned-event-ids", "pinned-event-ids", 1904463978);
 var PP = new H(null, "on", "on", 173873944);
 var tq = new H(null, "column", "column", 2078222095);
 var zD = new H(null, "op", "op", -1882987955);
 var Ioa = new H(null, "manage-channels-desc", "manage-channels-desc", 1351462509);
 var Sq = new H(null, "ok", "ok", 967785236);
 var g4 = new H(null, "fetch-space-hierarchy", "fetch-space-hierarchy", -470796963);
-var h4 = new H("paradise.engine.spec", "plugin-descriptor", "paradise.engine.spec/plugin-descriptor", -838336466);
-var pD = new H(null, "os", "os", 795021913);
-var Fra = new H(
-  "room-settings.perms",
-  "mention-everyone",
-  "room-settings.perms/mention-everyone",
-  2016930434
+var h4 = new H(
+  "paradise.engine.spec",
+  "plugin-descriptor",
+  "paradise.engine.spec/plugin-descriptor",
+  -838336466
 );
-var fS = new H(null, "raw-permissions", "raw-permissions", -946825939);
+var pD = new H(null, "os", "os", 795021913);
+var Tra = new H("room-settings.perms", "mention-everyone", "room-settings.perms/mention-everyone", 2016930434);
+var cS = new H(null, "raw-permissions", "raw-permissions", -946825939);
 var hJ = new H(null, "duration", "duration", 1444101068);
-var Hra = new H("room-settings.perms", "kick-members", "room-settings.perms/kick-members", -1348378763);
+var bsa = new H("room-settings.perms", "kick-members", "room-settings.perms/kick-members", -1348378763);
 var i4 = new H("timeline", "is-local?", "timeline/is-local?", -1411666238);
 var yca = new H(null, "drained?", "drained?", -1635967677);
-var j4 = new H(null, "gif-categories", "gif-categories", -1828182027);
-var k4 = new H(
+var j4 = new H(
   null,
-  "accept-friend-request",
-  "accept-friend-request",
-  999442199
+  "gif-categories",
+  "gif-categories",
+  -1828182027
 );
+var k4 = new H(null, "accept-friend-request", "accept-friend-request", 999442199);
 var CP = new H(null, "session-id", "session-id", -1147060351);
 var Aba = new H(null, "by-idx", "by-idx", -1997587605);
 var zp = new H(null, "ps", "ps", 292358046);
@@ -27060,142 +26931,136 @@ var l4 = new H(null, "removals", "removals", -259736012);
 var Moa = new H(null, "type-voice", "type-voice", 2104297132);
 var uK = new H(null, "sender-name", "sender-name", 349590992);
 var m4 = new H("paradise.engine.spec", "emote-pack", "paradise.engine.spec/emote-pack", -1084866155);
-var n4 = new Te(null, "keyword?", "keyword?", 1917797069, null);
-var GI = new H(null, "me", "me", -139006693);
-var o4 = new Te(
+var n4 = new Te(
   null,
-  "p1__22917#",
-  "p1__22917#",
-  -1836997225,
+  "keyword?",
+  "keyword?",
+  1917797069,
   null
 );
+var GI = new H(null, "me", "me", -139006693);
+var o4 = new Te(null, "p1__22917#", "p1__22917#", -1836997225, null);
 var p4 = new H("manifest", "name", "manifest/name", 1587375706);
 var q4 = new Te("cljs.core", "or", "cljs.core/or", 1201033885, null);
 var ru = new H(null, "backp-fn", "backp-fn", 1835678931);
 var r4 = new H(null, "fetch-room-profile", "fetch-room-profile", 1479926220);
 var Eba = new H(null, "ms", "ms", -1152709733);
-var Ora = new H(null, "sticker_ids", "sticker_ids", -1868894142);
+var dsa = new H(null, "sticker_ids", "sticker_ids", -1868894142);
 var s4 = new H(null, "load-sessions", "load-sessions", 1850694584);
 var Iq = new H(null, "expected", "expected", 1583670997);
-var t4 = new H(
-  "plugin-ref",
-  "plugin",
-  "plugin-ref/plugin",
-  -1565328314
-);
+var t4 = new H("plugin-ref", "plugin", "plugin-ref/plugin", -1565328314);
 var u4 = new H(null, "resolve-push-notification", "resolve-push-notification", -1269968377);
 var uG = new H(null, "timeout-until", "timeout-until", 1296677167);
 var Xda = new H(null, "safe-url", "safe-url", -1732655657);
 var wp = new H(null, "p1", "p1", -936759954);
 var YF = new H(null, "mention-everyone?", "mention-everyone?", 1754801535);
-var o5 = new H("paradise.shared.client.session-store", "nav-state-key", "paradise.shared.client.session-store/nav-state-key", 2016494424);
+var o5 = new H(
+  "paradise.shared.client.session-store",
+  "nav-state-key",
+  "paradise.shared.client.session-store/nav-state-key",
+  2016494424
+);
 var w4 = new H("timeline", "thread-summary", "timeline/thread-summary", -790517203);
 var dv = new H(null, "secure?", "secure?", -368029718);
 var Poa = new H(null, "search-status-active", "search-status-active", 115983099);
 var x4 = new Te(null, "session", "session", -1646156666, null);
 var Qoa = new H(null, "recipient_id", "recipient_id", 1697655384);
-var Sra = new H("social", "block-user", "social/block-user", 1034709242);
+var gsa = new H("social", "block-user", "social/block-user", 1034709242);
 var z4 = new H("stream", "title", "stream/title", 1763377519);
 var qp = new H(null, "p2", "p2", 905500641);
 var $u = new H(null, "ns", "ns", 441598760);
-var Tra = new H(
-  "container.member-actions",
-  "server-undeafen",
-  "container.member-actions/server-undeafen",
-  495799905
-);
-var bsa = new H(null, "clear!", "clear!", -144814418);
+var hsa = new H("container.member-actions", "server-undeafen", "container.member-actions/server-undeafen", 495799905);
+var msa = new H(null, "clear!", "clear!", -144814418);
 var cR = new H(null, "connect-voice", "connect-voice", 586476917);
 var B4 = new H(null, "next-batch", "next-batch", -159980025);
 var Woa = new H(null, "invite-to", "invite-to", 1877185293);
 var Loa = new H(null, "has-dom?", "has-dom?", -2097461394);
 var SQ = new H(null, "moderation-panel", "moderation-panel", 1677192411);
-var Xoa = new H("fluxer-settings", "delete-connection", "fluxer-settings/delete-connection", 1686820046);
+var Xoa = new H(
+  "fluxer-settings",
+  "delete-connection",
+  "fluxer-settings/delete-connection",
+  1686820046
+);
 var C4 = new H(null, "people", "people", 1443537404);
 var Ap = new H(null, "ks", "ks", 1900203942);
 var Noa = new H(null, "account-name", "account-name", -296718226);
 var D4 = new H("paradise.engine.spec", "timeline-item", "paradise.engine.spec/timeline-item", 1215627050);
-var dsa = new H("social", "send-friend-request", "social/send-friend-request", -1828442602);
+var ysa = new H("social", "send-friend-request", "social/send-friend-request", -1828442602);
 var E4 = new H(null, "kw", "kw", 1158308175);
-var gsa = new H(null, "mutual_guilds", "mutual_guilds", -1473738421);
+var Asa = new H(null, "mutual_guilds", "mutual_guilds", -1473738421);
 var F4 = new H("manifest", "i18n", "manifest/i18n", -694448716);
-var hsa = new H(null, "static-url", "static-url", 1950240448);
-var msa = new H(
-  "room-settings.perms",
-  "manage-roles",
-  "room-settings.perms/manage-roles",
-  -138596094
+var Dsa = new H(
+  null,
+  "static-url",
+  "static-url",
+  1950240448
 );
+var Hsa = new H("room-settings.perms", "manage-roles", "room-settings.perms/manage-roles", -138596094);
 var G4 = new H("session", "user-id", "session/user-id", -2000968989);
-var ysa = new H(null, "overwrite", "overwrite", 1291442417);
+var Vsa = new H(null, "overwrite", "overwrite", 1291442417);
 var NC = new H(null, "source-map", "source-map", 1706252311);
 var XP = new H(null, "room-previews", "room-previews", 1714771739);
 var H4 = new H("stream", "items", "stream/items", -397092486);
 var I4 = new H(null, "descriptor", "descriptor", 76122018);
 var wO = new H(null, "filter-id", "filter-id", -84826199);
-var J4 = new H("timeline", "sender-display-name-style", "timeline/sender-display-name-style", -1237912180);
-var K4 = new H(
-  "notif-ev",
-  "is-mention?",
-  "notif-ev/is-mention?",
-  359910938
+var J4 = new H(
+  "timeline",
+  "sender-display-name-style",
+  "timeline/sender-display-name-style",
+  -1237912180
 );
+var K4 = new H("notif-ev", "is-mention?", "notif-ev/is-mention?", 359910938);
 var Toa = new H("proxy", "on-host-ready!", "proxy/on-host-ready!", 2066939);
 var L4 = new H(null, "calling", "calling", -1879714471);
-var Asa = new H("room-settings.perms", "send-messages-desc", "room-settings.perms/send-messages-desc", -1450261115);
+var Wsa = new H("room-settings.perms", "send-messages-desc", "room-settings.perms/send-messages-desc", -1450261115);
 var Voa = new H(null, "merged", "merged", 1648712643);
 var M4 = new H("paradise.engine.spec", "member-option", "paradise.engine.spec/member-option", -1111950032);
 var vp = new H(null, "id", "id", -1388402092);
-var Fha = new H(
-  "room-settings.perms",
-  "server-wide-desc",
-  "room-settings.perms/server-wide-desc",
-  970512275
-);
+var Jha = new H("room-settings.perms", "server-wide-desc", "room-settings.perms/server-wide-desc", 970512275);
 var cda = new H(null, "incl-keys", "incl-keys", 625658308);
 var Zn = new H(null, "in", "in", -1531184865);
 var N4 = new H("search-idx", "rooms-done", "search-idx/rooms-done", 1347925128);
-var Bia = new H(null, "completed", "completed", -486056503);
+var Sia = new H(null, "completed", "completed", -486056503);
 var GC = new H(null, "heartbeat-timer", "heartbeat-timer", 897887931);
 var oea = new H(null, "iv", "iv", -1550102132);
-var jpa = new H(null, "create-invite-desc", "create-invite-desc", 309364710);
-var O4 = new H("emote-pack", "pack-id", "emote-pack/pack-id", 815921565);
-var P4 = new Te(
+var jpa = new H(
   null,
-  "p1__23011#",
-  "p1__23011#",
-  -1079500676,
-  null
+  "create-invite-desc",
+  "create-invite-desc",
+  309364710
 );
-var Dsa = new H("container.member-actions", "server-mute", "container.member-actions/server-mute", 131197198);
+var O4 = new H("emote-pack", "pack-id", "emote-pack/pack-id", 815921565);
+var P4 = new Te(null, "p1__23011#", "p1__23011#", -1079500676, null);
+var ata = new H("container.member-actions", "server-mute", "container.member-actions/server-mute", 131197198);
 var UN = new H(null, "unique?", "unique?", -392536907);
-var sja = new H(null, "pronouns?", "pronouns?", -1096200431);
+var Cja = new H(null, "pronouns?", "pronouns?", -1096200431);
 var mpa = new H(null, "scope-room", "scope-room", -2039898738);
 var sg = new H(null, "origin", "origin", 1037372088);
 var npa = new H(null, "max_uses", "max_uses", -235608866);
-var Q4 = new H("engine-def", "on-bootstrap", "engine-def/on-bootstrap", 70002281);
-var zda = new H(null, "protocols", "protocols", -5615896);
-var tr = new H(
-  null,
-  "deny",
-  "deny",
-  1589338523
+var Q4 = new H(
+  "engine-def",
+  "on-bootstrap",
+  "engine-def/on-bootstrap",
+  70002281
 );
+var zda = new H(null, "protocols", "protocols", -5615896);
+var tr = new H(null, "deny", "deny", 1589338523);
 var ppa = new H("navigation.actions", "reject-invite", "navigation.actions/reject-invite", -1084712058);
 var Z = new Te(null, "%", "%", -950237169, null);
 var Daa = new H("cljs.spec.alpha", "value", "cljs.spec.alpha/value", 1974786274);
 var SD = new H(null, "ws", "ws", 86841443);
 var R4 = new Te("cljs.core", "symbol?", "cljs.core/symbol?", 1422196122, null);
 var cba = new Te(null, "/", "/", -1371932971, null);
-var Faa = new Te("cljs.core", "coll?", "cljs.core/coll?", 1208130522, null);
-var apa = new H(null, "live-url-preview?", "live-url-preview?", 1997134875);
-var bpa = new Te(
-  null,
-  "boolean?",
-  "boolean?",
-  1790940868,
+var Faa = new Te(
+  "cljs.core",
+  "coll?",
+  "cljs.core/coll?",
+  1208130522,
   null
 );
+var apa = new H(null, "live-url-preview?", "live-url-preview?", 1997134875);
+var bpa = new Te(null, "boolean?", "boolean?", 1790940868, null);
 var ou = new H(null, "ns-filter", "ns-filter", 108598448);
 var S4 = new H("profile-field", "max-length", "profile-field/max-length", 2071577945);
 var T4 = new H("search-doc", "body", "search-doc/body", -1485384470);
@@ -27210,26 +27075,27 @@ var hz = new H("browser", "open-url!", "browser/open-url!", -1696787609);
 var FF = new H(null, "question", "question", -1411720117);
 var Z4 = new H("member", "membership", "member/membership", 1324458775);
 var $4 = new H(null, "search-directory", "search-directory", -2090200949);
-var dpa = new H("cljs.spec.alpha", "kvs->map", "cljs.spec.alpha/kvs->map", 579713455);
-var a5 = new H(
-  "profile",
-  "profile-schema",
-  "profile/profile-schema",
-  1397014092
+var dpa = new H(
+  "cljs.spec.alpha",
+  "kvs->map",
+  "cljs.spec.alpha/kvs->map",
+  579713455
 );
+var a5 = new H("profile", "profile-schema", "profile/profile-schema", 1397014092);
 var b5 = new H("creation-options", "show-visibility?", "creation-options/show-visibility?", -730013131);
-var Hsa = new H("room-settings.perms", "administrator", "room-settings.perms/administrator", 304150172);
+var cta = new H("room-settings.perms", "administrator", "room-settings.perms/administrator", 304150172);
 var c5 = new H("room", "id", "room/id", -1375585959);
 var MG = new H(null, "pinnedEventIds", "pinnedEventIds", 2146334426);
-var Vsa = new H(null, "bio-changed?", "bio-changed?", 1040948220);
-var e5 = new Te(null, "k", "k", -505765866, null);
-var YK = new H(null, "_send_state", "_send_state", 1615403636);
-var XF = new H(
+var eta = new H(null, "bio-changed?", "bio-changed?", 1040948220);
+var e5 = new Te(
   null,
-  "direct-mention?",
-  "direct-mention?",
-  -1628929521
+  "k",
+  "k",
+  -505765866,
+  null
 );
+var YK = new H(null, "_send_state", "_send_state", 1615403636);
+var XF = new H(null, "direct-mention?", "direct-mention?", -1628929521);
 var lZ = new Te(null, "s", "s", -948495851, null);
 var mZ = new Te(null, "v", "v", 1661996586, null);
 var f5 = new Te(null, "x", "x", -555367584, null);
@@ -27237,15 +27103,14 @@ var RC = new H(null, "auth", "auth", 1389754926);
 var wpa = new H("navigation.actions", "leave-room", "navigation.actions/leave-room", 700600572);
 var MF = new H(null, "filename", "filename", -1428840783);
 var KE = new H(null, "permissions", "permissions", 67803075);
-var gpa = new H(null, "high", "high", 2027297808);
-var g5 = new H("directory", "member-count", "directory/member-count", 1649075571);
-var h5 = new Te(
-  "cljs.core",
-  "number?",
-  "cljs.core/number?",
-  -811857295,
-  null
+var gpa = new H(
+  null,
+  "high",
+  "high",
+  2027297808
 );
+var g5 = new H("directory", "member-count", "directory/member-count", 1649075571);
+var h5 = new Te("cljs.core", "number?", "cljs.core/number?", -811857295, null);
 var DA = new H(null, "redirect-on-prefix", "redirect-on-prefix", 82150801);
 var i5 = new H(null, "hierarchy", "hierarchy", -1053470341);
 var hpa = new H(null, "preload", "preload", 1646824722);
@@ -27254,12 +27119,17 @@ var k5 = new H("arg", "query", "arg/query", -1288609112);
 var l5 = new H("room-preview", "is-call?", "room-preview/is-call?", 1026408335);
 var Ls = new H(null, "p99", "p99", 1592595400);
 var xpa = new H("fluxer-settings", "mfa-totp-confirm", "fluxer-settings/mfa-totp-confirm", -1017104687);
-var KO = new H(null, "rooms-cache", "rooms-cache", 715746477);
+var LO = new H(null, "rooms-cache", "rooms-cache", 715746477);
 var zpa = new H(null, "delete-room", "delete-room", 921422243);
 var Apa = new H(null, "moderate-members-desc", "moderate-members-desc", 707719618);
 var lpa = new H(null, "desc", "desc", 2093485764);
 var Bpa = new H("fluxer-settings", "authorize-connection", "fluxer-settings/authorize-connection", 785043637);
-var m5 = new H("room", "lastMessageTs", "room/lastMessageTs", 1211697021);
+var m5 = new H(
+  "room",
+  "lastMessageTs",
+  "room/lastMessageTs",
+  1211697021
+);
 var Cpa = new H(null, "send-in-threads-desc", "send-in-threads-desc", 1067578760);
 var opa = new H(null, "mac-os?", "mac-os?", -1478507137);
 var AD = new H(null, "sessions", "sessions", -699316392);
@@ -27268,7 +27138,12 @@ var Epa = new H(null, "admin", "admin", -1239101627);
 var p5 = new H("thread", "room-id", "thread/room-id", 457415649);
 var q5 = new H("manifest", "copy-files", "manifest/copy-files", -1165522439);
 var r5 = new H("stream", "events", "stream/events", -1181647479);
-var s5 = new H("manifest", "version", "manifest/version", 305145161);
+var s5 = new H(
+  "manifest",
+  "version",
+  "manifest/version",
+  305145161
+);
 var zz = new H(null, "state", "state", -1988618099);
 var pr = new H(null, "allow", "allow", -1857325745);
 var AJ = new H(null, "ts", "ts", 1617209904);
@@ -27276,77 +27151,72 @@ var aN = new H(null, "indexes", "indexes", 1496475545);
 var t5 = new H(null, "to", "to", 192099007);
 var u5 = new H(null, "sounds", "sounds", 1244211385);
 var v5 = new H(null, "send-thread-message", "send-thread-message", 1697854208);
-var Wsa = new H("room-settings.perms", "create-threads-desc", "room-settings.perms/create-threads-desc", -1212590534);
+var gta = new H("room-settings.perms", "create-threads-desc", "room-settings.perms/create-threads-desc", -1212590534);
 var qpa = new H(null, "requires-proxy", "requires-proxy", 1065402043);
-var ata = new H("room-settings.perms", "moderate-members", "room-settings.perms/moderate-members", 628445473);
+var mta = new H("room-settings.perms", "moderate-members", "room-settings.perms/moderate-members", 628445473);
 var spa = new H(null, "abort", "abort", 521193198);
 var w5 = new H("stream", "presences", "stream/presences", 1396762330);
 var Ss = new H(null, "p90", "p90", 313918962);
 var Ws = new H(null, "p95", "p95", -1078985474);
 var x5 = new H(null, "fetch-room-notifications", "fetch-room-notifications", 743810005);
 var tpa = new H("paradise.engine.spec", "args-set-presence", "paradise.engine.spec/args-set-presence", 685879820);
-var y5 = new H(null, "fetch-roles-and-permissions", "fetch-roles-and-permissions", 1540654340);
-var Cs = new H(null, "p75", "p75", -552641530);
-var xha = new H(null, "sections", "sections", -886710106);
-var z5 = new H(
+var y5 = new H(
   null,
-  "web",
-  "web",
-  -654701153
+  "fetch-roles-and-permissions",
+  "fetch-roles-and-permissions",
+  1540654340
 );
+var Cs = new H(null, "p75", "p75", -552641530);
+var Bha = new H(null, "sections", "sections", -886710106);
+var z5 = new H(null, "web", "web", -654701153);
 var upa = new H(null, "challenge", "challenge", 1302148691);
 var B5 = new H(null, "qr", "qr", -492846619);
-var cta = new H(null, "alt-text", "alt-text", -1540833707);
-var JP = new H(null, "first-id", "first-id", -1905103627);
+var xta = new H(null, "alt-text", "alt-text", -1540833707);
+var SP = new H(null, "first-id", "first-id", -1905103627);
 var Xs = new H(null, "var-sum", "var-sum", -1026113793);
 var C5 = new H("room", "isDirect", "room/isDirect", -4461851);
 var sD = new H(null, "poll_secret", "poll_secret", -1715662568);
 var D5 = new H("timeline", "retry-payload", "timeline/retry-payload", -2092527350);
 var wP = new H(null, "banner-color", "banner-color", 557357755);
-var ID = new H(
-  null,
-  "key-index",
-  "key-index",
-  -1638151152
-);
+var ID = new H(null, "key-index", "key-index", -1638151152);
 var Lpa = new H(null, "display", "display", 242065432);
 var HG = new H(null, "isGroupDm", "isGroupDm", 1124200049);
 var E5 = new H("paradise.engine.spec", "login-config", "paradise.engine.spec/login-config", -1732045912);
 var F5 = new H("stream", "room-id", "stream/room-id", 439967095);
-var eta = new H("room-settings.perms", "manage-messages-desc", "room-settings.perms/manage-messages-desc", 1211358779);
-var G5 = new H("member", "sort-name", "member/sort-name", -2086032819);
-var ypa = new H(
-  null,
-  "get-account-data",
-  "get-account-data",
-  1175993428
+var zta = new H(
+  "room-settings.perms",
+  "manage-messages-desc",
+  "room-settings.perms/manage-messages-desc",
+  1211358779
 );
+var G5 = new H("member", "sort-name", "member/sort-name", -2086032819);
+var ypa = new H(null, "get-account-data", "get-account-data", 1175993428);
 var YI = new H(null, "allow_multiselect", "allow_multiselect", -663727716);
 var uH = new H(null, "recipient-avatars", "recipient-avatars", 333146663);
 var Hca = new H(null, "dropped", "dropped", -1651285782);
 var Vw = new H(null, "run-nsecs", "run-nsecs", 32621724);
 var H5 = new H("paradise.engine.spec", "timeline-mode", "paradise.engine.spec/timeline-mode", 2138870870);
-var I5 = new H(null, "boot-thread", "boot-thread", 42659103);
+var I5 = new H(
+  null,
+  "boot-thread",
+  "boot-thread",
+  42659103
+);
 var J5 = new H("directory", "alias", "directory/alias", 1091287941);
 var Hx = new H(null, "push-url", "push-url", 3094637);
-var sI = new H(
-  null,
-  "emoji-scope",
-  "emoji-scope",
-  1655136782
-);
+var sI = new H(null, "emoji-scope", "emoji-scope", 1655136782);
 var Yx = new H(null, "events", "events", 1792552201);
 var Opa = new H(null, "dl-room-id", "dl-room-id", -70872951);
 var K5 = new H("paradise.engine.spec", "notifications-config", "paradise.engine.spec/notifications-config", -2115701100);
 var Qpa = new H(null, "channel-type", "channel-type", -349837193);
-var gta = new H("room-settings.perms", "read-history-desc", "room-settings.perms/read-history-desc", 2023208624);
-var Tpa = new H(null, "resolve-url", "resolve-url", -1169840973);
-var L5 = new H(
-  null,
-  "divider?",
-  "divider?",
-  1882560157
+var Ata = new H(
+  "room-settings.perms",
+  "read-history-desc",
+  "room-settings.perms/read-history-desc",
+  2023208624
 );
+var Tpa = new H(null, "resolve-url", "resolve-url", -1169840973);
+var L5 = new H(null, "divider?", "divider?", 1882560157);
 var lE = new H(null, "connection-id", "connection-id", 1500693463);
 var M5 = new H("profile-schema", "fields", "profile-schema/fields", 173519013);
 var N5 = new H("paradise.engine.spec", "notification-toggle", "paradise.engine.spec/notification-toggle", -2090499692);
@@ -27354,12 +27224,7 @@ var $P = new H(null, "power-level", "power-level", 1441280787);
 var Pca = new H(null, "allowed", "allowed", 1436019743);
 var O5 = new H(null, "upsert-role", "upsert-role", -2078956166);
 var P5 = new H(null, "space-remove-child", "space-remove-child", 382120229);
-var Dpa = new H(
-  null,
-  "plugins",
-  "plugins",
-  1900073717
-);
+var Dpa = new H(null, "plugins", "plugins", 1900073717);
 var Q5 = new H(null, "manifest", "manifest", -1386791956);
 var LF = new H(null, "message_snapshots", "message_snapshots", 1096573210);
 var dga = new H(null, "archive_timestamp", "archive_timestamp", 1044171946);
@@ -27369,59 +27234,59 @@ var Dfa = new H("invites", "space", "invites/space", 571227353);
 var S5 = new H("home-filter", "social-tab", "home-filter/social-tab", 934796381);
 var MC = new H(null, "dirty", "dirty", 729553281);
 var nI = new H(null, "toggles", "toggles", 1077909479);
-var Du = new H(
-  null,
-  "middleware",
-  "middleware",
-  1462115504
-);
+var Du = new H(null, "middleware", "middleware", 1462115504);
 var T5 = new H("directory", "relay-url", "directory/relay-url", 1656234383);
 var U5 = new H("manifest", "commit", "manifest/commit", 229294726);
 var jA = new H(null, "target-url", "target-url", -432304834);
 var N = new H(null, "recur", "recur", -437573268);
-var lta = new H(null, "icon-url", "icon-url", 869517518);
-var IO = new H(null, "spaces-list", "spaces-list", 1902246415);
-var V5 = new H(null, "change-nickname", "change-nickname", 1512265635);
-var W5 = new H("member", "user-id", "member/user-id", 862821095);
-var X5 = new H(
-  "search-idx",
-  "rooms-total",
-  "search-idx/rooms-total",
-  1201325175
+var Bta = new H(null, "icon-url", "icon-url", 869517518);
+var KO = new H(null, "spaces-list", "spaces-list", 1902246415);
+var V5 = new H(
+  null,
+  "change-nickname",
+  "change-nickname",
+  1512265635
 );
-var mta = new H(null, "!sessions", "!sessions", 1031165338);
+var W5 = new H("member", "user-id", "member/user-id", 862821095);
+var X5 = new H("search-idx", "rooms-total", "search-idx/rooms-total", 1201325175);
+var Cta = new H(null, "!sessions", "!sessions", 1031165338);
 var Y5 = new H(null, "upload-media", "upload-media", 1476480071);
 var Qs = new H(null, "p25", "p25", 1907931661);
 var mQ = new H(null, "can-manage-permissions?", "can-manage-permissions?", -1780361688);
 var $pa = new H(null, "emotes-desc", "emotes-desc", -1490478064);
 var PC = new H(null, "target-uri", "target-uri", 982429743);
-var Afa = new H("room-settings.tabs", "members", "room-settings.tabs/members", -368226623);
-var Z5 = new H(null, "plugin", "plugin", -1688841923);
-var Kca = new H(
-  null,
-  "back-pressure",
-  "back-pressure",
-  -1355705609
+var Afa = new H(
+  "room-settings.tabs",
+  "members",
+  "room-settings.tabs/members",
+  -368226623
 );
+var Z5 = new H(null, "plugin", "plugin", -1688841923);
+var Kca = new H(null, "back-pressure", "back-pressure", -1355705609);
 var fK = new H(null, "archived?", "archived?", 1338233213);
 var SG = new H(null, "recipient_ids", "recipient_ids", 113980935);
 var $5 = new H("paradise.engine.fluxer.rooms", "keep", "paradise.engine.fluxer.rooms/keep", -1853882669);
 var lj = new H(null, "promise-error", "promise-error", -90673560);
-var xta = new H(null, "is-self?", "is-self?", -1025631711);
-var Ipa = new H(null, "can-send-reason", "can-send-reason", -857773388);
-var a6 = new H("directory", "is-space?", "directory/is-space?", -1954539016);
-var Aga = new H(
+var Dta = new H(null, "is-self?", "is-self?", -1025631711);
+var Ipa = new H(
   null,
-  "root-body",
-  "root-body",
-  -545238436
+  "can-send-reason",
+  "can-send-reason",
+  -857773388
 );
+var a6 = new H("directory", "is-space?", "directory/is-space?", -1954539016);
+var Aga = new H(null, "root-body", "root-body", -545238436);
 var b6 = new H("paradise.shared.client.session-store", "slim-shell-entry", "paradise.shared.client.session-store/slim-shell-entry", 721692577);
 var ZJ = new H(null, "root-event-id", "root-event-id", -294879475);
 var Jpa = new H(null, "fetch-relationships", "fetch-relationships", -1327416167);
 var Kpa = new H(null, "low--", "low--", -1484729873);
-var zta = new H(null, "source-type", "source-type", -237000407);
-var Mpa = new H("paradise.engine.spec", "non-blank-string", "paradise.engine.spec/non-blank-string", 356338686);
+var Eta = new H(null, "source-type", "source-type", -237000407);
+var Mpa = new H(
+  "paradise.engine.spec",
+  "non-blank-string",
+  "paradise.engine.spec/non-blank-string",
+  356338686
+);
 var c6 = new H("paradise.engine.spec", "profile-field", "paradise.engine.spec/profile-field", -1029172171);
 var Vl = new H(null, "register", "register", 1968522516);
 var QC = new H(null, "api-base", "api-base", 891294827);
@@ -27429,40 +27294,40 @@ var eqa = new H(null, "delete-24h", "delete-24h", -977098535);
 var d6 = new H("session", "accessToken", "session/accessToken", -455303851);
 var Ys = new H(null, "floats?", "floats?", 1396567155);
 var fqa = new H(null, "lead", "lead", 1214038903);
-var Vp = new H(null, "unknown", "unknown", -935977881);
-var hfa = new H(
+var Vp = new H(
   null,
-  "notificationState",
-  "notificationState",
-  -7942767
+  "unknown",
+  "unknown",
+  -935977881
 );
+var hfa = new H(null, "notificationState", "notificationState", -7942767);
 var e6 = new H(null, "ban-members", "ban-members", -255261195);
 var vl = new H(null, "more-marker", "more-marker", -14717935);
 var f6 = new H(null, "avatar-decoration", "avatar-decoration", -1119731881);
 var Ppa = new Te(null, "p1__23755#", "p1__23755#", 1658661659, null);
 var g6 = new H("dm-pop", "unread?", "dm-pop/unread?", 918646680);
-var Ata = new H("room-settings.moderation", "ban", "room-settings.moderation/ban", -241710968);
-var Bta = new H(null, "hits", "hits", -2120002930);
-var h6 = new H("session", "token", "session/token", 1045960475);
-var tg = new H(
-  null,
-  "href",
-  "href",
-  -793805698
+var Fta = new H("room-settings.moderation", "ban", "room-settings.moderation/ban", -241710968);
+var Jta = new H(null, "hits", "hits", -2120002930);
+var h6 = new H(
+  "session",
+  "token",
+  "session/token",
+  1045960475
 );
+var tg = new H(null, "href", "href", -793805698);
 var Spa = new H(null, "hidden", "hidden", -312506092);
 var iL = new H(null, "messages", "messages", 345434482);
 var lqa = new H(null, "type-label", "type-label", 2083744598);
 var lp = new H("cljs.spec.alpha", "conform-all", "cljs.spec.alpha/conform-all", 45201917);
 var i6 = new H("stream", "filters-edn", "stream/filters-edn", -1614337652);
 var j6 = new H("room", "active-call-participants", "room/active-call-participants", -1157379217);
-var Upa = new H(null, "room-profile-schema", "room-profile-schema", -1548177630);
-var Vpa = new H(
+var Upa = new H(
   null,
-  "logout-client",
-  "logout-client",
-  -560295767
+  "room-profile-schema",
+  "room-profile-schema",
+  -1548177630
 );
+var Vpa = new H(null, "logout-client", "logout-client", -560295767);
 var k6 = new H("home-filter", "label", "home-filter/label", 371590742);
 var Bca = new H(null, "sample-rate", "sample-rate", -603246554);
 var Wpa = new H("virtualizer", "skip", "virtualizer/skip", 1623092696);
@@ -27470,13 +27335,13 @@ var DH = new H(null, "unread_count", "unread_count", 1795243102);
 var oF = new H(null, "permission_overwrites", "permission_overwrites", 1702989047);
 var az = new H(null, "on-upload-done", "on-upload-done", 41073844);
 var l6 = new H(null, "link", "link", -1769163468);
-var VS = new H(null, "lead-key", "lead-key", -1385660603);
-var dq = new H(
+var TS = new H(
   null,
-  "line",
-  "line",
-  212345235
+  "lead-key",
+  "lead-key",
+  -1385660603
 );
+var dq = new H(null, "line", "line", 212345235);
 var pfa = new H("room-settings", "notifications-desc", "room-settings/notifications-desc", -515329889);
 var m6 = new H(null, "soundboard", "soundboard", 2058132426);
 var Xpa = new H(null, "note", "note", 1426297904);
@@ -27494,26 +27359,26 @@ var mqa = new H(null, "forum-mode?", "forum-mode?", -1015991265);
 var o6 = new H(null, "engine-config", "engine-config", 1274794969);
 var p6 = new H(null, "send-in-threads", "send-in-threads", -782862413);
 var lA = new H(null, "targetUrl", "targetUrl", 262028673);
-var Cta = new H(null, "banner-mime", "banner-mime", 409777737);
+var Lta = new H(null, "banner-mime", "banner-mime", 409777737);
 var ip = new H(null, "count", "count", 2139924085);
 var pH = new H(null, "unread?", "unread?", -168163197);
-var q6 = new H("search-idx", "supported?", "search-idx/supported?", -1586751818);
+var q6 = new H(
+  "search-idx",
+  "supported?",
+  "search-idx/supported?",
+  -1586751818
+);
 var wJ = new H(null, "waveform", "waveform", 1355199399);
 var r6 = new H("room", "canSendMessages", "room/canSendMessages", -297621038);
 var IF = new H(null, "muted", "muted", 1275109029);
 var lL = new H(null, "loaded", "loaded", -1246482293);
 var Qp = new H(null, "explain", "explain", 484226146);
-var Dta = new H(null, "display-name-changed?", "display-name-changed?", -2056939893);
+var Pta = new H(null, "display-name-changed?", "display-name-changed?", -2056939893);
 var tea = new H(null, "api_client", "api_client", 1540103527);
 var Ka = new H(null, "readably", "readably", 1129599760);
 var s6 = new H(null, "get-room-options", "get-room-options", 1625587228);
 var qqa = new H(null, "create-group", "create-group", -19493558);
-var sqa = new H(
-  "fluxer-settings",
-  "mfa-backup-codes",
-  "fluxer-settings/mfa-backup-codes",
-  -983826652
-);
+var sqa = new H("fluxer-settings", "mfa-backup-codes", "fluxer-settings/mfa-backup-codes", -983826652);
 var Ot = new H(null, "handler-id", "handler-id", 1160395333);
 var cqa = new Te(null, "p1__23750#", "p1__23750#", -1039685512, null);
 var Ep = new H(null, "data", "data", -232669377);
@@ -27521,103 +27386,104 @@ var dqa = new H(null, "platform-name", "platform-name", -495923011);
 var t6 = new H(null, "sent", "sent", -1537501490);
 var Mp = new H(null, "core", "core", -86019209);
 var nR = new H(null, "banner_color", "banner_color", -1682322555);
-var Eta = new H(null, "og:url", "og:url", -824269682);
+var Qta = new H(null, "og:url", "og:url", -824269682);
 var uqa = new H(null, "navigation", "navigation", 369417);
 var Jq = new H(null, "by-len", "by-len", 587837753);
 var gqa = new H(null, "confirm-qr-scan", "confirm-qr-scan", 467792239);
 var hqa = new H("paradise.engine.spec", "room-filter", "paradise.engine.spec/room-filter", 471925878);
 var u6 = new H("auth-challenge", "kind", "auth-challenge/kind", 2024090359);
 var v6 = new H("paradise.shared.client.session-store", "get-setting", "paradise.shared.client.session-store/get-setting", 1995489196);
-var w6 = new H(null, "failed", "failed", -1397425762);
-var xqa = new H(null, "new-password", "new-password", -1530942754);
-var rC = new H(
+var w6 = new H(
   null,
-  "same-auth-org?",
-  "same-auth-org?",
-  1799231352
+  "failed",
+  "failed",
+  -1397425762
 );
+var xqa = new H(null, "new-password", "new-password", -1530942754);
+var rC = new H(null, "same-auth-org?", "same-auth-org?", 1799231352);
 var yqa = new H(null, "create", "create", -1301499256);
 var kqa = new H(null, "desktop", "desktop", 1494219798);
 var wC = new H(null, "referrer-policy", "referrer-policy", -504499278);
 var x6 = new H("space-layout-entry", "type", "space-layout-entry/type", 1574363666);
 var y6 = new H("space-layout-entry", "id", "space-layout-entry/id", -1240478530);
 var z6 = new H("stream", "patch?", "stream/patch?", 1243621535);
-var Fta = new H("room-settings.perms", "move-members-desc", "room-settings.perms/move-members-desc", -1279173921);
-var Jta = new H("room-settings.perms", "ban-members-desc", "room-settings.perms/ban-members-desc", 1933720147);
+var Zta = new H("room-settings.perms", "move-members-desc", "room-settings.perms/move-members-desc", -1279173921);
+var $ta = new H("room-settings.perms", "ban-members-desc", "room-settings.perms/ban-members-desc", 1933720147);
 var Jea = new H(null, "user_agent", "user_agent", 985821103);
 var LK = new H(null, "virtual", "virtual", -1139229001);
 var WN = new H(null, "notification-count", "notification-count", 1374816045);
 var Wq = new H(null, "days", "days", -1394072564);
 var IA = new H(null, "supported", "supported", 495067239);
-var Tia = new H(null, "captcha_service", "captcha_service", -433880134);
-var bO = new H(null, "unread-messages-count", "unread-messages-count", 745656162);
-var A6 = new H(
-  "paradise.engine.spec",
-  "args-room-user",
-  "paradise.engine.spec/args-room-user",
-  1466489249
+var cja = new H(
+  null,
+  "captcha_service",
+  "captcha_service",
+  -433880134
 );
+var bO = new H(null, "unread-messages-count", "unread-messages-count", 745656162);
+var A6 = new H("paradise.engine.spec", "args-room-user", "paradise.engine.spec/args-room-user", 1466489249);
 var Eqa = new H(null, "scope-all", "scope-all", -224010704);
-var Lta = new H("navigation.room-list.social", "block", "navigation.room-list.social/block", -1319766755);
+var cua = new H("navigation.room-list.social", "block", "navigation.room-list.social/block", -1319766755);
 var pl = new H(null, "runtime", "runtime", -1331573996);
 var Jy = new H("net", "proxy-fetch-raw!", "net/proxy-fetch-raw!", -1319657638);
-var pqa = new H(null, "fetch-room-members", "fetch-room-members", -281022258);
-var sO = new H(null, "file-store", "file-store", -1323152370);
-var B6 = new H(
-  "paradise.engine.spec",
-  "search-index-status",
-  "paradise.engine.spec/search-index-status",
-  260456094
+var pqa = new H(
+  null,
+  "fetch-room-members",
+  "fetch-room-members",
+  -281022258
 );
+var sO = new H(null, "file-store", "file-store", -1323152370);
+var B6 = new H("paradise.engine.spec", "search-index-status", "paradise.engine.spec/search-index-status", 260456094);
 var Oea = new H(null, "client-info", "client-info", 1958982504);
-var Pta = new H("room-settings.moderation", "keep-messages-long", "room-settings.moderation/keep-messages-long", 1384537687);
+var dua = new H("room-settings.moderation", "keep-messages-long", "room-settings.moderation/keep-messages-long", 1384537687);
 var rqa = new H(null, "mark-read", "mark-read", 332267257);
 var Kaa = new H(null, "conform-keys", "conform-keys", -1800041814);
 var Hqa = new H(null, "native-forum?", "native-forum?", -2064472385);
 var C6 = new H(null, "teams-voice", "teams-voice", -1849693951);
 var uO = new H(null, "scoped?", "scoped?", 1493075156);
-var Kqa = new H(
-  "fluxer-settings",
-  "revoke-other-sessions",
-  "fluxer-settings/revoke-other-sessions",
-  323340866
-);
+var Kqa = new H("fluxer-settings", "revoke-other-sessions", "fluxer-settings/revoke-other-sessions", 323340866);
 var D6 = new H("paradise.engine.spec", "id", "paradise.engine.spec/id", 266583108);
 var Mqa = new H(null, "create-threads-desc", "create-threads-desc", -1257558096);
 var Jx = new H(null, "driver-url", "driver-url", -113031090);
-var u2 = new H("paradise.shared.client.session-store", "clear-all-shell-caches!", "paradise.shared.client.session-store/clear-all-shell-caches!", 451927119);
-var Np = new H(null, "alias-of", "alias-of", -450906190);
-var E6 = new H(
-  "stream",
-  "previews",
-  "stream/previews",
-  -1112634235
+var u2 = new H(
+  "paradise.shared.client.session-store",
+  "clear-all-shell-caches!",
+  "paradise.shared.client.session-store/clear-all-shell-caches!",
+  451927119
 );
+var Np = new H(null, "alias-of", "alias-of", -450906190);
+var E6 = new H("stream", "previews", "stream/previews", -1112634235);
 var F6 = new H(null, "load-draft", "load-draft", 1737317688);
 var vqa = new H(null, "supports-servers?", "supports-servers?", 753999422);
 var wqa = new H(null, "copy-room-link", "copy-room-link", -1624764111);
 var G6 = new H(null, "view-audit-log", "view-audit-log", -589614598);
 var H6 = new H("room", "pinned-event-ids", "room/pinned-event-ids", 1901023621);
 var Nqa = new H(null, "harvest", "harvest", 586788351);
-var I6 = new Te("cljs.spec.alpha", "tuple", "cljs.spec.alpha/tuple", -415901908, null);
-var zO = new H(null, "is-encrypted?", "is-encrypted?", -1801018432);
+var I6 = new Te(
+  "cljs.spec.alpha",
+  "tuple",
+  "cljs.spec.alpha/tuple",
+  -415901908,
+  null
+);
+var DO = new H(null, "is-encrypted?", "is-encrypted?", -1801018432);
 var J6 = new H(null, "paginate-space", "paginate-space", -2143314894);
 var K6 = new H(null, "social-tab", "social-tab", -1107045241);
 var Ui = new H(null, "error", "error", -978969032);
 var RK = new H(null, "live", "live", -1610148039);
 var L6 = new H(null, "send-voice-message", "send-voice-message", -225487358);
 var Oqa = new H("fluxer-settings", "request-harvest", "fluxer-settings/request-harvest", 333999313);
-var Qqa = new H(null, "manage-roles-desc", "manage-roles-desc", -346641005);
-var Aqa = new Te(null, "p1__23005#", "p1__23005#", -1721773750, null);
-var M6 = new H(
-  "manifest",
-  "description",
-  "manifest/description",
-  -1558006865
+var Qqa = new H(
+  null,
+  "manage-roles-desc",
+  "manage-roles-desc",
+  -346641005
 );
+var Aqa = new Te(null, "p1__23005#", "p1__23005#", -1721773750, null);
+var M6 = new H("manifest", "description", "manifest/description", -1558006865);
 var RR = new H(null, "waiting", "waiting", 895906735);
 var N6 = new H("calling", "native-driver", "calling/native-driver", -968946472);
-var Kha = new H(null, "allow-self-role-change?", "allow-self-role-change?", 655929139);
+var Oha = new H(null, "allow-self-role-change?", "allow-self-role-change?", 655929139);
 var O6 = new H("auth-challenge", "input", "auth-challenge/input", 470324535);
 var mf = new H(null, "args", "args", 1315556576);
 var Bqa = new H(null, "sender-clan-tag", "sender-clan-tag", -1491544549);
@@ -27628,16 +27494,11 @@ var uP = new H(null, "discriminator", "discriminator", -1267549858);
 var pB = new H(null, "raw-url", "raw-url", -1085191716);
 var yL = new H(null, "pct", "pct", 1209357649);
 var Mca = new H(null, "suppressed", "suppressed", -5041288);
-var wQ = new H(null, "display_name", "display_name", -1494335013);
+var FQ = new H(null, "display_name", "display_name", -1494335013);
 var cfa = new H(null, "isNotification", "isNotification", -1979327074);
 var OP = new H(null, "policy", "policy", 902736495);
-var Qta = new H(null, "!active-user-id", "!active-user-id", 2006380014);
-var YD = new H(
-  null,
-  "space",
-  "space",
-  348133475
-);
+var eua = new H(null, "!active-user-id", "!active-user-id", 2006380014);
+var YD = new H(null, "space", "space", 348133475);
 var Q6 = new Te(null, "notifications-edn", "notifications-edn", 1135922185, null);
 var Cga = new H(null, "pending?", "pending?", -2133618792);
 var Mba = new H(null, "cache?", "cache?", -1601953949);
@@ -27648,8 +27509,8 @@ var iq = new H(null, "list", "list", 765357683);
 var T6 = new H("room", "membership", "room/membership", 257997144);
 var CD = new H(null, "platform", "platform", -1086422114);
 var Tqa = new H("clank.platform.storage", "storage-host-bridge", "clank.platform.storage/storage-host-bridge", 1903721989);
-var Zta = new H("room-settings.perms", "mention-everyone-desc", "room-settings.perms/mention-everyone-desc", 1882129054);
-var $ta = new H("settings.profile", "display-name-placeholder", "settings.profile/display-name-placeholder", 1034691067);
+var fua = new H("room-settings.perms", "mention-everyone-desc", "room-settings.perms/mention-everyone-desc", 1882129054);
+var gua = new H("settings.profile", "display-name-placeholder", "settings.profile/display-name-placeholder", 1034691067);
 var U6 = new H(null, "discord-dave", "discord-dave", 1192204640);
 var Wqa = new H(null, "deafen-members-desc", "deafen-members-desc", 2407816);
 var Iqa = new H(null, "exports", "exports", -745008272);
@@ -27668,8 +27529,8 @@ var Y6 = new H(
 );
 var $p = new H(null, "value", "value", 305978217);
 var su = new H(null, "min-level", "min-level", 1634684919);
-var cua = new H(null, "text-only?", "text-only?", 874713960);
-var Jha = new H("room-settings.moderation", "lead", "room-settings.moderation/lead", 637234008);
+var hua = new H(null, "text-only?", "text-only?", 874713960);
+var Nha = new H("room-settings.moderation", "lead", "room-settings.moderation/lead", 637234008);
 var Z6 = new H("member", "avatar-url", "member/avatar-url", 42625455);
 var Lqa = new H(null, "default-encrypted?", "default-encrypted?", 1430712290);
 var $6 = new H("thread", "reply-count", "thread/reply-count", 1327031833);
@@ -27680,13 +27541,13 @@ var b7 = new H("timeline", "reactions", "timeline/reactions", -548135971);
 var ara = new H("navigation.actions", "mark-read", "navigation.actions/mark-read", 1136340830);
 var QD = new H(null, "self-deaf", "self-deaf", 1147896977);
 var c7 = new H("dm-pop", "id", "dm-pop/id", 478507815);
-var gfa = new H(null, "messagePreview", "messagePreview", -312672248);
-var d7 = new H(
-  "search-idx",
-  "running?",
-  "search-idx/running?",
-  1472886845
+var gfa = new H(
+  null,
+  "messagePreview",
+  "messagePreview",
+  -312672248
 );
+var d7 = new H("search-idx", "running?", "search-idx/running?", 1472886845);
 var uz = new H(null, "trace", "trace", -1082747415);
 var Pqa = new H("cljs.spec.alpha", "pred", "cljs.spec.alpha/pred", -798342594);
 var BE = new H(null, "isSpace", "isSpace", -582636123);
@@ -27694,48 +27555,53 @@ var DD = new H(null, "session_id", "session_id", 1584799627);
 var bra = new H(null, "bridging-context", "bridging-context", -1246734306);
 var ir = new Te(null, "keyword", "keyword", -1843046022, null);
 var rr = new H(null, "disallow", "disallow", -861898595);
-var G2 = new H(null, "avatar_decoration_data", "avatar_decoration_data", -989546760);
-var dua = new H("room-settings.perms", "stream-video-desc", "room-settings.perms/stream-video-desc", 90459279);
+var G2 = new H(
+  null,
+  "avatar_decoration_data",
+  "avatar_decoration_data",
+  -989546760
+);
+var iua = new H("room-settings.perms", "stream-video-desc", "room-settings.perms/stream-video-desc", 90459279);
 var Sqa = new Te("cljs.core", "set?", "cljs.core/set?", -1176684971, null);
 var yG = new H(null, "ignored?", "ignored?", 1968704707);
 var Bx = new H(null, "room-id", "room-id", -400380425);
 var dra = new H("call", "init-widget", "call/init-widget", -1230905615);
 var f7 = new H("stream", "rooms", "stream/rooms", 73022560);
 var gra = new H(null, "empty-states", "empty-states", -463479665);
-var tD = new H(null, "login-id", "login-id", -227567989);
-var Qca = new H(
+var tD = new H(
   null,
-  "sampled",
-  "sampled",
-  -1590460609
+  "login-id",
+  "login-id",
+  -227567989
 );
+var Qca = new H(null, "sampled", "sampled", -1590460609);
 var g7 = new Te(null, "room-id", "room-id", 1240151102, null);
-var eua = new H(null, "auto-open?", "auto-open?", -1195430036);
+var jua = new H(null, "auto-open?", "auto-open?", -1195430036);
 var h7 = new H(null, "action", "action", -811238024);
 var jra = new H(null, "worker-data", "worker-data", -1211259903);
-var fua = new H(null, "delay-ms", "delay-ms", -59253516);
+var kua = new H(null, "delay-ms", "delay-ms", -59253516);
 var i7 = new H("member", "avatar-decoration", "member/avatar-decoration", -41486403);
 var yA = new H(null, "close-on-prefix", "close-on-prefix", 54608304);
-var j7 = new H(null, "profile-schema", "profile-schema", -522828557);
-var Sca = new H(
+var j7 = new H(
   null,
-  "vol_",
-  "vol_",
-  -461594303
+  "profile-schema",
+  "profile-schema",
+  -522828557
 );
+var Sca = new H(null, "vol_", "vol_", -461594303);
 var mra = new H(null, "ungroup", "ungroup", -1629254184);
-var rha = new H("room-settings.roles", "hoist-desc", "room-settings.roles/hoist-desc", 198538806);
+var vha = new H("room-settings.roles", "hoist-desc", "room-settings.roles/hoist-desc", 198538806);
 var ufa = new H("room-settings.tabs", "permissions", "room-settings.tabs/permissions", -489046804);
 var k7 = new H("notif-toggle", "label", "notif-toggle/label", 1261076673);
 var l7 = new H("arg", "space-id", "arg/space-id", -1183745410);
 var DC = new H(null, "circuit-config", "circuit-config", -1528525819);
-var nra = new H(null, "category-id", "category-id", 1171211503);
-var cF = new H(
+var nra = new H(
   null,
-  "space-id",
-  "space-id",
-  -1184098216
+  "category-id",
+  "category-id",
+  1171211503
 );
+var cF = new H(null, "space-id", "space-id", -1184098216);
 var m7 = new H(null, "use-external-emojis", "use-external-emojis", -1801358063);
 var n7 = new H("paradise.engine.spec", "source", "paradise.engine.spec/source", 1196281469);
 var $qa = new Te("cljs.spec.alpha", "conformer", "cljs.spec.alpha/conformer", 2140085535, null);
@@ -27743,69 +27609,73 @@ var qra = new H(null, "lurker", "lurker", 1606248054);
 var $R = new H(null, "login", "login", 55217519);
 var AE = new H(null, "is-space?", "is-space?", 1147141193);
 var sra = new H(null, "qr_uri", "qr_uri", -1779004136);
-var HI = new H(null, "animated", "animated", 129318795);
-var mfa = new H(
+var HI = new H(
   null,
-  "voice_states",
-  "voice_states",
-  -1126703613
+  "animated",
+  "animated",
+  129318795
 );
-var gua = new H(null, "mutual_friends", "mutual_friends", -1425310660);
+var mfa = new H(null, "voice_states", "voice_states", -1126703613);
+var lua = new H(null, "mutual_friends", "mutual_friends", -1425310660);
 var o7 = new Te("cljs.spec.alpha", "nilable", "cljs.spec.alpha/nilable", 1628308748, null);
 var TR = new H(null, "expired", "expired", 917709975);
 var Bea = new H(null, "retry_after", "retry_after", 1236499010);
 var ura = new H(null, "is-forum", "is-forum", -1761424072);
 var era = new Te(null, "stream-event-spec", "stream-event-spec", -1050854978, null);
-var fra = new H(null, "suspend-session", "suspend-session", 999127362);
-var cS = new H(null, "gid", "gid", -714078321);
-var Nha = new H(
+var fra = new H(
   null,
-  "channel-id",
-  "channel-id",
-  138191095
+  "suspend-session",
+  "suspend-session",
+  999127362
 );
+var bS = new H(null, "gid", "gid", -714078321);
+var Sha = new H(null, "channel-id", "channel-id", 138191095);
 var xra = new H("net", "on-proxy-ready!", "net/on-proxy-ready!", 1529574128);
 var Tw = new H(null, "run-form", "run-form", 405647397);
 var VD = new H(null, "groups", "groups", -136896102);
 var vx = new H(null, "warn", "warn", -436710552);
 var p7 = new H("paradise.engine.spec", "rpc-ret-base", "paradise.engine.spec/rpc-ret-base", 1947316411);
 var q7 = new H(null, "ban-member", "ban-member", 1374156967);
-var hua = new H("container.member-actions", "kick", "container.member-actions/kick", 2054753981);
-var ira = new Te(
-  null,
-  "integer",
-  "integer",
-  1035809817,
-  null
+var mua = new H(
+  "container.member-actions",
+  "kick",
+  "container.member-actions/kick",
+  2054753981
 );
+var ira = new Te(null, "integer", "integer", 1035809817, null);
 var r7 = new H("auth-challenge", "expires-at", "auth-challenge/expires-at", 1341322180);
-var iua = new H("room-settings.perms.groups", "membership", "room-settings.perms.groups/membership", -1234429035);
+var nua = new H("room-settings.perms.groups", "membership", "room-settings.perms.groups/membership", -1234429035);
 var XN = new H(null, "highlight-count", "highlight-count", -1134070777);
 var Bra = new H(null, "totp_secret", "totp_secret", 1859803883);
 var CJ = new H(null, "is-voice?", "is-voice?", -2092828895);
 var Lo = new H(null, "gfn", "gfn", 791517474);
-var s7 = new H("stream", "removals", "stream/removals", 769102260);
+var s7 = new H(
+  "stream",
+  "removals",
+  "stream/removals",
+  769102260
+);
 var lra = new H(null, "hidden?", "hidden?", 1339691380);
-var jha = new H(null, "raw-allow", "raw-allow", -105555107);
+var nha = new H(null, "raw-allow", "raw-allow", -105555107);
 var t7 = new H(null, "send-attachments", "send-attachments", 187151418);
 var u7 = new H(null, "web-worker", "web-worker", 1992695369);
 var Cra = new H(null, "container", "container", -1736937707);
-var jua = new H(null, "sskSeed", "sskSeed", -515204701);
+var oua = new H(null, "sskSeed", "sskSeed", -515204701);
 var VK = new H(null, "root-event", "root-event", -1910319581);
 var fp = new H("cljs.spec.alpha", "cpred", "cljs.spec.alpha/cpred", -693471218);
 var v7 = new H("timeline", "is-own?", "timeline/is-own?", 25660262);
-var ora = new H(
-  null,
-  "fetch-room-membership",
-  "fetch-room-membership",
-  -84978039
-);
+var ora = new H(null, "fetch-room-membership", "fetch-room-membership", -84978039);
 var w7 = new H("room-config", "can-edit?", "room-config/can-edit?", -1006052092);
 var x7 = new H("paradise.engine.spec", "events", "paradise.engine.spec/events", -650393831);
 var pra = new H(null, "session-config", "session-config", 1703331433);
 var VC = new H(null, "get", "get", 1683182755);
 var xI = new H(null, "emoji-target-id", "emoji-target-id", 958876789);
-var i3 = new H("paradise.shared.client.session-store", "clear-session!", "paradise.shared.client.session-store/clear-session!", 619098796);
+var i3 = new H(
+  "paradise.shared.client.session-store",
+  "clear-session!",
+  "paradise.shared.client.session-store/clear-session!",
+  619098796
+);
 var Gk = new H(null, "transport", "transport", -649001056);
 var GR = new H(null, "qr-data", "qr-data", -504970292);
 var z7 = new H(null, "leave", "leave", 1022579443);
@@ -27813,27 +27683,22 @@ var Era = new H(null, "portable-only?", "portable-only?", -439765223);
 var sE = new H(null, "color", "color", 1011675173);
 var rra = new H("net", "clear-websocket!", "net/clear-websocket!", 1179310574);
 var Cz = new H(null, "next-probe-ms", "next-probe-ms", -1302093230);
-var kua = new H(null, "icon_url", "icon_url", 2094625563);
+var lta = new H(null, "icon_url", "icon_url", 2094625563);
 var A7 = new H(null, "get-permissions-panel", "get-permissions-panel", -1768471172);
 var zca = new H(null, "xfn", "xfn", 538978120);
-var ZH = new H(
-  "room-settings",
-  "overview-space-desc",
-  "room-settings/overview-space-desc",
-  -1241290544
-);
+var ZH = new H("room-settings", "overview-space-desc", "room-settings/overview-space-desc", -1241290544);
 var B7 = new H("member", "nameplate", "member/nameplate", 408260970);
 var jS = new H(null, "namespaced-handlers", "namespaced-handlers", 55631923);
 var cJ = new H(null, "proxy_url", "proxy_url", 1388112911);
 var QF = new H(null, "mute", "mute", 1151223646);
 var Gra = new H(null, "regenerate?", "regenerate?", 1060710448);
-var lua = new H("room-settings.perms", "change-nickname-desc", "room-settings.perms/change-nickname-desc", 812005999);
-var kha = new H(
-  null,
-  "my-power-level",
-  "my-power-level",
-  -679698150
+var pua = new H(
+  "room-settings.perms",
+  "change-nickname-desc",
+  "room-settings.perms/change-nickname-desc",
+  812005999
 );
+var oha = new H(null, "my-power-level", "my-power-level", -679698150);
 var vra = new H(null, "spoiler?", "spoiler?", -1657038115);
 var jq = new H(null, "vector", "vector", 1902966158);
 var C7 = new Te(null, "profile", "profile", 1094567653, null);
@@ -27842,65 +27707,54 @@ var RD = new H(null, "self-video", "self-video", 2028477666);
 var wra = new H(null, "qr-bytes", "qr-bytes", -948517101);
 var Jra = new H(null, "codes", "codes", -760505543);
 var E7 = new H(null, "toggle-pin", "toggle-pin", -2052793827);
-var gB = new H(
-  "proxy",
-  "open-auth-popup!",
-  "proxy/open-auth-popup!",
-  139122282
-);
+var gB = new H("proxy", "open-auth-popup!", "proxy/open-auth-popup!", 139122282);
 var F7 = new H("manifest", "shadow-module", "manifest/shadow-module", 1757296701);
 var hda = new H(null, "preamble-fn", "preamble-fn", -900320209);
 var yra = new H("paradise.engine.spec", "ret-search-directory", "paradise.engine.spec/ret-search-directory", -284238038);
 var FE = new H(null, "roles", "roles", 143379530);
 var np = new H("cljs.spec.alpha", "accept", "cljs.spec.alpha/accept", 370988198);
 var G7 = new Te("cljs.core", "keyword?", "cljs.core/keyword?", 713156450, null);
-var qG = new H(null, "username", "username", 1605666410);
-var Hda = new H(
+var qG = new H(
   null,
-  "authFn",
-  "authFn",
-  991203282
+  "username",
+  "username",
+  1605666410
 );
+var Hda = new H(null, "authFn", "authFn", 991203282);
 var lx = new H(null, "time", "time", 1385887882);
 var Nea = new H(null, "is_current", "is_current", -200949720);
 var Kra = new H(null, "gap", "gap", 80255254);
-var mua = new H("room-settings.perms", "manage-nicknames", "room-settings.perms/manage-nicknames", -499646157);
+var qua = new H("room-settings.perms", "manage-nicknames", "room-settings.perms/manage-nicknames", -499646157);
 var Qra = new H(null, "result", "result", 1415092211);
 var qaa = new H(null, "factory", "factory", 63933746);
 var IK = new H(null, "edited_timestamp", "edited_timestamp", 905901180);
-var Rt = new H("default", "console", "default/console", -1389954628);
-var H7 = new H(
-  "paradise.engine.spec",
-  "ret-room-notifications",
-  "paradise.engine.spec/ret-room-notifications",
-  2102222145
+var Rt = new H(
+  "default",
+  "console",
+  "default/console",
+  -1389954628
 );
+var H7 = new H("paradise.engine.spec", "ret-room-notifications", "paradise.engine.spec/ret-room-notifications", 2102222145);
 var afa = new H(null, "locked", "locked", -1658763820);
 var Rra = new H("navigation.room-list.filters", "friends", "navigation.room-list.filters/friends", 1992468211);
 var Fo = new H(null, "opt", "opt", -794706369);
 var Fba = new H(null, "msecs", "msecs", 1711980553);
 var sda = new H(null, "wasm", "wasm", -969992002);
-var nua = new H(null, "nick-changed?", "nick-changed?", 1176994545);
-var eha = new H(null, "everyone?", "everyone?", 2052946261);
-var Waa = new Te(
-  "cljs.core",
-  "ExceptionInfo",
-  "cljs.core/ExceptionInfo",
-  701839050,
-  null
-);
+var rua = new H(null, "nick-changed?", "nick-changed?", 1176994545);
+var iha = new H(null, "everyone?", "everyone?", 2052946261);
+var Waa = new Te("cljs.core", "ExceptionInfo", "cljs.core/ExceptionInfo", 701839050, null);
 var dR = new H(null, "homeserverUrl", "homeserverUrl", 1490673264);
-var oua = new H("room-settings.perms", "manage-channels-desc", "room-settings.perms/manage-channels-desc", 1522285895);
+var sua = new H("room-settings.perms", "manage-channels-desc", "room-settings.perms/manage-channels-desc", 1522285895);
 var zf = new H(null, "adapters", "adapters", -1589387507);
 var I7 = new H("profile-schema", "live-url-preview?", "profile-schema/live-url-preview?", -119778840);
 var Ura = new H(null, "download_url", "download_url", -2115471203);
-var J7 = new H(null, "update-room-permissions", "update-room-permissions", 1899726584);
-var Yra = new H(
-  "fluxer-settings",
-  "disable-account",
-  "fluxer-settings/disable-account",
-  -1579764459
+var J7 = new H(
+  null,
+  "update-room-permissions",
+  "update-room-permissions",
+  1899726584
 );
+var Yra = new H("fluxer-settings", "disable-account", "fluxer-settings/disable-account", -1579764459);
 var $ra = new H(null, "manage-messages-desc", "manage-messages-desc", 1458149805);
 var K7 = new H(null, "clear-all-pushers", "clear-all-pushers", -718587937);
 var Ts = new H(null, "last", "last", 1105735132);
@@ -27908,57 +27762,52 @@ var SM = new H(null, "uploaded_filename", "uploaded_filename", 1311051758);
 var Yfa = new H(null, "grid-row", "grid-row", -1737175087);
 var L7 = new H(null, "servers", "servers", 1881102005);
 var M7 = new H("member", "clan-tag", "member/clan-tag", -1358915204);
-var IS = new H(
-  null,
-  "can-deafen-members?",
-  "can-deafen-members?",
-  -1296976749
-);
+var mS = new H(null, "can-deafen-members?", "can-deafen-members?", -1296976749);
 var Ira = new Te("taoensso.telemere.utils", "uid-fn", "taoensso.telemere.utils/uid-fn", 790130699, null);
 var N7 = new H("paradise.shared.client.session-store", "slim-timeline-snapshot", "paradise.shared.client.session-store/slim-timeline-snapshot", 2055367794);
 var $H = new H(null, "tabs", "tabs", -779855354);
 var asa = new H(null, "permissions-desc", "permissions-desc", -1505485063);
 var JG = new H(null, "isMarkedUnread", "isMarkedUnread", 77825428);
-var O7 = new H("member", "is-owner?", "member/is-owner?", -1715031091);
-var pua = new H(
-  "room-settings.perms",
-  "send-in-threads-desc",
-  "room-settings.perms/send-in-threads-desc",
-  818875050
+var O7 = new H(
+  "member",
+  "is-owner?",
+  "member/is-owner?",
+  -1715031091
 );
+var tua = new H("room-settings.perms", "send-in-threads-desc", "room-settings.perms/send-in-threads-desc", 818875050);
 var P7 = new H("notif-ev", "avatar-url", "notif-ev/avatar-url", 634820443);
 var Q7 = new H(null, "chat", "chat", -518268339);
 var Lra = new H(null, "get-client-context", "get-client-context", -477395803);
 var R7 = new H(null, "create-poll", "create-poll", 478713308);
 var Dba = new H(null, "formatter", "formatter", -483008823);
 var Oca = new H(null, "rate-limited", "rate-limited", 1069945372);
-var Mra = new H(null, "mobile", "mobile", 1403078170);
-var Nra = new H(
+var Mra = new H(
   null,
-  "display-name-style",
-  "display-name-style",
-  -807113489
+  "mobile",
+  "mobile",
+  1403078170
 );
+var Nra = new H(null, "display-name-style", "display-name-style", -807113489);
 var S7 = new H("stream", "payload", "stream/payload", -717356092);
 var csa = new H("container.header", "pinned-messages", "container.header/pinned-messages", 772348144);
 var Pra = new H(null, "room-profile-schema-edn", "room-profile-schema-edn", 1576734177);
 var vea = new H(null, "media", "media", -1066138403);
 var gga = new H(null, "root-sender", "root-sender", 1348258605);
 var vR = new H(null, "profile-hydrated?", "profile-hydrated?", -1117973876);
-var qua = new H(null, "proxy?", "proxy?", -462626792);
+var uua = new H(
+  null,
+  "proxy?",
+  "proxy?",
+  -462626792
+);
 var YQ = new H(null, "send-messages", "send-messages", 2076180917);
 var Gl = new H(null, "alt-impl", "alt-impl", 670969595);
 var A3 = new H("paradise.shared.client.session-store", "load-sessions", "paradise.shared.client.session-store/load-sessions", 1859284863);
 var U7 = new H("notif-toggle", "disabled?", "notif-toggle/disabled?", -2115327508);
 var V7 = new H("thread", "root-event-id", "thread/root-event-id", -1571977977);
-var Aha = new H("room-settings.perms", "overrides-heading", "room-settings.perms/overrides-heading", -1166783215);
+var Eha = new H("room-settings.perms", "overrides-heading", "room-settings.perms/overrides-heading", -1166783215);
 var fsa = new H(null, "mfa-enabled?", "mfa-enabled?", -1601931381);
-var rua = new H(
-  null,
-  "extract-raw",
-  "extract-raw",
-  1824319671
-);
+var vua = new H(null, "extract-raw", "extract-raw", 1824319671);
 var eu = new H(null, "okay", "okay", 675029136);
 var iA = new H(null, "matchPrefix", "matchPrefix", -1883979892);
 var W7 = new H("profile", "sub-id", "profile/sub-id", -430986489);
@@ -27966,35 +27815,35 @@ var nfa = new H("room-settings.tabs", "overview", "room-settings.tabs/overview",
 var ZM = new H(null, "data-b64", "data-b64", 1208670554);
 var $K = new H(null, "users", "users", -713552705);
 var wE = new H(null, "avatar", "avatar", -1607499307);
-var Bq = new H(null, "pnum!", "pnum!", 837651383);
-var pu = new H(null, "error-fn", "error-fn", -171437615);
-var X7 = new H(
-  "paradise.engine.spec",
-  "ret-session-auth",
-  "paradise.engine.spec/ret-session-auth",
-  -1312617713
+var Bq = new H(
+  null,
+  "pnum!",
+  "pnum!",
+  837651383
 );
+var pu = new H(null, "error-fn", "error-fn", -171437615);
+var X7 = new H("paradise.engine.spec", "ret-session-auth", "paradise.engine.spec/ret-session-auth", -1312617713);
 var Y7 = new H("stream", "policy", "stream/policy", 1089583599);
 var Mo = new H(null, "pred-exprs", "pred-exprs", 1792271395);
 var FG = new H(null, "isBold", "isBold", -1151764210);
-var FP = new H(null, "total-count", "total-count", -1999441386);
+var JP = new H(null, "total-count", "total-count", -1999441386);
 var Z7 = new Te(null, "any?", "any?", -318999933, null);
-var UQ = new H(null, "approximate_presence_count", "approximate_presence_count", 2022506562);
+var gR = new H(null, "approximate_presence_count", "approximate_presence_count", 2022506562);
 var hq = new H(null, "string", "string", -1989541586);
 var $7 = new H("arg", "url", "arg/url", 276381740);
-var Av = new H(
-  null,
-  "hex-lowercase",
-  "hex-lowercase",
-  1090135664
-);
-var sua = new H(null, "download?", "download?", 1297744651);
+var Av = new H(null, "hex-lowercase", "hex-lowercase", 1090135664);
+var wua = new H(null, "download?", "download?", 1297744651);
 var a8 = new H("stream", "preview", "stream/preview", 1219587218);
 var b8 = new H("auth-challenge", "qr-image", "auth-challenge/qr-image", -1292151678);
 var rda = new H(null, "wasm-url", "wasm-url", 1526403604);
 var jsa = new H(null, "accounts", "accounts", -935308676);
 var Vra = new H(null, "power-levels", "power-levels", -862736583);
-var oha = new H(null, "role-rank-config", "role-rank-config", -1835859319);
+var sha = new H(
+  null,
+  "role-rank-config",
+  "role-rank-config",
+  -1835859319
+);
 var c8 = new H(null, "enabled?", "enabled?", -1376075057);
 var xH = new H(null, "preview", "preview", 451279890);
 var DF = new H(null, "starter_message_id", "starter_message_id", -245616047);
@@ -28003,14 +27852,9 @@ var JJ = new H(null, "author", "author", 2111686192);
 var mca = new H(null, "mean", "mean", -1359234715);
 var d8 = new H(null, "administrator", "administrator", -25780926);
 var e8 = new H("stream", "filters", "stream/filters", 1056208775);
-var SP = new H(null, "last-id", "last-id", -1231616450);
+var UP = new H(null, "last-id", "last-id", -1231616450);
 var Wra = new H(null, "favourite", "favourite", -821216663);
-var f8 = new H(
-  "room",
-  "is-direct?",
-  "room/is-direct?",
-  -907657866
-);
+var f8 = new H("room", "is-direct?", "room/is-direct?", -907657866);
 var qC = new H(null, "on-preload", "on-preload", 10576793);
 var Xra = new H(null, "uuid", "uuid", -2145095719);
 var g8 = new H(null, "voice-messages", "voice-messages", -1770168523);
@@ -28018,56 +27862,56 @@ var Qda = new H(null, "collision?", "collision?", 1993142223);
 var gz = new H("net", "open-auth-url!", "net/open-auth-url!", 567365025);
 var h8 = new H(null, "discord-voice", "discord-voice", 1360458029);
 var iI = new H(null, "shield", "shield", 668895336);
-var nF = new H(null, "owner_id", "owner_id", 1001956033);
-var XI = new H(null, "width", "width", -384071477);
-var xC = new H(
+var nF = new H(
   null,
-  "stickers",
-  "stickers",
-  679928454
+  "owner_id",
+  "owner_id",
+  1001956033
 );
+var XI = new H(null, "width", "width", -384071477);
+var xC = new H(null, "stickers", "stickers", 679928454);
 var ksa = new H(null, "attach-files-desc", "attach-files-desc", 2059100432);
 var i8 = new H("poll", "answer-ids", "poll/answer-ids", -151377560);
 var Ux = new H(null, "filters", "filters", 974726919);
 var j8 = new H("dm-pop", "msg-count", "dm-pop/msg-count", -1385997212);
-var wha = new H("room-settings.perms", "lead", "room-settings.perms/lead", -106735107);
+var Aha = new H("room-settings.perms", "lead", "room-settings.perms/lead", -106735107);
 var k8 = new H("room", "is-call?", "room/is-call?", 1972796290);
-var bL = new H(null, "success", "success", 1890645906);
+var bL = new H(
+  null,
+  "success",
+  "success",
+  1890645906
+);
 var EA = new H(null, "redirectOnPrefix", "redirectOnPrefix", -246354358);
 var l8 = new H("manifest", "engine-config", "manifest/engine-config", 1128563146);
 var Zra = new H(null, "divider", "divider", 1265972657);
-var hha = new H(null, "mentionable", "mentionable", 1717580257);
+var lha = new H(null, "mentionable", "mentionable", 1717580257);
 var lG = new H(null, "suppress-roles", "suppress-roles", -2128921497);
-var Oha = new H(null, "channel-name", "channel-name", -188505362);
+var Tha = new H(null, "channel-name", "channel-name", -188505362);
 var m8 = new Te(null, "string?", "string?", -1129175764, null);
-var lsa = new H("fluxer-settings", "list-connections", "fluxer-settings/list-connections", 277160320);
-var WD = new H(null, "guild_id", "guild_id", -2139504959);
-var tua = new H(
-  "social",
-  "remove-relationship",
-  "social/remove-relationship",
-  1953787464
+var lsa = new H(
+  "fluxer-settings",
+  "list-connections",
+  "fluxer-settings/list-connections",
+  277160320
 );
+var WD = new H(null, "guild_id", "guild_id", -2139504959);
+var xua = new H("social", "remove-relationship", "social/remove-relationship", 1953787464);
 var nsa = new H(null, "add-reactions-desc", "add-reactions-desc", -1478630178);
 var Sfa = new H(null, "disclosed", "disclosed", -353602647);
 var Gba = new H(null, "months", "months", -45571637);
 var osa = new H(null, "add-by-alias-rooms", "add-by-alias-rooms", 1238034295);
 var n8 = new H("room", "canSendReason", "room/canSendReason", 1731118176);
 var o8 = new H("member", "avatar-mxc", "member/avatar-mxc", -751003513);
-var Cia = new H(null, "ip_authorization_required", "ip_authorization_required", 1000593569);
+var Tia = new H(null, "ip_authorization_required", "ip_authorization_required", 1000593569);
 var xK = new H(null, "sender-id", "sender-id", -1032660135);
 var qsa = new H("net", "mount-host-proxy!", "net/mount-host-proxy!", -1621064490);
 var kH = new H(null, "mention_count", "mention_count", -750893986);
 var p8 = new H(null, "roles-permissions", "roles-permissions", 868660707);
 var esa = new H("paradise.engine.spec", "ret-i18n", "paradise.engine.spec/ret-i18n", 1431002424);
 var q8 = new H("engine-config", "capabilities", "engine-config/capabilities", -577903082);
-var Xha = new H(null, "serverProfile", "serverProfile", 658874550);
-var ssa = new H(
-  null,
-  "manage-emotes-desc",
-  "manage-emotes-desc",
-  -144464536
-);
+var fia = new H(null, "serverProfile", "serverProfile", 658874550);
+var ssa = new H(null, "manage-emotes-desc", "manage-emotes-desc", -144464536);
 var jz = new H("net", "close-auth-url!", "net/close-auth-url!", -1082291737);
 var r8 = new Te(null, "session-config", "session-config", -951104336, null);
 var usa = new H(null, "avatar-buffer-b64", "avatar-buffer-b64", 1381042397);
@@ -28075,72 +27919,73 @@ var s8 = new H(null, "forum", "forum", -1484914360);
 var t8 = new H("auth-challenge-input", "submit-label", "auth-challenge-input/submit-label", 52204865);
 var u8 = new H(null, "tags", "tags", 1771418977);
 var v8 = new Te(null, "action-id", "action-id", -87427051, null);
-var w8 = new H(
-  null,
-  "window-props",
-  "window-props",
-  -1179393877
-);
-var qha = new H("room-settings.roles", "hoist-label", "room-settings.roles/hoist-label", 297916916);
+var w8 = new H(null, "window-props", "window-props", -1179393877);
+var uha = new H("room-settings.roles", "hoist-label", "room-settings.roles/hoist-label", 297916916);
 var hI = new H(null, "bell", "bell", 419679286);
 var vsa = new H(null, "is-call", "is-call", -2116992247);
 var x8 = new Te("cljs.core", "string?", "cljs.core/string?", -2072921719, null);
 var isa = new H(null, "unmounted", "unmounted", -84871913);
 var y8 = new H(null, "toggle-reaction", "toggle-reaction", 1368365763);
-var wsa = new H(null, "creation", "creation", -309318976);
-var mL = new H(null, "append-live?", "append-live?", 1909134293);
-var z8 = new H(
-  "stream",
-  "all-spaces",
-  "stream/all-spaces",
-  -1071831377
+var wsa = new H(
+  null,
+  "creation",
+  "creation",
+  -309318976
 );
+var mL = new H(null, "append-live?", "append-live?", 1909134293);
+var z8 = new H("stream", "all-spaces", "stream/all-spaces", -1071831377);
 var Zea = new H(null, "communication_disabled_until", "communication_disabled_until", 101579745);
 var FI = new H(null, "inner", "inner", -1383171215);
 var A8 = new H("login-field", "input-mode", "login-field/input-mode", 1706280258);
 var B8 = new H("timeline", "tag", "timeline/tag", 1187899962);
 var qI = new H(null, "default-mode", "default-mode", 120209994);
 var Zba = new Te(null, "map", "map", -1282745308, null);
-var yC = new H(null, "credentials", "credentials", 1373178854);
-var uua = new H(
-  "room-settings.perms",
-  "move-members",
-  "room-settings.perms/move-members",
-  -1414741955
+var yC = new H(
+  null,
+  "credentials",
+  "credentials",
+  1373178854
 );
+var yua = new H("room-settings.perms", "move-members", "room-settings.perms/move-members", -1414741955);
 var C8 = new H(null, "version", "version", 425292698);
 var Ko = new H(null, "opt-un", "opt-un", 883442496);
 var D8 = new H(null, "redact-event", "redact-event", -1456941777);
-var vua = new H(null, "headphones", "headphones", 224876947);
+var zua = new H(null, "headphones", "headphones", 224876947);
 var E8 = new H(null, "update-room-config", "update-room-config", 664165606);
-var Pga = new H(null, "device", "device", 1817743352);
+var Sga = new H(null, "device", "device", 1817743352);
 var F8 = new Te(null, "url", "url", 1916828573, null);
-var G8 = new Te("cljs.spec.alpha", "keys", "cljs.spec.alpha/keys", 1109346032, null);
-var LQ = new H(null, "is-unicode?", "is-unicode?", -1282740563);
-var Bsa = new H(
-  null,
-  "overview-room-desc",
-  "overview-room-desc",
-  -1765927579
+var G8 = new Te(
+  "cljs.spec.alpha",
+  "keys",
+  "cljs.spec.alpha/keys",
+  1109346032,
+  null
 );
+var MQ = new H(null, "is-unicode?", "is-unicode?", -1282740563);
+var Bsa = new H(null, "overview-room-desc", "overview-room-desc", -1765927579);
 var H8 = new H("call", "leave-sfu", "call/leave-sfu", 422059412);
 var I8 = new H("login-register", "label", "login-register/label", 726063291);
 var Csa = new H(null, "on-click", "on-click", 1632826543);
 var J8 = new H(null, "manage-guild", "manage-guild", 303205426);
-var wua = new H("settings.profile", "bio-placeholder", "settings.profile/bio-placeholder", -1410817497);
-var qF = new H(null, "flags", "flags", 1775418075);
-var K8 = new H(
-  "paradise.engine.spec",
-  "virtual-timeline-item",
-  "paradise.engine.spec/virtual-timeline-item",
-  1914373501
+var Aua = new H("settings.profile", "bio-placeholder", "settings.profile/bio-placeholder", -1410817497);
+var qF = new H(
+  null,
+  "flags",
+  "flags",
+  1775418075
 );
+var K8 = new H("paradise.engine.spec", "virtual-timeline-item", "paradise.engine.spec/virtual-timeline-item", 1914373501);
 var L8 = new H("member", "display-name", "member/display-name", 1796725597);
 var IJ = new H(null, "video?", "video?", 1029887787);
 var M8 = new H("room", "unread-messages-count", "room/unread-messages-count", 741953069);
-var Tga = new H(null, "merged_members", "merged_members", 703142364);
+var Zga = new H(null, "merged_members", "merged_members", 703142364);
 var Bda = new H("dom", "create-object-url!", "dom/create-object-url!", -1372839654);
-var psa = new H(null, "block-user", "block-user", -201048593);
+var psa = new H(
+  null,
+  "block-user",
+  "block-user",
+  -201048593
+);
 var N8 = new H(null, "get-url-preview", "get-url-preview", -186867448);
 var Esa = new H(null, "category", "category", -593092832);
 var O8 = new H("call", "start-crypto-driver", "call/start-crypto-driver", 256267417);
@@ -28149,156 +27994,167 @@ var cq = new H(null, "file", "file", -1269645878);
 var cB = new H(null, "capture-auth?", "capture-auth?", 705774389);
 var rsa = new H(null, "fetch-user-mutuals", "fetch-user-mutuals", 1001079949);
 var Xr = new H("rl", "peek", "rl/peek", -291391771);
-var oR = new H(null, "accent_color", "accent_color", -1021684484);
-var yO = new H(null, "is-public?", "is-public?", -408761045);
-var P8 = new H(null, "textarea", "textarea", -650375824);
-var xua = new H(
-  "room-settings.perms",
-  "connect-voice",
-  "room-settings.perms/connect-voice",
-  866140827
+var oR = new H(
+  null,
+  "accent_color",
+  "accent_color",
+  -1021684484
 );
+var zO = new H(null, "is-public?", "is-public?", -408761045);
+var P8 = new H(null, "textarea", "textarea", -650375824);
+var Bua = new H("room-settings.perms", "connect-voice", "room-settings.perms/connect-voice", 866140827);
 var tsa = new H("arg", "enabled?", "arg/enabled?", -1376109131);
 var Q8 = new H(null, "manage-messages", "manage-messages", 348155503);
 var Jsa = new H(null, "is-call-room?", "is-call-room?", -1341806035);
 var Psa = new H(null, "dl-frame", "dl-frame", -1500057060);
 var cL = new H(null, "in-reply-to", "in-reply-to", -777887494);
-var BH = new H(null, "topic", "topic", -1960480691);
+var BH = new H(
+  null,
+  "topic",
+  "topic",
+  -1960480691
+);
 var eG = new H(null, "channel-overrides", "channel-overrides", 413622226);
 var bK = new H(null, "thread-id", "thread-id", 895608538);
 var R8 = new H(null, "default-response", "default-response", 1462607347);
 var nQ = new H(null, "can-ban?", "can-ban?", 1821199562);
-var yua = new H("room-settings.moderation", "delete-7d", "room-settings.moderation/delete-7d", 1609432409);
+var Cua = new H("room-settings.moderation", "delete-7d", "room-settings.moderation/delete-7d", 1609432409);
 var zea = new H(null, "webapp", "webapp", 863571790);
 var S8 = new H("room", "highlight-count", "room/highlight-count", -1130630034);
-var xsa = new Te(null, "queue", "queue", -1198599890, null);
-var iha = new H(null, "raw-deny", "raw-deny", 2074762135);
-var zua = new H(
-  "room-settings.perms",
-  "kick-members-desc",
-  "room-settings.perms/kick-members-desc",
-  1401256526
+var xsa = new Te(
+  null,
+  "queue",
+  "queue",
+  -1198599890,
+  null
 );
+var mha = new H(null, "raw-deny", "raw-deny", 2074762135);
+var Dua = new H("room-settings.perms", "kick-members-desc", "room-settings.perms/kick-members-desc", 1401256526);
 var RF = new H(null, "mentions", "mentions", -1355741087);
 var zsa = new Te("s", "or", "s/or", 1876282981, null);
 var Ysa = new H("rooms", "copy-link", "rooms/copy-link", -1742008234);
 var Zsa = new H(null, "session_id_hashes", "session_id_hashes", 1701363282);
-var Aua = new H("room-settings.perms", "change-nickname", "room-settings.perms/change-nickname", 1391756409);
-var T8 = new H("stream", "thread-id", "stream/thread-id", 2052495450);
+var Eua = new H("room-settings.perms", "change-nickname", "room-settings.perms/change-nickname", 1391756409);
+var T8 = new H(
+  "stream",
+  "thread-id",
+  "stream/thread-id",
+  2052495450
+);
 var I3 = new H(null, "asset", "asset", -280274466);
 var V8 = new Te("cljs.core", "type", "cljs.core/type", -821761154, null);
 var W8 = new H("stream", "root-event", "stream/root-event", -1303115869);
 var La = new H(null, "meta", "meta", 1499536964);
 var bta = new H(null, "group-name-label", "group-name-label", 1531303348);
-var Bua = new H(null, "og:title", "og:title", -877549447);
+var Fua = new H(null, "og:title", "og:title", -877549447);
 var Fsa = new Te("cljs.core", "cond", "cljs.core/cond", 2005388338, null);
-var X8 = new Te("paradise.engine.spec", "non-blank-string?", "paradise.engine.spec/non-blank-string?", 640971536, null);
-var tO = new H(null, "kv-store", "kv-store", 869032614);
-var Y8 = new H(
+var X8 = new Te(
   "paradise.engine.spec",
-  "space-layout",
-  "paradise.engine.spec/space-layout",
-  1860524041
+  "non-blank-string?",
+  "paradise.engine.spec/non-blank-string?",
+  640971536,
+  null
 );
+var tO = new H(null, "kv-store", "kv-store", 869032614);
+var Y8 = new H("paradise.engine.spec", "space-layout", "paradise.engine.spec/space-layout", 1860524041);
 var S3 = new H("paradise.shared.client.session-store", "slim-room-security", "paradise.shared.client.session-store/slim-room-security", 1120473225);
 var Z8 = new Te(null, "token", "token", 429068312, null);
 var yJ = new H(null, "w", "w", 354169001);
 var vO = new H(null, "v", "v", 21465059);
 var vG = new H(null, "suppress_roles", "suppress_roles", 274772192);
-var aha = new H(null, "s", "s", 1705939918);
+var eha = new H(null, "s", "s", 1705939918);
 var Gsa = new H(null, "lastMessageTs", "lastMessageTs", 1215397026);
-var $ga = new H(null, "t", "t", -1397832519);
+var dha = new H(null, "t", "t", -1397832519);
 var Ps = new H(null, "n", "n", 562130025);
-var $8 = new H(
-  "room",
-  "recipient-avatars",
-  "room/recipient-avatars",
-  329313028
-);
+var $8 = new H("room", "recipient-avatars", "room/recipient-avatars", 329313028);
 var gx = new H(null, "run-val", "run-val", -304326520);
 var a9 = new H("profile", "bio", "profile/bio", 456048111);
-var Cua = new H(null, "banner-buffer", "banner-buffer", -927931588);
+var Gua = new H(null, "banner-buffer", "banner-buffer", -927931588);
 var b9 = new H("auth-challenge-input", "placeholder", "auth-challenge-input/placeholder", -2089671870);
 var Isa = new H(null, "Q", "Q", 663320520);
-var c9 = new H("calling", "driver-script", "calling/driver-script", -1042028949);
-var xia = new H(null, "m", "m", 1632677161);
-var zJ = new H(null, "h", "h", 1109658740);
-var kQ = new H(
-  null,
-  "can-assign-roles?",
-  "can-assign-roles?",
-  1478275
+var c9 = new H(
+  "calling",
+  "driver-script",
+  "calling/driver-script",
+  -1042028949
 );
+var Kia = new H(null, "m", "m", 1632677161);
+var zJ = new H(null, "h", "h", 1109658740);
+var kQ = new H(null, "can-assign-roles?", "can-assign-roles?", 1478275);
 var Eea = new H(null, "mfa-methods", "mfa-methods", 1390463244);
 var d9 = new H("manifest", "plugins", "manifest/plugins", 2036855080);
 var TD = new H(null, "d", "d", 1972142424);
 var Raa = new H(null, "_", "_", 1453416199);
 var Gda = new H(null, "baseUrl", "baseUrl", 122264109);
 var e9 = new H(null, "reorder-roles", "reorder-roles", -948757342);
-var Xo = new H(null, "opt-specs", "opt-specs", -384905450);
+var Xo = new H(
+  null,
+  "opt-specs",
+  "opt-specs",
+  -384905450
+);
 var f9 = new H(null, "config-edn", "config-edn", 86769108);
 var pg = new H(null, "host", "host", -1558485167);
-var Dua = new H(
-  null,
-  "og:site_name",
-  "og:site_name",
-  -1090946526
-);
+var Hua = new H(null, "og:site_name", "og:site_name", -1090946526);
 var Ksa = new H(null, "M", "M", -1755742206);
 var Lsa = new H(null, "L", "L", -1038307519);
 var g9 = new H("paradise.engine.spec", "recovery-state", "paradise.engine.spec/recovery-state", 1246669989);
 var BK = new H(null, "author_id", "author_id", 1568127108);
 var Msa = new H(null, "H", "H", -938148327);
 var Nsa = new H(null, "direct", "direct", -1775717856);
-var h9 = new H(null, "delete-emote", "delete-emote", -174879378);
-var Osa = new H("paradise.engine.spec", "nullable-string", "paradise.engine.spec/nullable-string", -1123348061);
-var ita = new H(
+var h9 = new H(
   null,
-  "hit",
-  "hit",
-  1909257382
+  "delete-emote",
+  "delete-emote",
+  -174879378
 );
+var Osa = new H("paradise.engine.spec", "nullable-string", "paradise.engine.spec/nullable-string", -1123348061);
+var ita = new H(null, "hit", "hit", 1909257382);
 var Qsa = new H(null, "thresholds", "thresholds", -1092760139);
 var Dz = new H(null, "last-error", "last-error", 1848699973);
 var WR = new H(null, "email", "email", 1415816706);
 var Rsa = new H(null, "show-encryption?", "show-encryption?", -155868941);
 var Ssa = new H(null, "autocomplete", "autocomplete", 1041133913);
 var i9 = new H(null, "cleanup-thread", "cleanup-thread", -1583976828);
-var j9 = new H(null, "recover-session", "recover-session", 1786790937);
-var k9 = new H("arg", "child-id", "arg/child-id", 1315679863);
-var Tsa = new Te(
-  "taoensso.encore",
-  "subvec",
-  "taoensso.encore/subvec",
-  -995330198,
-  null
+var j9 = new H(
+  null,
+  "recover-session",
+  "recover-session",
+  1786790937
 );
+var k9 = new H("arg", "child-id", "arg/child-id", 1315679863);
+var Tsa = new Te("taoensso.encore", "subvec", "taoensso.encore/subvec", -995330198, null);
 var Usa = new H("paradise.engine.spec", "args-end-poll", "paradise.engine.spec/args-end-poll", 392066801);
 var tI = new H(null, "overview-lead-key", "overview-lead-key", -812569809);
-var Iga = new H(null, "member_count", "member_count", -408355091);
+var Kga = new H(null, "member_count", "member_count", -408355091);
 var QP = new H(null, "private", "private", -558947994);
-var Eua = new H("room-settings.perms", "view-audit-log-desc", "room-settings.perms/view-audit-log-desc", -1758926950);
+var Iua = new H(
+  "room-settings.perms",
+  "view-audit-log-desc",
+  "room-settings.perms/view-audit-log-desc",
+  -1758926950
+);
 var yH = new H(null, "is-call?", "is-call?", 1967128677);
 var Em = new H("cljs.spec.alpha", "op", "cljs.spec.alpha/op", -1269055252);
-var Fua = new H(null, "upsert-overwrite", "upsert-overwrite", -140535795);
+var Jua = new H(null, "upsert-overwrite", "upsert-overwrite", -140535795);
 var l9 = new H("paradise.engine.spec", "space-unread-stats", "paradise.engine.spec/space-unread-stats", 1817043504);
 var m9 = new H("timeline", "sender-avatar-border", "timeline/sender-avatar-border", 42512175);
 var n9 = new Te(null, "<root-len>", "<root-len>", -540063912, null);
 var o9 = new H(null, "bootstrap", "bootstrap", -462579128);
 var XO = new H(null, "banner", "banner", 177448281);
 var p9 = new H("calling", "encoder-script", "calling/encoder-script", -1050633998);
-var Tfa = new H(
-  null,
-  "emoji-name",
-  "emoji-name",
-  -1664280139
-);
+var Tfa = new H(null, "emoji-name", "emoji-name", -1664280139);
 var Xsa = new H(null, "input-mode", "input-mode", 1777008412);
 var q9 = new Te("paradise.engine.spec", "kw-enum", "paradise.engine.spec/kw-enum", 1940103489, null);
 var mA = new H(null, "valid-u", "valid-u", -296992907);
 var r9 = new H(null, "payload", "payload", -383036092);
 var nta = new H(null, "overview-space-desc", "overview-space-desc", 828042243);
-var s9 = new H("room", "parent-id", "room/parent-id", -1405545742);
+var s9 = new H(
+  "room",
+  "parent-id",
+  "room/parent-id",
+  -1405545742
+);
 var ota = new H(null, "is-space", "is-space", -1914822416);
 var t9 = new H("engine-def", "i18n", "engine-def/i18n", -1800019737);
 var hr = new Te(null, "string", "string", -349010059, null);
@@ -28308,7 +28164,12 @@ var Sx = new H(null, "fluxer", "fluxer", 1654209056);
 var u9 = new H(null, "put", "put", 1299772570);
 var v9 = new Te(null, "p1__23737#", "p1__23737#", -1435891763, null);
 var up = new H(null, "forms", "forms", 2045992350);
-var w9 = new H("room", "name", "room/name", 1848754454);
+var w9 = new H(
+  "room",
+  "name",
+  "room/name",
+  1848754454
+);
 var $sa = new H("paradise.engine.spec", "emote-capabilities", "paradise.engine.spec/emote-capabilities", 736238825);
 var gv = new H(null, "child-len", "child-len", 1548141543);
 var y9 = new H("room", "is-spam?", "room/is-spam?", -1875993619);
@@ -28316,68 +28177,63 @@ var pta = new H(null, "is-category?", "is-category?", -1916216239);
 var z9 = new H("paradise.engine.spec", "ret-call-session", "paradise.engine.spec/ret-call-session", 873415969);
 var A9 = new H(null, "child-id", "child-id", 1325542429);
 var Ow = new H(null, "parent", "parent", -878878779);
-var zR = new H(null, "unavailable", "unavailable", 1529915531);
-var B9 = new H(null, "notifications-edn", "notifications-edn", -504609342);
-var qta = new H(
-  "fluxer-settings",
-  "list-applications",
-  "fluxer-settings/list-applications",
-  853877544
+var yR = new H(
+  null,
+  "unavailable",
+  "unavailable",
+  1529915531
 );
+var B9 = new H(null, "notifications-edn", "notifications-edn", -504609342);
+var qta = new H("fluxer-settings", "list-applications", "fluxer-settings/list-applications", 853877544);
 var C9 = new H("directory", "name", "directory/name", 528768668);
 var GG = new H(null, "isSpam", "isSpam", 853544337);
 var D9 = new H("notif", "note-key", "notif/note-key", 727229265);
 var Oba = new H(null, "blacklist", "blacklist", 1248093170);
 var BC = new H(null, "use-proxy?", "use-proxy?", -1259792990);
-var rta = new H(null, "embed-links-desc", "embed-links-desc", 1871166159);
-var dta = new Te("cljs.core", "boolean", "cljs.core/boolean", -1222483266, null);
-var sta = new H(
+var rta = new H(
   null,
-  "show_activity",
-  "show_activity",
-  -984631080
+  "embed-links-desc",
+  "embed-links-desc",
+  1871166159
 );
-var Oga = new H(null, "browser", "browser", 828191719);
+var dta = new Te("cljs.core", "boolean", "cljs.core/boolean", -1222483266, null);
+var sta = new H(null, "show_activity", "show_activity", -984631080);
+var Rga = new H(null, "browser", "browser", 828191719);
 var fta = new H(null, "patch?", "patch?", 487421727);
-var Gua = new H(null, "pushkey", "pushkey", 280598998);
+var Kua = new H(null, "pushkey", "pushkey", 280598998);
 var Oaa = new H(null, "maybe", "maybe", -314397560);
 var hta = new Te(null, "p1__23734#", "p1__23734#", 1161381044, null);
 var bba = new H(null, "character", "character", 380652989);
 var yta = new H(null, "empty-hint", "empty-hint", -488793391);
-var $I = new H(null, "votes", "votes", -1161459422);
-var bp = new Te("cljs.core", "=", "cljs.core/=", -1891498332, null);
-var kC = new H(
+var $I = new H(
   null,
-  "on-bootstrap",
-  "on-bootstrap",
-  -579655613
+  "votes",
+  "votes",
+  -1161459422
 );
+var bp = new Te("cljs.core", "=", "cljs.core/=", -1891498332, null);
+var kC = new H(null, "on-bootstrap", "on-bootstrap", -579655613);
 var jta = new H(null, "native-driver", "native-driver", 1737092620);
 var E9 = new Te(null, "dictionary", "dictionary", -373112338, null);
 var WA = new H(null, "capture-key", "capture-key", 395371965);
 var OG = new H(null, "activeRoomCallParticipants", "activeRoomCallParticipants", 1837466012);
 var kta = new H(null, "all-spaces", "all-spaces", 319452719);
-var Eo = new H("cljs.spec.alpha", "unknown", "cljs.spec.alpha/unknown", 651034818);
-var F9 = new H("profile", "pronouns", "profile/pronouns", -897940239);
-var G9 = new H(
-  "paradise.shared.client.session-store",
-  "generate-uuid",
-  "paradise.shared.client.session-store/generate-uuid",
-  -1725258800
+var Eo = new H(
+  "cljs.spec.alpha",
+  "unknown",
+  "cljs.spec.alpha/unknown",
+  651034818
 );
+var F9 = new H("profile", "pronouns", "profile/pronouns", -897940239);
+var G9 = new H("paradise.shared.client.session-store", "generate-uuid", "paradise.shared.client.session-store/generate-uuid", -1725258800);
 var I9 = new H("login-register", "url", "login-register/url", 1437986237);
 var Nx = new H(null, "engine", "engine", 1459054265);
 var Kta = new H(null, "advanced", "advanced", -451287892);
 var Vca = new H(null, "trapped", "trapped", -1135045162);
-var Hua = new H("room-settings.perms", "manage-emotes", "room-settings.perms/manage-emotes", -1800246247);
+var Lua = new H("room-settings.perms", "manage-emotes", "room-settings.perms/manage-emotes", -1800246247);
 var Mta = new H(null, "new_password", "new_password", 1661232730);
 var Nta = new H(null, "composer", "composer", -1616081356);
-var CK = new H(
-  null,
-  "nick",
-  "nick",
-  1903283010
-);
+var CK = new H(null, "nick", "nick", 1903283010);
 var J9 = new H("paradise.shared.client.session-store", "set-setting!", "paradise.shared.client.session-store/set-setting!", -248953672);
 var S9 = new H("notif-ev", "event-id", "notif-ev/event-id", -528595692);
 var T9 = new H("login-mode", "label", "login-mode/label", 54279099);
@@ -28385,34 +28241,34 @@ var Ota = new H(null, "backup-codes", "backup-codes", -444667879);
 var ME = new H(null, "guild_folders", "guild_folders", -427214869);
 var pE = new H(null, "pos", "pos", -864607220);
 var Tta = new H(null, "perms", "perms", -1384176260);
-var U9 = new H(
-  "room",
-  "isMarkedUnread",
-  "room/isMarkedUnread",
-  74526319
-);
+var U9 = new H("room", "isMarkedUnread", "room/isMarkedUnread", 74526319);
 var Uta = new H("fluxer-settings", "get-account", "fluxer-settings/get-account", -1553514917);
 var Vta = new H(null, "server-wide-desc", "server-wide-desc", 185507013);
 var tta = new H(null, "manifest-url", "manifest-url", 1746066944);
 var mu = new H(null, "limit", "limit", -1355822363);
 var uta = new Te("cljs.core", "zipmap", "cljs.core/zipmap", -1902130674, null);
-var rH = new H(null, "is-group-dm?", "is-group-dm?", 1450987463);
+var rH = new H(
+  null,
+  "is-group-dm?",
+  "is-group-dm?",
+  1450987463
+);
 var vta = new H(null, "is-spam?", "is-spam?", -1878698292);
-var tQ = new H(null, "sticker-id", "sticker-id", 2111658888);
+var wQ = new H(null, "sticker-id", "sticker-id", 2111658888);
 var h$ = new H("notifications", "notification-script", "notifications/notification-script", -631212138);
 var bga = new H(null, "anchor-id", "anchor-id", 1455403118);
 var wta = new H(null, "end-line", "end-line", 1837326455);
 var sz = new H(null, "authContext", "authContext", 1111195208);
 var Wta = new H(null, "is-public", "is-public", -21753154);
 var Ez = new H(null, "last-change-ms", "last-change-ms", 1188941853);
-var Yta = new H(null, "no-spaces", "no-spaces", 1147418944);
-var Mga = new H(null, "incoming", "incoming", -1710131427);
-var WP = new H(
+var Yta = new H(
   null,
-  "global-name",
-  "global-name",
-  -319806166
+  "no-spaces",
+  "no-spaces",
+  1147418944
 );
+var Oga = new H(null, "incoming", "incoming", -1710131427);
+var WP = new H(null, "global-name", "global-name", -319806166);
 var pI = new H(null, "desc-key", "desc-key", -1058272446);
 var Eca = new H(null, "handling-nsecs", "handling-nsecs", 1811247246);
 var pn = function pn2(a) {
@@ -28504,8 +28360,8 @@ oa(va().toLowerCase(), "webkit") && !wa("Edge") && wa("Mobile");
 wa("Macintosh");
 wa("Windows");
 wa("Linux") || wa("CrOS");
-var Iua = sa.navigator || null;
-Iua && oa(Iua.appVersion || "", "X11");
+var Mua = sa.navigator || null;
+Mua && oa(Mua.appVersion || "", "X11");
 wa("Android");
 Ym();
 wa("iPad");
@@ -28792,18 +28648,18 @@ var Nm = new Cn(function() {
   return null;
 }, true, di);
 var Y9;
-var Jua = new ArrayBuffer(4);
-var Kua = new Uint32Array(Jua);
-var Lua = new Uint8Array(Jua);
-Kua[0] = 857870592;
-var dA = (Y9 = 0 === Lua[0]) ? 1 : 0;
+var Nua = new ArrayBuffer(4);
+var Oua = new Uint32Array(Nua);
+var Pua = new Uint8Array(Nua);
+Oua[0] = 857870592;
+var dA = (Y9 = 0 === Pua[0]) ? 1 : 0;
 var bA = 1 - dA;
-var Mua = new ArrayBuffer(16);
-var Nua = new Float64Array(Mua);
-var Oua = new Uint8Array(Mua);
-Nua[0] = 0;
-Nua[1] = 0;
-Oua[Y9 ? 15 : 8] = -128;
+var Qua = new ArrayBuffer(16);
+var Rua = new Float64Array(Qua);
+var Sua = new Uint8Array(Qua);
+Rua[0] = 0;
+Rua[1] = 0;
+Sua[Y9 ? 15 : 8] = -128;
 eA(512);
 eA(-512);
 var K9 = (function() {
@@ -32735,10 +32591,10 @@ xm(f$, "auth-challenge", function() {
 });
 var Hta = Q(fla, fU, Sp);
 var Ita;
-var Pua = new Xe(function() {
+var Tua = new Xe(function() {
   return f$;
 }, fU, K([$u, bE, cq, Gia, tq, dq, wta, Fia, pma, xma], [rg(Cka, new r(null, 1, [Wpa, true], null)), era, "paradise/engine/spec.cljc", 28, 1, 1777, 1777, df, null, u(f$) ? f$.Ig : null]));
-Ita = dt(fU, Pua, Sp, null);
+Ita = dt(fU, Tua, Sp, null);
 X(Wx, Hta, Ita);
 X($V, G7, sh);
 X(f1, Z_, Z_);
@@ -32850,14 +32706,14 @@ tv.prototype.de = function(a, b) {
   return null;
 };
 var wv;
-var Qua = wi(di);
-var Rua = wi(di);
-var Sua = wi(di);
-var Tua = wi(di);
-var Uua = kg(di, i5, mm.m ? mm.m() : mm.call(null));
+var Uua = wi(di);
+var Vua = wi(di);
+var Wua = wi(di);
+var Xua = wi(di);
+var Yua = kg(di, i5, mm.m ? mm.m() : mm.call(null));
 wv = new wm(Ml.h("cljs.tools.reader.impl.inspect", "inspect*"), function(a, b) {
   return null == b ? m1 : "string" === typeof b ? hq : b instanceof H ? OX : "number" === typeof b ? OX : b instanceof Te ? OX : Cg(b) ? jq : lh(b) ? iq : zg(b) ? kq : xg(b) ? nq : B.h(b, true) ? OX : B.h(b, false) ? OX : ib(b);
-}, Uua, Qua, Rua, Sua, Tua);
+}, Yua, Uua, Vua, Wua, Xua);
 xm(wv, hq, function(a, b) {
   a = u(a) ? 5 : 20;
   var e = b.length > a ? '..."' : '"', l = b.length;
@@ -33004,10 +32860,10 @@ B.h("default", "nodejs");
 var s$;
 if (B.h("default", "react-native")) s$ = null;
 else {
-  Vua = "undefined" !== typeof crypto ? crypto : null;
-  s$ = u(Vua) ? Vua : "undefined" !== typeof window ? qa(window, "crypto") : null;
+  Zua = "undefined" !== typeof crypto ? crypto : null;
+  s$ = u(Zua) ? Zua : "undefined" !== typeof window ? qa(window, "crypto") : null;
 }
-var Vua;
+var Zua;
 var zr = s$;
 var kba = Number.MAX_SAFE_INTEGER;
 var lba = Number.MIN_SAFE_INTEGER;
@@ -33106,10 +32962,10 @@ ne.v = function(a, b, e, l) {
   }, l, Lq(e));
 };
 ne.G = 4;
-var Rta = "undefined" !== typeof globalThis ? globalThis.TextEncoder : null;
-u(Rta) && new Rta();
-var Wua = "undefined" !== typeof globalThis ? globalThis.TextDecoder : null;
-u(Wua) && new Wua("utf-8");
+var $ua = "undefined" !== typeof globalThis ? globalThis.TextEncoder : null;
+u($ua) && new $ua();
+var Rta = "undefined" !== typeof globalThis ? globalThis.TextDecoder : null;
+u(Rta) && new Rta("utf-8");
 var ot = (function() {
   var a = "undefined" !== typeof performance ? performance : null;
   if (u(a)) {
@@ -33893,14 +33749,14 @@ k.T = function(a, b) {
   return Wd(b, ["#taoensso.telemere.Signal", v.g(xr(Xj.h(di, this)))].join(""));
 };
 var Sta = new Uk(null, new r(null, 2, [Sla, null, Uja, null], null), null);
-var Xua = r$.h;
-var Yua;
+var ava = r$.h;
+var bva;
 var y4 = new r(null, 1, [M_, 0], null);
-var Zua;
-var $ua = Op.l(y4, M_, Vf([rw, Cw, $u, Yp, qu, kp, vp, qt, Qw, Ow, Pw, Ep, Hw, tw, Ui, Tw, gx, OV, Vw]));
-Zua = Bg(y4) ? Xj.h(di, $ua) : $ua;
-Yua = new Su(M_.g(y4), rw.g(y4), Cw.g(y4), $u.g(y4), Yp.g(y4), qu.g(y4), kp.g(y4), vp.g(y4), qt.g(y4), Qw.g(y4), Ow.g(y4), Pw.g(y4), Ep.g(y4), Hw.g(y4), tw.g(y4), Ui.g(y4), Tw.g(y4), gx.g(y4), OV.g(y4), Vw.g(y4), null, gi(Zua), null);
-Xua.call(r$, Yk(Ok(Yua)), Sta);
+var cva;
+var dva = Op.l(y4, M_, Vf([rw, Cw, $u, Yp, qu, kp, vp, qt, Qw, Ow, Pw, Ep, Hw, tw, Ui, Tw, gx, OV, Vw]));
+cva = Bg(y4) ? Xj.h(di, dva) : dva;
+bva = new Su(M_.g(y4), rw.g(y4), Cw.g(y4), $u.g(y4), Yp.g(y4), qu.g(y4), kp.g(y4), vp.g(y4), qt.g(y4), Qw.g(y4), Ow.g(y4), Pw.g(y4), Ep.g(y4), Hw.g(y4), tw.g(y4), Ui.g(y4), Tw.g(y4), gx.g(y4), OV.g(y4), Vw.g(y4), null, gi(cva), null);
+ava.call(r$, Yk(Ok(bva)), Sta);
 Uu.prototype.sg = function(a, b) {
   return b.v ? b.v(this.kind, this.Qa, this.id, this.level) : b.call(null, this.kind, this.Qa, this.id, this.level);
 };
@@ -33982,20 +33838,20 @@ Gu = function(a) {
 };
 var e7 = nx ? nx() : kda.call(null);
 var y7 = new r(null, 1, [pla, null], null);
-var ava = new zi(null);
+var eva = new zi(null);
 var T7;
 var Ax = xe;
 if (Xa(e7)) T7 = Ax;
 else {
-  bva = vca();
-  Ae(ava, bva);
+  fva = vca();
+  Ae(eva, fva);
   Rx = Ax;
   T7 = Xa(e7) ? Rx : u(D(y7, Cna)) ? $t(e7) : $t(Qu.v ? Qu.v(Rt, e7, Xta, y7) : Qu.call(null, Rt, e7, Xta, y7));
 }
-var bva;
+var fva;
 var Rx;
-var cva = xe = T7;
-var U8 = w(ava);
+var gva = xe = T7;
+var U8 = w(eva);
 u(U8) && (U8.m ? U8.m() : U8.call(null));
 (function(a) {
   u(a) && ob.j(function(b, e) {
@@ -34007,7 +33863,7 @@ u(U8) && (U8.m ? U8.m() : U8.call(null));
       })) : n;
     })());
   }, null, a);
-})(cva);
+})(gva);
 px("client", "clientListeners", null);
 var kB = wi(null);
 px("mediaCache", "mediaListeners", di);
@@ -34075,7 +33931,7 @@ K$.h = function(a, b) {
   return K$.g(new r(null, 2, [ez, a, Gx, b], null));
 };
 K$.G = 2;
-var QA = new r(null, 4, [vY, 2, RA, 1500, vz, 5e3, xz, 6e4], null);
+var QA = new r(null, 4, [vY, 2, RA, 8e3, vz, 5e3, xz, 6e4], null);
 var eq = wi(null);
 var Fz = wi(new r(null, 5, [zz, Vp, Bz, 0, Cz, 0, Dz, null, Ez, 0], null));
 var Nz = wi(Vk);
@@ -37624,6 +37480,30 @@ cQ.$fn_ptr = U_;
 cQ.$cw_default = xO;
 cQ.$cw_override_atom = x$;
 cQ.$cw_fqn = U_;
+var Fga = new I(null, 4, 5, J, [Fua, Rpa, Wma, Hua], null);
+yO.$fn_ptr = UY;
+fm.h(w$, function(a) {
+  return F(a, UY) ? a : M.j(a, UY, yO);
+});
+var hQ = function hQ2(a) {
+  for (var e = [], l = arguments.length, n = 0; ; ) if (n < l) e.push(arguments[n]), n += 1;
+  else break;
+  e = 0 < e.length ? new Ze(e.slice(0), 0, null) : null;
+  return hQ2.l(e);
+};
+hQ.l = function(a) {
+  var b = D(w(x$), UY);
+  b = u(b) ? N3.g(b) : D(w(w$), UY);
+  return Sh(b, a);
+};
+hQ.G = 0;
+hQ.J = function(a) {
+  return this.l(y(a));
+};
+hQ.$fn_ptr = UY;
+hQ.$cw_default = yO;
+hQ.$cw_override_atom = x$;
+hQ.$cw_fqn = UY;
 CO.$fn_ptr = S3;
 fm.h(w$, function(a) {
   return F(a, S3) ? a : M.j(a, S3, CO);
@@ -37647,9 +37527,9 @@ eQ.$fn_ptr = S3;
 eQ.$cw_default = CO;
 eQ.$cw_override_atom = x$;
 eQ.$cw_fqn = S3;
-rK.$fn_ptr = cX;
+rK.$fn_ptr = XW;
 fm.h(w$, function(a) {
-  return F(a, cX) ? a : M.j(a, cX, rK);
+  return F(a, XW) ? a : M.j(a, XW, rK);
 });
 var TK = function TK2(a) {
   for (var e = [], l = arguments.length, n = 0; ; ) if (n < l) e.push(arguments[n]), n += 1;
@@ -37658,21 +37538,21 @@ var TK = function TK2(a) {
   return TK2.l(e);
 };
 TK.l = function(a) {
-  var b = D(w(x$), cX);
-  b = u(b) ? N3.g(b) : D(w(w$), cX);
+  var b = D(w(x$), XW);
+  b = u(b) ? N3.g(b) : D(w(w$), XW);
   return Sh(b, a);
 };
 TK.G = 0;
 TK.J = function(a) {
   return this.l(y(a));
 };
-TK.$fn_ptr = cX;
+TK.$fn_ptr = XW;
 TK.$cw_default = rK;
 TK.$cw_override_atom = x$;
-TK.$cw_fqn = cX;
-lP.$fn_ptr = iX;
+TK.$cw_fqn = XW;
+lP.$fn_ptr = dX;
 fm.h(w$, function(a) {
-  return F(a, iX) ? a : M.j(a, iX, lP);
+  return F(a, dX) ? a : M.j(a, dX, lP);
 });
 var G$ = function G$2(a) {
   for (var e = [], l = arguments.length, n = 0; ; ) if (n < l) e.push(arguments[n]), n += 1;
@@ -37681,21 +37561,21 @@ var G$ = function G$2(a) {
   return G$2.l(e);
 };
 G$.l = function(a) {
-  var b = D(w(x$), iX);
-  b = u(b) ? N3.g(b) : D(w(w$), iX);
+  var b = D(w(x$), dX);
+  b = u(b) ? N3.g(b) : D(w(w$), dX);
   return Sh(b, a);
 };
 G$.G = 0;
 G$.J = function(a) {
   return this.l(y(a));
 };
-G$.$fn_ptr = iX;
+G$.$fn_ptr = dX;
 G$.$cw_default = lP;
 G$.$cw_override_atom = x$;
-G$.$cw_fqn = iX;
-rP.$fn_ptr = cY;
+G$.$cw_fqn = dX;
+rP.$fn_ptr = TX;
 fm.h(w$, function(a) {
-  return F(a, cY) ? a : M.j(a, cY, rP);
+  return F(a, TX) ? a : M.j(a, TX, rP);
 });
 var H$ = function H$2(a) {
   for (var e = [], l = arguments.length, n = 0; ; ) if (n < l) e.push(arguments[n]), n += 1;
@@ -37704,21 +37584,21 @@ var H$ = function H$2(a) {
   return H$2.l(e);
 };
 H$.l = function(a) {
-  var b = D(w(x$), cY);
-  b = u(b) ? N3.g(b) : D(w(w$), cY);
+  var b = D(w(x$), TX);
+  b = u(b) ? N3.g(b) : D(w(w$), TX);
   return Sh(b, a);
 };
 H$.G = 0;
 H$.J = function(a) {
   return this.l(y(a));
 };
-H$.$fn_ptr = cY;
+H$.$fn_ptr = TX;
 H$.$cw_default = rP;
 H$.$cw_override_atom = x$;
-H$.$cw_fqn = cY;
-hL.$fn_ptr = TX;
+H$.$cw_fqn = TX;
+hL.$fn_ptr = KX;
 fm.h(w$, function(a) {
-  return F(a, TX) ? a : M.j(a, TX, hL);
+  return F(a, KX) ? a : M.j(a, KX, hL);
 });
 var X9 = function X92(a) {
   switch (arguments.length) {
@@ -37755,18 +37635,18 @@ X9.g = function(a) {
             n,
             IL,
             p,
-            tP,
-            e.abiVersion,
             FP,
-            e.totalCount,
+            e.abiVersion,
             JP,
-            e.firstId,
+            e.totalCount,
             SP,
+            e.firstId,
+            UP,
             e.lastId
           ], null) : null;
         } else e = null;
         n = uL.g(l);
-        return u(u(e) ? zg(n) && B.h(Bx.g(e), Bx.g(n)) : e) ? YA(l, new I(null, 2, 5, J, [uL, UP], null), e) : l;
+        return u(u(e) ? zg(n) && B.h(Bx.g(e), Bx.g(n)) : e) ? YA(l, new I(null, 2, 5, J, [uL, VP], null), e) : l;
       }
       return null;
     }), qi(null));
@@ -37821,13 +37701,13 @@ I$.h = function(a, b) {
   var e = av(a, b);
   return Re(Ie(Z9.l(Vf([e])), function(l) {
     var n = H$.l(Vf([l]));
-    return u(n) ? new r(null, 2, [qY, l, UY, n], null) : Re(Ie(F$.l(Vf([a, b])), function(p) {
-      return new r(null, 2, [qY, l, UY, u(p) ? p : new r(null, 3, [cF, null, Bx, null, wO, "people"], null)], null);
+    return u(n) ? new r(null, 2, [cY, l, OY, n], null) : Re(Ie(F$.l(Vf([a, b])), function(p) {
+      return new r(null, 2, [cY, l, OY, u(p) ? p : new r(null, 3, [cF, null, Bx, null, wO, "people"], null)], null);
     }), function() {
-      return new r(null, 2, [qY, l, UY, new r(null, 3, [cF, null, Bx, null, wO, "people"], null)], null);
+      return new r(null, 2, [cY, l, OY, new r(null, 3, [cF, null, Bx, null, wO, "people"], null)], null);
     });
   }), function() {
-    return new r(null, 2, [qY, null, UY, new r(null, 3, [cF, null, Bx, null, wO, "people"], null)], null);
+    return new r(null, 2, [cY, null, OY, new r(null, 3, [cF, null, Bx, null, wO, "people"], null)], null);
   });
 };
 I$.G = 2;
@@ -37876,9 +37756,9 @@ $9.h = function(a, b) {
   return jL.g ? jL.g(a) : jL.call(null, a);
 };
 $9.G = 2;
-$9.$fn_ptr = KX;
+$9.$fn_ptr = iX;
 fm.h(w$, function(a) {
-  return F(a, KX) ? a : M.j(a, KX, $9);
+  return F(a, iX) ? a : M.j(a, iX, $9);
 });
 var jL = function jL2(a) {
   for (var e = [], l = arguments.length, n = 0; ; ) if (n < l) e.push(arguments[n]), n += 1;
@@ -37887,18 +37767,18 @@ var jL = function jL2(a) {
   return jL2.l(e);
 };
 jL.l = function(a) {
-  var b = D(w(x$), KX);
-  b = u(b) ? N3.g(b) : D(w(w$), KX);
+  var b = D(w(x$), iX);
+  b = u(b) ? N3.g(b) : D(w(w$), iX);
   return Sh(b, a);
 };
 jL.G = 0;
 jL.J = function(a) {
   return this.l(y(a));
 };
-jL.$fn_ptr = KX;
+jL.$fn_ptr = iX;
 jL.$cw_default = $9;
 jL.$cw_override_atom = x$;
-jL.$cw_fqn = KX;
+jL.$cw_fqn = iX;
 fQ.$fn_ptr = u2;
 fm.h(w$, function(a) {
   return F(a, u2) ? a : M.j(a, u2, fQ);
@@ -37943,9 +37823,9 @@ v$.v = function(a, b, e, l) {
   return EN(a, b, e, l);
 };
 v$.G = 4;
-v$.$fn_ptr = SW;
+v$.$fn_ptr = aW;
 fm.h(w$, function(a) {
-  return F(a, SW) ? a : M.j(a, SW, v$);
+  return F(a, aW) ? a : M.j(a, aW, v$);
 });
 var zT = function zT2(a) {
   for (var e = [], l = arguments.length, n = 0; ; ) if (n < l) e.push(arguments[n]), n += 1;
@@ -37954,18 +37834,18 @@ var zT = function zT2(a) {
   return zT2.l(e);
 };
 zT.l = function(a) {
-  var b = D(w(x$), SW);
-  b = u(b) ? N3.g(b) : D(w(w$), SW);
+  var b = D(w(x$), aW);
+  b = u(b) ? N3.g(b) : D(w(w$), aW);
   return Sh(b, a);
 };
 zT.G = 0;
 zT.J = function(a) {
   return this.l(y(a));
 };
-zT.$fn_ptr = SW;
+zT.$fn_ptr = aW;
 zT.$cw_default = v$;
 zT.$cw_override_atom = x$;
-zT.$cw_fqn = SW;
+zT.$cw_fqn = aW;
 nP.$fn_ptr = i3;
 fm.h(w$, function(a) {
   return F(a, i3) ? a : M.j(a, i3, nP);
@@ -38003,10 +37883,10 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
           return Re(fC(rD, ["/channels/", m, "/messages/", x, "/threads"].join(""), new r(
             null,
             2,
-            [bE, E, aW, 1440],
+            [bE, E, YV, 1440],
             null
           )), function() {
-            return fC(rD, ["/channels/", m, "/threads"].join(""), new r(null, 3, [bE, E, Sp, 11, aW, 1440], null));
+            return fC(rD, ["/channels/", m, "/threads"].join(""), new r(null, 3, [bE, E, Sp, 11, YV, 1440], null));
           });
         })() : null), function(E) {
           try {
@@ -38095,7 +37975,7 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
   );
 }, function(a) {
   a = ei(a);
-  var b = D(a, Bx), e = D(a, tqa);
+  var b = D(a, Bx), e = D(a, Gqa);
   return u((function() {
     var l = null == e;
     return l ? l : e;
@@ -38199,8 +38079,8 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
 }, function(a) {
   var b = ei(a), e = D(b, Bx), l = D(b, bz), n = D(b, uI);
   a = D(b, BF);
-  var p = D(b, cua);
-  b = D(b, Joa);
+  var p = D(b, hua);
+  b = D(b, Soa);
   var f = v.g(e);
   e = Ig(u(p) ? p : b);
   l = v.g(u(l) ? l : "");
@@ -38404,7 +38284,7 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
   });
 }, function(a) {
   var b = ei(a);
-  a = D(b, zta);
+  a = D(b, Eta);
   b = D(b, Bx);
   if (B.h(a, "account")) return b = Qk(w(sB)), a = Ri(function(n) {
     var p = v.g(vp.g(n)), f = (function() {
@@ -38428,12 +38308,12 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
   ) : null;
   return Re((function() {
     try {
-      return Ie(S(u(u(l) ? vg(gQ.g(l)) : l) ? Re(eC(VC, ["/guilds/", v.g(e), "/emojis"].join("")), function() {
+      return Ie(S(u(u(l) ? vg(iQ.g(l)) : l) ? Re(eC(VC, ["/guilds/", v.g(e), "/emojis"].join("")), function() {
         return null;
       }) : null), function(n) {
         try {
           return Ie(S(y(n) ? (function() {
-            var p = M.j(l, gQ, n);
+            var p = M.j(l, iQ, n);
             fm.v(sB, M, e, p);
             return p;
           })() : l), function(p) {
@@ -38445,26 +38325,26 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
                   var c = UE.g(p);
                   return u(c) ? c : p;
                 })();
-                return new r(null, 2, [BO, e, Ep, new r(null, 2, [uQ, new r(null, 5, [
-                  wQ,
+                return new r(null, 2, [BO, e, Ep, new r(null, 2, [EQ, new r(null, 5, [
+                  FQ,
                   (function() {
                     var c = bE.g(d);
                     if (u(c)) return c;
                     c = bE.g(p);
                     return u(c) ? c : "Server";
                   })(),
-                  EQ,
+                  GQ,
                   gD(e, (function() {
                     var c = XE.g(d);
                     return u(c) ? c : XE.g(p);
                   })()),
                   WD,
                   e,
-                  FQ,
+                  JQ,
                   true,
-                  iQ,
+                  uQ,
                   new I(null, 1, 5, J, ["emoticon"], null)
-                ], null), GQ, di], null)], null);
+                ], null), KQ, di], null)], null);
               })() : null), function(f) {
                 try {
                   return S(new r(null, 3, [R, bL, sY, u(f) ? new I(null, 1, 5, J, [f], null) : Qi, Rp, new r(null, 3, [W0, false, m2, false, vX, true], null)], null));
@@ -38488,12 +38368,12 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
   });
 }, function(a) {
   a = ei(a);
-  var b = D(a, Bx), e = D(a, bz), l = D(a, My), n = D(a, uI), p = D(a, Hq), f = D(a, FA), d = D(a, Gka), c = v.g(b), g = (function() {
+  var b = D(a, Bx), e = D(a, bz), l = D(a, My), n = D(a, uI), p = D(a, Hq), f = D(a, FA), d = D(a, Qka), c = v.g(b), g = (function() {
     var A = FA.g(p);
     A = null == A ? null : Dl.g(A);
     if (u(A)) return A;
     A = null == f ? null : Dl.g(f);
-    return u(A) ? A : Jma;
+    return u(A) ? A : Sma;
   })(), h = (function() {
     var A = rL.g(p);
     A = u(A) ? A : d;
@@ -38537,8 +38417,7 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
         }
       })()), function(A) {
         try {
-          u(t) && hM(c, t);
-          u(A) && bM(c, A);
+          u(A) ? bM(c, u(u(q) ? Xa(oL.g(A)) : q) ? M.j(A, oL, q) : A) : u(t) && hM(c, t);
           fm.j(QB, Op, c);
           var E = R, C = vp.g(A);
           var G = null == C ? null : v.g(C);
@@ -38556,48 +38435,44 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
   });
 }, function(a) {
   a = ei(a);
-  var b = D(a, Bx), e = D(a, BO), l = D(a, II), n = D(a, hQ), p = OO(b, e), f = u(p) ? D(w(sB), p) : null, d = (function() {
+  var b = D(a, Bx), e = D(a, BO), l = D(a, II), n = D(a, tQ), p = OO(b, e), f = u(p) ? D(w(sB), p) : null, d = (function() {
     var h = null == n ? null : v.g(n);
     return null == h ? null : gi(h);
-  })(), c = Sn(v.g(l), "sticker_") ? Mn(
-    v.g(l),
-    /^sticker_/,
-    ""
-  ) : null, g = (function() {
+  })(), c = Sn(v.g(l), "sticker_") ? Mn(v.g(l), /^sticker_/, "") : null, g = (function() {
     return u(d) ? d : mi(function(h) {
       return B.h(bE.g(h), l) ? v.g(vp.g(h)) : null;
-    }, gQ.g(f));
+    }, iQ.g(f));
   })();
-  return null == p ? S(new r(null, 2, [R, Ui, Ti, "Target Fluxer Server not found."], null)) : u(c) ? Re(
-    (function() {
-      try {
-        return Ie(S(fC(EW, ["/guilds/", v.g(p), "/stickers/", c].join(""), null)), function() {
-          try {
-            return S((function() {
-              fm.v(sB, lQ, new I(null, 2, 5, J, [p, xC], null), function(h) {
-                return sj(Oi(function(m) {
-                  return B.h(v.g(vp.g(m)), c);
-                }, u(h) ? h : Qi));
-              });
-              return new r(null, 1, [R, bL], null);
-            })());
-          } catch (h) {
-            return Ao(h);
-          }
-        });
-      } catch (h) {
-        return Ao(h);
-      }
-    })(),
-    function(h) {
-      return new r(null, 2, [R, Ui, Ti, Vi(h)], null);
+  return null == p ? S(new r(null, 2, [R, Ui, Ti, "Target Fluxer Server not found."], null)) : u(c) ? Re((function() {
+    try {
+      return Ie(S(fC(EW, ["/guilds/", v.g(p), "/stickers/", c].join(""), null)), function() {
+        try {
+          return S((function() {
+            fm.v(sB, lQ, new I(null, 2, 5, J, [p, xC], null), function(h) {
+              return sj(Oi(function(m) {
+                return B.h(v.g(vp.g(m)), c);
+              }, u(h) ? h : Qi));
+            });
+            return new r(null, 1, [
+              R,
+              bL
+            ], null);
+          })());
+        } catch (h) {
+          return Ao(h);
+        }
+      });
+    } catch (h) {
+      return Ao(h);
     }
-  ) : u(g) ? Re((function() {
+  })(), function(h) {
+    return new r(null, 2, [R, Ui, Ti, Vi(h)], null);
+  }) : u(g) ? Re((function() {
     try {
       return Ie(S(fC(EW, ["/guilds/", v.g(p), "/emojis/", v.g(g)].join(""), null)), function() {
         try {
           return S((function() {
-            fm.v(sB, lQ, new I(null, 2, 5, J, [p, gQ], null), function(h) {
+            fm.v(sB, lQ, new I(null, 2, 5, J, [p, iQ], null), function(h) {
               return sj(Oi(function(m) {
                 return B.h(v.g(vp.g(m)), g);
               }, u(h) ? h : Qi));
@@ -38612,13 +38487,13 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
       return Ao(h);
     }
   })(), function(h) {
-    return new r(null, 2, [R, Ui, Ti, Vi(h)], null);
-  }) : S(new r(
-    null,
-    2,
-    [R, Ui, Ti, "Emoji ID could not be resolved on server."],
-    null
-  ));
+    return new r(
+      null,
+      2,
+      [R, Ui, Ti, Vi(h)],
+      null
+    );
+  }) : S(new r(null, 2, [R, Ui, Ti, "Emoji ID could not be resolved on server."], null));
 }, function() {
   return Re((function() {
     try {
@@ -38644,16 +38519,16 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
             var b = (function() {
               var g = Yi(w(qB), new I(null, 2, 5, J, [aE, vp], null));
               return null == g ? null : v.g(g);
-            })(), e = B.h(Dl.g(kp.g(a)), MQ), l = e ? xC : kq, n = eP(a);
+            })(), e = B.h(Dl.g(kp.g(a)), NQ), l = e ? xC : kq, n = eP(a);
             if (u(n)) {
               var p = yh(), f = (function() {
                 var g = D(w(PB), l);
                 return u(g) ? g : di;
               })(), d = D(f, n), c = (function() {
-                var g = new r(null, 7, [EC, n, kp, e ? MQ : NH, ip, (function() {
+                var g = new r(null, 7, [EC, n, kp, e ? NQ : NH, ip, (function() {
                   var h = ip.g(d);
                   return u(h) ? h : 0;
-                })() + 1, JQ, p, LQ, !e && Ig(LQ.g(a)), II, (function() {
+                })() + 1, Iga, p, MQ, !e && Ig(MQ.g(a)), II, (function() {
                   var h = v, m = h.g, q = II.g(a);
                   h = gi(m.call(h, u(q) ? q : ""));
                   if (u(h)) return h;
@@ -38666,13 +38541,6 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
                   return u(h) ? h : n;
                 })()], null);
                 g = u((function() {
-                  var h = hQ.g(a);
-                  return u(h) ? h : hQ.g(d);
-                })()) ? M.j(g, hQ, (function() {
-                  var h = hQ.g(a);
-                  return u(h) ? h : hQ.g(d);
-                })()) : g;
-                g = u((function() {
                   var h = tQ.g(a);
                   return u(h) ? h : tQ.g(d);
                 })()) ? M.j(g, tQ, (function() {
@@ -38680,11 +38548,18 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
                   return u(h) ? h : tQ.g(d);
                 })()) : g;
                 g = u((function() {
-                  var h = NQ.g(a);
-                  return u(h) ? h : NQ.g(d);
-                })()) ? M.j(g, NQ, (function() {
-                  var h = NQ.g(a);
-                  return u(h) ? h : NQ.g(d);
+                  var h = wQ.g(a);
+                  return u(h) ? h : wQ.g(d);
+                })()) ? M.j(g, wQ, (function() {
+                  var h = wQ.g(a);
+                  return u(h) ? h : wQ.g(d);
+                })()) : g;
+                g = u((function() {
+                  var h = PQ.g(a);
+                  return u(h) ? h : PQ.g(d);
+                })()) ? M.j(g, PQ, (function() {
+                  var h = PQ.g(a);
+                  return u(h) ? h : PQ.g(d);
                 })()) : g;
                 g = u((function() {
                   var h = OC.g(a);
@@ -38724,10 +38599,17 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
               }, f))) : f;
               fm.l(PB, M, l, f, Vf([Px, b, LC, true]));
               f = w(PB);
-              GN.l(Vf([bP(b), new r(null, 2, [gQ, kq.g(f), xC, xC.g(f)], null)]));
+              GN.l(Vf([bP(b), new r(null, 2, [iQ, kq.g(f), xC, xC.g(f)], null)]));
             }
             b = w(PB);
-            return new r(null, 3, [R, bL, UD, YO(kq.g(b)), xC, aP(xC.g(b))], null);
+            return new r(null, 3, [
+              R,
+              bL,
+              UD,
+              YO(kq.g(b)),
+              xC,
+              aP(xC.g(b))
+            ], null);
           })());
         } catch (b) {
           return Ao(b);
@@ -38737,16 +38619,11 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
       return Ao(b);
     }
   })(), function(b) {
-    return new r(
-      null,
-      2,
-      [R, Ui, Ti, Vi(b)],
-      null
-    );
+    return new r(null, 2, [R, Ui, Ti, Vi(b)], null);
   });
 }, function(a) {
   a = ei(a);
-  var b = D(a, Bx), e = D(a, tQ), l = D(a, OC), n = D(a, jqa), p = D(a, cta), f = D(a, Hq), d = v.g(b), c = v.g(u(l) ? l : u(n) ? n : ""), g = (function() {
+  var b = D(a, Bx), e = D(a, wQ), l = D(a, OC), n = D(a, zqa), p = D(a, xta), f = D(a, Hq), d = v.g(b), c = v.g(u(l) ? l : u(n) ? n : ""), g = (function() {
     var A = null == e ? null : v.g(e);
     A = null == A ? null : dp(A);
     return null == A ? null : gi(A);
@@ -38764,7 +38641,7 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
     var A = B.h(m, BL);
     return A ? q : A;
   })()) ? new r(null, 2, [GF, q, XD, d], null) : null, x = (function() {
-    if (u(h)) var A = new r(null, 1, [Ora, new I(null, 1, 5, J, [h], null)], null);
+    if (u(h)) var A = new r(null, 1, [dsa, new I(null, 1, 5, J, [h], null)], null);
     else A = gi(c), u(A) || (A = u(p) ? al(p) : null, A = u(A) ? A : "Sticker"), A = new r(null, 1, [AF, A], null);
     return u(t) ? M.j(A, EF, t) : A;
   })();
@@ -38775,7 +38652,12 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
           u(A) && bM(d, A);
           var E = R, C = vp.g(A);
           var G = null == C ? null : v.g(C);
-          return S(new r(null, 2, [E, bL, rI, G], null));
+          return S(new r(
+            null,
+            2,
+            [E, bL, rI, G],
+            null
+          ));
         } catch (P) {
           return Ao(P);
         }
@@ -38784,12 +38666,7 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
       return Ao(A);
     }
   })(), function(A) {
-    return new r(
-      null,
-      2,
-      [R, Ui, Ti, Vi(A)],
-      null
-    );
+    return new r(null, 2, [R, Ui, Ti, Vi(A)], null);
   });
 }, function(a) {
   var b = ei(a);
@@ -38808,82 +38685,76 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
     var t = NN(u(l) ? l : "", n);
     return Rn(t) && vg(p) ? h : t;
   })(), q = y(p) ? sj(si(pO, p)) : null;
-  return Re(a ? (function() {
-    try {
-      return Ie(S(Re(fC(rD, ["/channels/", f, "/threads"].join(""), new r(null, 4, [
-        bE,
-        h,
-        Sp,
-        11,
-        aW,
-        1440,
-        TC,
-        new r(null, 1, [AF, m], null)
-      ], null)), function() {
-        return fC(rD, ["/channels/", f, "/threads"].join(""), new r(null, 3, [bE, h, Sp, 11, aW, 1440], null));
-      })), function(t) {
-        try {
-          return Ie(S(v.g(vp.g(t))), function(x) {
-            try {
-              return Ie(S((function() {
-                var A = TC.g(t);
-                return u(A) ? A : y(q) ? (A = new r(null, 3, [vL, vL.g(d), KM, f, Xy, d], null), mO.v ? mO.v(x, q, m, A) : mO.call(null, x, q, m, A)) : fC(rD, ["/channels/", v.g(x), "/messages"].join(""), new r(null, 1, [AF, m], null));
-              })()), function(A) {
-                try {
-                  return S((function() {
-                    u(d) && (NM.g ? NM.g(d) : NM.call(
-                      null,
-                      d
-                    ));
-                    u(A) && fm.v(MB, YA, new I(null, 2, 5, J, [x, v.g(vp.g(A))], null), A);
-                    rF(t, Vf([new r(null, 3, [lF, f, xF, g, CF, (function() {
-                      var C = vp.g(A);
-                      return u(C) ? C : x;
-                    })()], null)]));
-                    FM(f);
-                    if (u(d)) {
-                      var E = new r(null, 4, [vL, vL.g(d), Bx, f, yL, 100, ZN, "done"], null);
-                      nN.g ? nN.g(E) : nN.call(null, E);
-                    }
-                    return new r(null, 5, [R, bL, bK, x, ZJ, v.g((function() {
-                      var C = vp.g(A);
-                      return u(C) ? C : x;
-                    })()), GA, (function() {
-                      var C = bE.g(t);
-                      return u(C) ? C : h;
-                    })(), VK, u(A) ? AL(A) : null], null);
-                  })());
-                } catch (E) {
-                  return Ao(E);
-                }
-              });
-            } catch (A) {
-              return Ao(A);
-            }
-          });
-        } catch (x) {
-          return Ao(x);
-        }
-      });
-    } catch (t) {
-      return Ao(t);
-    }
-  })() : (function() {
-    try {
-      return Ie(S(y(q) ? (function() {
-        var t = new r(null, 3, [vL, vL.g(d), KM, f, Xy, d], null);
-        return mO.v ? mO.v(f, q, m, t) : mO.call(null, f, q, m, t);
-      })() : fC(rD, ["/channels/", f, "/messages"].join(""), new r(null, 1, [AF, m], null))), function(t) {
-        try {
-          return Ie(S(v.g(vp.g(t))), function(x) {
-            try {
-              return Ie(S(Re(fC(rD, ["/channels/", f, "/messages/", v.g(x), "/threads"].join(""), new r(null, 2, [bE, h, aW, 1440], null)), function() {
-                return fC(rD, ["/channels/", f, "/threads"].join(""), new r(null, 3, [bE, h, Sp, 11, aW, 1440], null));
-              })), function(A) {
-                try {
-                  return Ie(
-                    S(v.g(vp.g(A))),
-                    function(E) {
+  return Re(
+    a ? (function() {
+      try {
+        return Ie(S(Re(fC(rD, ["/channels/", f, "/threads"].join(""), new r(null, 4, [bE, h, Sp, 11, YV, 1440, TC, new r(null, 1, [AF, m], null)], null)), function() {
+          return fC(rD, ["/channels/", f, "/threads"].join(""), new r(null, 3, [bE, h, Sp, 11, YV, 1440], null));
+        })), function(t) {
+          try {
+            return Ie(S(v.g(vp.g(t))), function(x) {
+              try {
+                return Ie(S((function() {
+                  var A = TC.g(t);
+                  return u(A) ? A : y(q) ? (A = new r(null, 3, [vL, vL.g(d), KM, f, Xy, d], null), mO.v ? mO.v(x, q, m, A) : mO.call(null, x, q, m, A)) : fC(
+                    rD,
+                    ["/channels/", v.g(x), "/messages"].join(""),
+                    new r(null, 1, [AF, m], null)
+                  );
+                })()), function(A) {
+                  try {
+                    return S((function() {
+                      u(d) && (NM.g ? NM.g(d) : NM.call(null, d));
+                      u(A) && fm.v(MB, YA, new I(null, 2, 5, J, [x, v.g(vp.g(A))], null), A);
+                      rF(t, Vf([new r(null, 3, [lF, f, xF, g, CF, (function() {
+                        var C = vp.g(A);
+                        return u(C) ? C : x;
+                      })()], null)]));
+                      FM(f);
+                      if (u(d)) {
+                        var E = new r(null, 4, [vL, vL.g(d), Bx, f, yL, 100, ZN, "done"], null);
+                        nN.g ? nN.g(E) : nN.call(null, E);
+                      }
+                      return new r(null, 5, [R, bL, bK, x, ZJ, v.g((function() {
+                        var C = vp.g(A);
+                        return u(C) ? C : x;
+                      })()), GA, (function() {
+                        var C = bE.g(t);
+                        return u(C) ? C : h;
+                      })(), VK, u(A) ? AL(A) : null], null);
+                    })());
+                  } catch (E) {
+                    return Ao(E);
+                  }
+                });
+              } catch (A) {
+                return Ao(A);
+              }
+            });
+          } catch (x) {
+            return Ao(x);
+          }
+        });
+      } catch (t) {
+        return Ao(t);
+      }
+    })() : (function() {
+      try {
+        return Ie(S(y(q) ? (function() {
+          var t = new r(null, 3, [vL, vL.g(d), KM, f, Xy, d], null);
+          return mO.v ? mO.v(f, q, m, t) : mO.call(null, f, q, m, t);
+        })() : fC(rD, ["/channels/", f, "/messages"].join(""), new r(null, 1, [AF, m], null))), function(t) {
+          try {
+            return Ie(S(v.g(vp.g(t))), function(x) {
+              try {
+                return Ie(S(Re(
+                  fC(rD, ["/channels/", f, "/messages/", v.g(x), "/threads"].join(""), new r(null, 2, [bE, h, YV, 1440], null)),
+                  function() {
+                    return fC(rD, ["/channels/", f, "/threads"].join(""), new r(null, 3, [bE, h, Sp, 11, YV, 1440], null));
+                  }
+                )), function(A) {
+                  try {
+                    return Ie(S(v.g(vp.g(A))), function(E) {
                       try {
                         u(d) && (NM.g ? NM.g(d) : NM.call(null, d));
                         rF(A, Vf([new r(null, 3, [lF, f, xF, g, CF, x], null)]));
@@ -38900,59 +38771,55 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
                       } catch (W) {
                         return Ao(W);
                       }
-                    }
-                  );
-                } catch (E) {
-                  return Ao(E);
-                }
-              });
-            } catch (A) {
-              return Ao(A);
-            }
-          });
-        } catch (x) {
-          return Ao(x);
-        }
-      });
-    } catch (t) {
-      return Ao(t);
+                    });
+                  } catch (E) {
+                    return Ao(E);
+                  }
+                });
+              } catch (A) {
+                return Ao(A);
+              }
+            });
+          } catch (x) {
+            return Ao(x);
+          }
+        });
+      } catch (t) {
+        return Ao(t);
+      }
+    })(),
+    function(t) {
+      u(d) && (NM.g ? NM.g(d) : NM.call(null, d));
+      return u(JM.g ? JM.g(t) : JM.call(null, t)) ? new r(null, 2, [R, SR, Ti, "Upload cancelled"], null) : new r(null, 2, [R, Ui, Ti, Vi(t)], null);
     }
-  })(), function(t) {
-    u(d) && (NM.g ? NM.g(d) : NM.call(
-      null,
-      d
-    ));
-    return u(JM.g ? JM.g(t) : JM.call(null, t)) ? new r(null, 2, [R, SR, Ti, "Upload cancelled"], null) : new r(null, 2, [R, Ui, Ti, Vi(t)], null);
-  });
+  );
 }, function(a) {
   a = ei(a);
   a = D(a, Bx);
   var b = v.g(a), e = D(w(QB), b);
-  return Re((function() {
-    try {
-      return Ie(S(u(e) ? e : IN.l(Vf([AO(b)]))), function(l) {
-        try {
-          var n = R;
-          if (u(l)) {
-            var p = bz.g(l), f = uI.g(l), d = BF.g(l);
-            var c = new r(null, 3, [bz, p, uI, f, BF, sj(u(d) ? d : Qi)], null);
-          } else c = null;
-          return S(new r(null, 2, [n, bL, SS, c], null));
-        } catch (g) {
-          return Ao(g);
-        }
-      });
-    } catch (l) {
-      return Ao(l);
+  return Re(
+    (function() {
+      try {
+        return Ie(S(u(e) ? e : IN.l(Vf([AO(b)]))), function(l) {
+          try {
+            var n = R;
+            if (u(l)) {
+              var p = bz.g(l), f = uI.g(l), d = BF.g(l);
+              var c = new r(null, 3, [bz, p, uI, f, BF, sj(u(d) ? d : Qi)], null);
+            } else c = null;
+            return S(new r(null, 2, [n, bL, SS, c], null));
+          } catch (g) {
+            return Ao(g);
+          }
+        });
+      } catch (l) {
+        return Ao(l);
+      }
+    })(),
+    function(l) {
+      return new r(null, 2, [R, Ui, Ti, Vi(l)], null);
     }
-  })(), function(l) {
-    return new r(
-      null,
-      2,
-      [R, Ui, Ti, Vi(l)],
-      null
-    );
-  });
+  );
 }, function(a) {
   var b = ei(a), e = D(b, Bx), l = D(b, BF), n = D(b, OM);
   a = D(b, bz);
@@ -38971,13 +38838,12 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
         return mO.v ? mO.v(c, m, q, t) : mO.call(null, c, m, q, t);
       })()), function(t) {
         try {
-          NM.g ? NM.g(g) : NM.call(null, g);
-          u(t) && bM(c, t);
-          fm.j(
-            QB,
-            Op,
-            c
+          NM.g ? NM.g(g) : NM.call(
+            null,
+            g
           );
+          u(t) && bM(c, t);
+          fm.j(QB, Op, c);
           var x = new r(null, 7, [vL, h, Bx, c, yL, 100, xL, If(m), wL, If(m), MF, MF.g(Yf(m)), ZN, "done"], null);
           nN.g ? nN.g(x) : nN.call(null, x);
           x = R;
@@ -39010,18 +38876,18 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
   return Re(
     (function() {
       try {
-        return Ie(S(fC(rD, [
-          "/guilds/",
-          v.g(f),
-          "/emojis"
-        ].join(""), new r(null, 2, [bE, d, gK, c], null))), function(g) {
+        return Ie(S(fC(
+          rD,
+          ["/guilds/", v.g(f), "/emojis"].join(""),
+          new r(null, 2, [bE, d, gK, c], null)
+        )), function(g) {
           try {
             return Ie(S(v.g(vp.g(g))), function(h) {
               try {
                 return Ie(S(iD(h, HI.g(g))), function(m) {
                   try {
                     return S((function() {
-                      u(u(g) ? vp.g(g) : g) && fm.v(sB, lQ, new I(null, 2, 5, J, [f, gQ], null), function(q) {
+                      u(u(g) ? vp.g(g) : g) && fm.v(sB, lQ, new I(null, 2, 5, J, [f, iQ], null), function(q) {
                         return nh.h(sj(Oi(function(t) {
                           return B.h(v.g(vp.g(t)), h);
                         }, u(q) ? q : Qi)), g);
@@ -39029,7 +38895,7 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
                       return new r(null, 5, [R, bL, II, (function() {
                         var q = bE.g(g);
                         return u(q) ? q : d;
-                      })(), hQ, h, OC, m, BO, f], null);
+                      })(), tQ, h, OC, m, BO, f], null);
                     })());
                   } catch (q) {
                     return Ao(q);
@@ -39061,8 +38927,8 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
   }, u(b) ? b : Qi));
   return Re((function() {
     try {
-      return Ie(S(Re(fC(u9, ["/channels/", l, "/polls/", n, "/answers/@me"].join(""), new r(null, 1, [Zoa, p], null)), function(f) {
-        return Re(fC(u9, ["/channels/", l, "/polls/", n, "/answers"].join(""), new r(null, 1, [Zoa, p], null)), function() {
+      return Ie(S(Re(fC(u9, ["/channels/", l, "/polls/", n, "/answers/@me"].join(""), new r(null, 1, [ipa, p], null)), function(f) {
+        return Re(fC(u9, ["/channels/", l, "/polls/", n, "/answers"].join(""), new r(null, 1, [ipa, p], null)), function() {
           return Ao(f);
         });
       })), function() {
@@ -39103,7 +38969,7 @@ var dka = K([v5, z2, L6, QX, RW, Y5, W4, AW, kU, h9, W6, QY, CU, b0, F6, t7, QT,
       return Ie(S(fC(
         rD,
         ["/channels/", p, "/messages"].join(""),
-        new r(null, 1, [OF, new r(null, 5, [FF, new r(null, 1, [bz, v.g(e)], null), CI, f, hJ, 24, YI, 1 < ((u(n) ? n : 1) | 0), ska, 1], null)], null)
+        new r(null, 1, [OF, new r(null, 5, [FF, new r(null, 1, [bz, v.g(e)], null), CI, f, hJ, 24, YI, 1 < ((u(n) ? n : 1) | 0), Eka, 1], null)], null)
       )), function(d) {
         try {
           u(d) && bM(p, d);
@@ -39356,7 +39222,7 @@ var eka = K([iV, aY, LT, $4, rsa, psa, y2, k4, Jpa], [function(a) {
                                     }, di, w(CB))), function(g) {
                                       try {
                                         return Ie(S(ah(function(h, m, q) {
-                                          return B.h(m, l) || fi(1, Sp.g(q)) || F(h, m) ? h : M.j(h, m, new r(null, 6, [Px, m, sG, m, PO, m, xE, null, PQ, true, RO, D(w(VB), m)], null));
+                                          return B.h(m, l) || fi(1, Sp.g(q)) || F(h, m) ? h : M.j(h, m, new r(null, 6, [Px, m, sG, m, PO, m, xE, null, UQ, true, RO, D(w(VB), m)], null));
                                         }, g, d)), function(h) {
                                           try {
                                             return Ie(S(u((function() {
@@ -39372,13 +39238,13 @@ var eka = K([iV, aY, LT, $4, rsa, psa, y2, k4, Jpa], [function(a) {
                                                     var q = M.j(h, n, iP(m, c.g ? c.g(n) : c.call(null, n)));
                                                   } else q = h;
                                                   q = sj(el.h(f, Vg(function(t) {
-                                                    var x = J, A = u(PQ.g(t)) ? 0 : 1;
+                                                    var x = J, A = u(UQ.g(t)) ? 0 : 1;
                                                     var E = sG.g(t);
                                                     u(E) ? t = E : (t = Px.g(t), t = u(t) ? t : "");
                                                     return new I(null, 2, 5, x, [A, On(t)], null);
                                                   }, Ni(function(t) {
                                                     if (Rn(p)) {
-                                                      var x = PQ.g(t);
+                                                      var x = UQ.g(t);
                                                       return u(x) ? x : mi(function(A) {
                                                         return mi(function(E) {
                                                           var C = B, G = C.h, P = v, W = P.g, U = vp.g(E);
@@ -39477,7 +39343,7 @@ var eka = K([iV, aY, LT, $4, rsa, psa, y2, k4, Jpa], [function(a) {
   });
 }, function(a) {
   a = ei(a);
-  var b = D(a, Aoa), e = D(a, bE), l = (function() {
+  var b = D(a, Joa), e = D(a, bE), l = (function() {
     var d = Yi(w(qB), new I(null, 2, 5, J, [aE, vp], null));
     return null == d ? null : v.g(d);
   })(), n = sj(Zk(Oi(function(d) {
@@ -39502,7 +39368,7 @@ var eka = K([iV, aY, LT, $4, rsa, psa, y2, k4, Jpa], [function(a) {
       return u(h) ? h : SG.g(g);
     })())), F(d, f) ? c : null) : null;
   }, w(BB)) : null;
-  return u(a) ? S(new r(null, 3, [R, "success", Bx, v.g(a), Dra, true], null)) : Re((function() {
+  return u(a) ? S(new r(null, 3, [R, "success", Bx, v.g(a), Sra, true], null)) : Re((function() {
     try {
       return Ie(S(fC(rD, "/users/@me/channels", p ? new r(null, 2, [Qoa, f, AG, new I(null, 1, 5, J, [f], null)], null) : new r(null, 1, [AG, n], null))), function(d) {
         try {
@@ -39516,7 +39382,7 @@ var eka = K([iV, aY, LT, $4, rsa, psa, y2, k4, Jpa], [function(a) {
                 return null;
               }) : null), function() {
                 try {
-                  return u(c) && (MH(p || Rn(v.g(e)) ? d : M.j(d, bE, dp(v.g(e)))), HH()), S(u(c) ? new r(null, 3, [R, "success", Bx, c, Dra, false], null) : new r(null, 2, [R, "error", Ti, "Failed to create DM channel."], null));
+                  return u(c) && (MH(p || Rn(v.g(e)) ? d : M.j(d, bE, dp(v.g(e)))), HH()), S(u(c) ? new r(null, 3, [R, "success", Bx, c, Sra, false], null) : new r(null, 2, [R, "error", Ti, "Failed to create DM channel."], null));
                 } catch (g) {
                   return Ao(g);
                 }
@@ -39557,7 +39423,7 @@ var eka = K([iV, aY, LT, $4, rsa, psa, y2, k4, Jpa], [function(a) {
   });
 }, function(a) {
   a = ei(a);
-  var b = D(a, lT), e = D(a, mu), l = D(a, jR), n = dp(v.g(u(b) ? b : "")), p = (function() {
+  var b = D(a, lT), e = D(a, mu), l = D(a, lR), n = dp(v.g(u(b) ? b : "")), p = (function() {
     var g = (u(e) ? e : 24) | 0;
     g = 1 > g ? 1 : g;
     return 48 < g ? 48 : g;
@@ -39574,11 +39440,11 @@ var eka = K([iV, aY, LT, $4, rsa, psa, y2, k4, Jpa], [function(a) {
           return u(g) ? Re(Ie(eC(VC, ["/invites/", v.g(g), "?with_counts=true"].join("")), function(h) {
             var m = sQ.g(h);
             return u(m) ? M.l(vP(m), YZ, g, Vf([VO, (function() {
+              var q = jR.g(h);
+              return u(q) ? q : jR.g(m);
+            })(), TO, (function() {
               var q = gR.g(h);
               return u(q) ? q : gR.g(m);
-            })(), TO, (function() {
-              var q = UQ.g(h);
-              return u(q) ? q : UQ.g(m);
             })()])) : null;
           }), function() {
             return null;
@@ -39593,9 +39459,9 @@ var eka = K([iV, aY, LT, $4, rsa, psa, y2, k4, Jpa], [function(a) {
               try {
                 return S((function() {
                   var m = yg(h) ? h : zg(h) ? (function() {
-                    var x = Uga.g(h);
+                    var x = $ga.g(h);
                     if (u(x)) return x;
-                    x = Bta.g(h);
+                    x = Jta.g(h);
                     if (u(x)) return x;
                     x = UD.g(h);
                     return u(x) ? x : Qi;
@@ -39680,13 +39546,13 @@ var eka = K([iV, aY, LT, $4, rsa, psa, y2, k4, Jpa], [function(a) {
         }
       )), function(l) {
         try {
-          return Ie(S(vg(gua.g(l)) ? Re(eC(VC, ["/users/", v.g(e), "/relationships"].join("")), function() {
+          return Ie(S(vg(lua.g(l)) ? Re(eC(VC, ["/users/", v.g(e), "/relationships"].join("")), function() {
             return null;
           }) : null), function(n) {
             try {
               return S((function() {
                 var p = w(sB), f = (function() {
-                  var c = gsa.g(l);
+                  var c = Asa.g(l);
                   return u(c) ? c : Qi;
                 })();
                 f = Zk(Ki.h(ui(function(c) {
@@ -39720,7 +39586,7 @@ var eka = K([iV, aY, LT, $4, rsa, psa, y2, k4, Jpa], [function(a) {
                   return c;
                 }, f)));
                 var d = (function() {
-                  var c = y(gua.g(l));
+                  var c = y(lua.g(l));
                   return c ? c : (c = y(n)) ? c : Qi;
                 })();
                 d = sj(Vg(function(c) {
@@ -39958,7 +39824,7 @@ var z$ = function z$2() {
                       return z$2.m ? z$2.m() : z$2.call(null);
                     }, 3e3), fm.v(qB, M, HC, n)) : null;
                   });
-                  return new r(null, 1, [R, Zpa], null);
+                  return new r(null, 1, [R, jqa], null);
                 })());
               } catch (n) {
                 return Ao(n);
@@ -39984,7 +39850,7 @@ var A$ = (function(a) {
     if (x) var A = t;
     else A = w(m), A = null == A ? null : v.g(A), A = null == A ? null : dp(A), A = null == A ? null : gi(A);
     var E = u(A) ? D(w(h), A) : null;
-    return u(E) ? (!x && fi(w(m), Px.g(E)) && xi(m, Px.g(E)), S(E)) : Wga(q, u(A) ? A : Rpa, e, x ? t : null, c, g);
+    return u(E) ? (!x && fi(w(m), Px.g(E)) && xi(m, Px.g(E)), S(E)) : Wga(q, u(A) ? A : bqa, e, x ? t : null, c, g);
   }
   function e(t) {
     return Vga(p, d, n, t);
@@ -40010,8 +39876,8 @@ var A$ = (function(a) {
     return null;
   }
   a = ei(a);
-  var p = D(a, Dma), f = D(a, Vqa), d = D(a, rua), c = kg(a, dX, 4), g = kg(a, fua, 200), h = wi(di), m = wi(null), q = wi(di);
-  return new r(null, 7, [mta, h, Qta, m, vma, n, bsa, l, Wja, b, nqa, function(t) {
+  var p = D(a, Rma), f = D(a, tra), d = D(a, vua), c = kg(a, cX, 4), g = kg(a, kua, 200), h = wi(di), m = wi(null), q = wi(di);
+  return new r(null, 7, [Cta, h, eua, m, Dma, n, msa, l, nka, b, Dqa, function(t) {
     var x = ei(t);
     t = D(x, Px);
     var A = D(x, SN), E = D(x, Gx), C = D(x, QC), G = D(x, lD);
@@ -40023,11 +39889,11 @@ var A$ = (function(a) {
         return u(P) ? new r(null, 3, [R, "success", Px, Px.g(P), Gx, Gx.g(P)], null) : new r(null, 1, [R, "empty"], null);
       }
     ) : S(new r(null, 1, [R, "ignored"], null));
-  }, Rma, function(t) {
+  }, Vma, function(t) {
     l(u(t) ? t : di);
     return S(new r(null, 1, [R, "success"], null));
   }], null);
-})(new r(null, 5, [Dma, Sx, dX, 4, fua, 200, Vqa, function(a) {
+})(new r(null, 5, [Rma, Sx, cX, 4, kua, 200, tra, function(a) {
   var b = ei(a);
   a = D(b, Px);
   var e = D(b, SN), l = D(b, Gx), n = D(b, QC), p = D(b, lD);
@@ -40035,26 +39901,26 @@ var A$ = (function(a) {
   e = bC(u(n) ? n : u(e) ? e : l);
   p = bC(p);
   return u(u(a) ? !Rn(e) && !Rn(v.g(b)) : a) ? new r(null, 4, [Px, v.g(a), Gx, e, lD, u(p) ? p : "https://fluxerusercontent.com", ez, b], null) : null;
-}, rua, function(a) {
+}, vua, function(a) {
   return new r(null, 3, [Gx, (function() {
-    var b = $S.g(a);
+    var b = ZS.g(a);
     if (u(b)) return b;
     b = dR.g(a);
-    return u(b) ? b : UT.g(a);
-  })(), lD, ZU.g(a), ez, (function() {
+    return u(b) ? b : aT.g(a);
+  })(), lD, VT.g(a), ez, (function() {
     var b = WQ.g(a);
     return u(b) ? b : ez.g(a);
   })()], null);
 }], null));
-var QR = vma.g(A$);
-var B$ = bsa.g(A$);
-var C$ = Wja.g(A$);
-var fka = nqa.g(A$);
-var gka = Rma.g(A$);
+var QR = Dma.g(A$);
+var B$ = msa.g(A$);
+var C$ = nka.g(A$);
+var fka = Dqa.g(A$);
+var gka = Vma.g(A$);
 var hka = new r(null, 3, [Y1, fka, bV, gka, Q0, function(a) {
-  var b = ei(a), e = D(b, Px), l = D(b, XI), n = D(b, TI), p = D(b, sua);
+  var b = ei(a), e = D(b, Px), l = D(b, XI), n = D(b, TI), p = D(b, wua);
   a = D(b, Tja);
-  var f = D(b, jna);
+  var f = D(b, Pna);
   b = iC(b);
   b = ei(b);
   var d = D(b, PC), c = UA(a, d);
@@ -40081,17 +39947,17 @@ var hka = new r(null, 3, [Y1, fka, bV, gka, Q0, function(a) {
                       "plan",
                       Uy,
                       x,
-                      qua,
+                      uua,
                       true,
-                      dX,
+                      cX,
                       0,
-                      Zla,
+                      sma,
                       Ig(G),
-                      Xla,
+                      dma,
                       true
                     ], null);
                     E = u(E) ? M.j(C, Ly, new r(null, 1, ["Authorization", E], null)) : C;
-                    return u(h) ? M.j(E, Fqa, v.g(h)) : E;
+                    return u(h) ? M.j(E, Vqa, v.g(h)) : E;
                   })() : u(u(p) ? p : u(A) ? A : c) ? (function() {
                     try {
                       return Ie(S((function() {
@@ -40170,7 +40036,7 @@ var ika = new r(null, 2, [N8, function(a) {
           }, KF.g(n));
         }, l);
       }, w(MB));
-      return u(e) ? new r(null, 2, [R, "success", Ep, new r(null, 5, [Bua, GA.g(e), Fpa, WH.g(e), Eta, Uy.g(e), Dua, Yi(e, new I(null, 2, 5, J, [Oz, bE], null)), Sma, (function() {
+      return u(e) ? new r(null, 2, [R, "success", Ep, new r(null, 5, [Fua, GA.g(e), Rpa, WH.g(e), Qta, Uy.g(e), Hua, Yi(e, new I(null, 2, 5, J, [Oz, bE], null)), Wma, (function() {
         var l = Yi(e, new I(
           null,
           2,
@@ -40219,24 +40085,24 @@ var xQ = new I(null, 29, 5, J, [new I(null, 2, 5, J, [h3, 0], null), new I(null,
   q2,
   17
 ], null), new I(null, 2, 5, J, [m7, 18], null), new I(null, 2, 5, J, [cR, 20], null), new I(null, 2, 5, J, [fR, 21], null), new I(null, 2, 5, J, [N_, 22], null), new I(null, 2, 5, J, [GV, 23], null), new I(null, 2, 5, J, [qU, 24], null), new I(null, 2, 5, J, [V5, 26], null), new I(null, 2, 5, J, [bT, 27], null), new I(null, 2, 5, J, [m3, 28], null), new I(null, 2, 5, J, [HX, 30], null), new I(null, 2, 5, J, [MZ, 35], null), new I(null, 2, 5, J, [p6, 38], null), new I(null, 2, 5, J, [FU, 40], null)], null);
-var pR = new I(null, 5, 5, J, [new r(null, 3, [vp, J1, UH, Tla, UD, new I(null, 6, 5, J, [new r(
+var pR = new I(null, 5, 5, J, [new r(null, 3, [vp, J1, UH, Zla, UD, new I(null, 6, 5, J, [new r(
   null,
   3,
-  [EC, XQ, UH, koa, pI, aqa],
+  [EC, XQ, UH, uoa, pI, nqa],
   null
-), new r(null, 3, [EC, xU, UH, oqa, pI, oua], null), new r(null, 3, [EC, m3, UH, msa, pI, Rja], null), new r(null, 3, [EC, HX, UH, Hua, pI, uja], null), new r(null, 3, [EC, J8, UH, lka, pI, kpa], null), new r(null, 3, [EC, G6, UH, tka, pI, Eua], null)], null)], null), new r(null, 3, [vp, zG, UH, iua, UD, new I(null, 6, 5, J, [new r(null, 3, [EC, h3, UH, Jla, pI, gna], null), new r(null, 3, [EC, V5, UH, Aua, pI, lua], null), new r(null, 3, [EC, bT, UH, mua, pI, Uoa], null), new r(null, 3, [EC, V2, UH, Hra, pI, zua], null), new r(null, 3, [EC, e6, UH, vpa, pI, Jta], null), new r(
+), new r(null, 3, [EC, xU, UH, Fqa, pI, sua], null), new r(null, 3, [EC, m3, UH, Hsa, pI, lka], null), new r(null, 3, [EC, HX, UH, Lua, pI, Dja], null), new r(null, 3, [EC, J8, UH, ska, pI, Gpa], null), new r(null, 3, [EC, G6, UH, Fka, pI, Iua], null)], null)], null), new r(null, 3, [vp, zG, UH, nua, UD, new I(null, 6, 5, J, [new r(null, 3, [EC, h3, UH, Xla, pI, Ana], null), new r(null, 3, [EC, V5, UH, Eua, pI, pua], null), new r(null, 3, [EC, bT, UH, qua, pI, epa], null), new r(null, 3, [EC, V2, UH, bsa, pI, Dua], null), new r(null, 3, [EC, e6, UH, Npa, pI, $ta], null), new r(
   null,
   3,
-  [EC, FU, UH, ata, pI, Zka],
+  [EC, FU, UH, mta, pI, jla],
   null
-)], null)], null), new r(null, 3, [vp, bz, UH, Cja, UD, new I(
+)], null)], null), new r(null, 3, [vp, bz, UH, Nja, UD, new I(
   null,
   10,
   5,
   J,
-  [new r(null, 3, [EC, YQ, UH, Dqa, pI, Asa], null), new r(null, 3, [EC, MZ, UH, Xja, pI, Wsa], null), new r(null, 3, [EC, p6, UH, Bma, pI, pua], null), new r(null, 3, [EC, C2, UH, Yoa, pI, iqa], null), new r(null, 3, [EC, $_, UH, Tka, pI, Koa], null), new r(null, 3, [EC, aR, UH, Fka, pI, Dja], null), new r(null, 3, [EC, m7, UH, Pna, pI, Nja], null), new r(null, 3, [EC, q2, UH, Fra, pI, Zta], null), new r(null, 3, [EC, Q8, UH, Aja, pI, eta], null), new r(null, 3, [EC, $Q, UH, hra, pI, gta], null)],
+  [new r(null, 3, [EC, YQ, UH, Uqa, pI, Wsa], null), new r(null, 3, [EC, MZ, UH, oka, pI, gta], null), new r(null, 3, [EC, p6, UH, Nma, pI, tua], null), new r(null, 3, [EC, C2, UH, fpa, pI, tqa], null), new r(null, 3, [EC, $_, UH, $ka, pI, Uoa], null), new r(null, 3, [EC, aR, UH, Kka, pI, Rja], null), new r(null, 3, [EC, m7, UH, $na, pI, Xja], null), new r(null, 3, [EC, q2, UH, Tra, pI, fua], null), new r(null, 3, [EC, Q8, UH, Eja, pI, zta], null), new r(null, 3, [EC, $Q, UH, Ara, pI, Ata], null)],
   null
-)], null), new r(null, 3, [vp, zY, UH, ipa, UD, new I(null, 6, 5, J, [new r(null, 3, [EC, cR, UH, xua, pI, Gpa], null), new r(null, 3, [EC, fR, UH, Kka, pI, Wma], null), new r(null, 3, [EC, Q3, UH, doa, pI, dua], null), new r(null, 3, [EC, N_, UH, Qka, pI, sma], null), new r(null, 3, [EC, GV, UH, nla, pI, moa], null), new r(null, 3, [EC, qU, UH, uua, pI, Fta], null)], null)], null), new r(null, 3, [vp, Epa, UH, epa, UD, new I(null, 1, 5, J, [new r(null, 4, [EC, d8, $oa, true, UH, Hsa, pI, Ika], null)], null)], null)], null);
+)], null), new r(null, 3, [vp, zY, UH, Fpa, UD, new I(null, 6, 5, J, [new r(null, 3, [EC, cR, UH, Bua, pI, Ypa], null), new r(null, 3, [EC, fR, UH, Xka, pI, jna], null), new r(null, 3, [EC, Q3, UH, toa, pI, iua], null), new r(null, 3, [EC, N_, UH, Zka, pI, Bma], null), new r(null, 3, [EC, GV, UH, Jla, pI, Aoa], null), new r(null, 3, [EC, qU, UH, yua, pI, Zta], null)], null)], null), new r(null, 3, [vp, Epa, UH, rpa, UD, new I(null, 1, 5, J, [new r(null, 4, [EC, d8, kpa, true, UH, cta, pI, Tka], null)], null)], null)], null);
 var jka = new Uk(null, new r(null, 6, [
   d8,
   null,
@@ -40257,14 +40123,14 @@ var Laa = sj(ui(function(a) {
   }, UD.g(a)));
   return y(b) ? M.j(a, UD, b) : null;
 }, pR));
-var Xaa = new I(null, 3, 5, J, [new r(null, 3, [$p, 0, oI, Uma, OY, Pta], null), new r(null, 3, [$p, 1, oI, Roa, OY, coa], null), new r(null, 3, [$p, 7, oI, yua, OY, tra], null)], null);
+var Xaa = new I(null, 3, 5, J, [new r(null, 3, [$p, 0, oI, gna, qY, dua], null), new r(null, 3, [$p, 1, oI, Zoa, qY, soa], null), new r(null, 3, [$p, 7, oI, Cua, qY, Fra], null)], null);
 var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function(a) {
   a = ei(a);
   var b = D(a, Bx);
-  a = D(a, ona);
+  a = D(a, Una);
   var e = HQ(b);
   e = ei(e);
-  var l = D(e, cS);
+  var l = D(e, bS);
   if (Xa(l)) return S(new r(null, 2, [R, Ui, Ti, "Server not found"], null));
   a = sj(Oi(function(f) {
     return B.h(
@@ -40308,7 +40174,7 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
   b = D(b, ZP);
   e = HQ(e);
   e = ei(e);
-  var l = D(e, cS), n = v.g(a), p = sj(Zk(Oi(function(f) {
+  var l = D(e, bS), n = v.g(a), p = sj(Zk(Oi(function(f) {
     return B.h(f, l);
   }, Bi.h(v, b))));
   return Xa(l) ? S(new r(null, 2, [R, Ui, Ti, "Server not found"], null)) : Re((function() {
@@ -40349,7 +40215,7 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
 }, function(a) {
   var b = ei(a), e = D(b, Bx), l = D(b, Px);
   a = D(b, h7);
-  var n = D(b, Npa), p = D(b, Soa), f = D(b, YY), d = (function() {
+  var n = D(b, aqa), p = D(b, $oa), f = D(b, YY), d = (function() {
     var q = null == e ? null : v.g(e);
     return null == q ? null : gi(q);
   })(), c = (function() {
@@ -40358,7 +40224,7 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
   })();
   b = u(d) ? HQ(d) : null;
   b = ei(b);
-  var g = D(b, cS), h = Dl.g(u(a) ? a : ina);
+  var g = D(b, bS), h = Dl.g(u(a) ? a : Nna);
   if (Xa(u(g) ? c : g)) return S(new r(null, 2, [R, Ui, Ti, "Voice channel or user not found"], null));
   var m = (function() {
     switch (h instanceof H ? h.fa : null) {
@@ -40409,10 +40275,10 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
 }, function(a) {
   var b = ei(a), e = D(b, Bx);
   a = D(b, Px);
-  var l = D(b, Do), n = D(b, dma);
+  var l = D(b, Do), n = D(b, wma);
   b = HQ(e);
   b = ei(b);
-  var p = D(b, cS), f = v.g(a), d = 86400 * (function() {
+  var p = D(b, bS), f = v.g(a), d = 86400 * (function() {
     var c = (u(n) ? n : 0) | 0;
     c = 7 < c ? 7 : c;
     return 0 > c ? 0 : c;
@@ -40422,7 +40288,7 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
       return Ie(S(YB(
         u9,
         ["/guilds/", v.g(p), "/bans/", f].join(""),
-        new r(null, 1, [Nna, d], null),
+        new r(null, 1, [Xna, d], null),
         BQ(l)
       )), function() {
         try {
@@ -40451,7 +40317,7 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
   a = D(a, Bx);
   a = HQ(a);
   a = ei(a);
-  var b = D(a, aS), e = D(a, cS);
+  var b = D(a, VR), e = D(a, bS);
   return Re((function() {
     try {
       return Ie(S(u(e) ? IQ(e) : null), function(l) {
@@ -40467,7 +40333,7 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
                 p = c.call(M, p, d, f);
               }
               return p;
-            }, new r(null, 1, [$ka, new r(null, 2, [bE, "Owner", sE, "#f59e0b"], null)], null), Vg(function(p) {
+            }, new r(null, 1, [nla, new r(null, 2, [bE, "Owner", sE, "#f59e0b"], null)], null), Vg(function(p) {
               p = uF.g(p);
               return (u(p) ? p : 0) | 0;
             }, l));
@@ -40477,7 +40343,7 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
                 return p ? nF.g(b) : p;
               }
               return b;
-            })()) ? new r(null, 1, [$ka, new r(null, 1, [bE, "Owner"], null)], null) : di], null);
+            })()) ? new r(null, 1, [nla, new r(null, 1, [bE, "Owner"], null)], null) : di], null);
           })());
         } catch (n) {
           return Ao(n);
@@ -40492,17 +40358,17 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
 }, function(a) {
   var b = ei(a), e = D(b, Px), l = D(b, Bx), n = D(b, Hq);
   a = D(b, aQ);
-  b = D(b, xta);
+  b = D(b, Dta);
   var p = v.g(e), f = (function() {
     var x = Yi(w(qB), new I(null, 2, 5, J, [aE, vp], null));
     return null == x ? null : v.g(x);
   })(), d = Ig(u(b) ? b : u(f) ? B.h(p, f) : f), c = (function() {
     var x = null == l ? null : v.g(l);
     return null == x ? null : gi(x);
-  })(), g = Dl.g(u(n) ? n : Wna);
+  })(), g = Dl.g(u(n) ? n : doa);
   e = u(c) ? HQ(c) : null;
   e = ei(e);
-  var h = D(e, cS), m = D(e, sQ);
+  var h = D(e, bS), m = D(e, sQ);
   e = u(m) ? (function() {
     var x = nF.g(m);
     x = u(x) ? x : Yi(m, new I(null, 2, 5, J, [UE, nF], null));
@@ -40518,22 +40384,10 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
               return S((function() {
                 var E = uR(m, f), C = uR(m, p), G = t ? false : q ? true : u(u(E) ? u(C) ? y(x) : C : E) ? tR(h, x, E) > tR(h, x, C) : true;
                 C = u(c) ? Yi(w(GB), new I(null, 2, 5, J, [c, p], null)) : null;
-                var P = B.h(g, Una) || null != C;
+                var P = B.h(g, coa) || null != C;
                 E = Ig(QF.g(C));
                 C = Ig(w1.g(C));
                 var W = Ig((function() {
-                  if (u(h)) {
-                    if (u(A)) {
-                      if (P) {
-                        var za = d || G;
-                        return za ? PS.g(A) : za;
-                      }
-                      return P;
-                    }
-                    return A;
-                  }
-                  return h;
-                })()), U = Ig((function() {
                   if (u(h)) {
                     if (u(A)) {
                       if (P) {
@@ -40545,12 +40399,24 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
                     return A;
                   }
                   return h;
+                })()), U = Ig((function() {
+                  if (u(h)) {
+                    if (u(A)) {
+                      if (P) {
+                        var za = d || G;
+                        return za ? mS.g(A) : za;
+                      }
+                      return P;
+                    }
+                    return A;
+                  }
+                  return h;
                 })()), Y = Ig((function() {
                   if (u(h)) {
                     if (u(A)) {
                       if (P) {
                         var za = !d;
-                        return za ? G ? TS.g(A) : G : za;
+                        return za ? G ? PS.g(A) : G : za;
                       }
                       return P;
                     }
@@ -40585,46 +40451,46 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
                   }
                   return h;
                 })()), xa = ea || T || ua, ya = d ? null : Sp.g(D(w(DB), p));
-                E = sj(Oi(Ua, new I(null, 13, 5, J, [new r(null, 4, [vp, "view-profile", oI, Doa, XE, EE, oV, new r(null, 1, [Sp, zra], null)], null), d ? null : new r(null, 4, [vp, "direct-message", oI, Ypa, XE, Uqa, oV, new r(null, 2, [Sp, BW, EK, new I(null, 2, 5, J, [Coa, p], null)], null)], null), d ? null : (function() {
+                E = sj(Oi(Ua, new I(null, 13, 5, J, [new r(null, 4, [vp, "view-profile", oI, Ooa, XE, EE, oV, new r(null, 1, [Sp, Hra], null)], null), d ? null : new r(null, 4, [vp, "direct-message", oI, iqa, XE, kra, oV, new r(null, 2, [Sp, BW, EK, new I(null, 2, 5, J, [Koa, p], null)], null)], null), d ? null : (function() {
                   switch ((u(ya) ? ya : 0) | 0) {
                     case 1:
                       return new r(null, 5, [
                         vp,
                         "remove-friend",
                         oI,
-                        nka,
+                        tka,
                         XE,
                         z7,
                         eX,
                         "text-danger",
                         oV,
-                        new r(null, 2, [Sp, BW, EK, new I(null, 2, 5, J, [tua, p], null)], null)
+                        new r(null, 2, [Sp, BW, EK, new I(null, 2, 5, J, [xua, p], null)], null)
                       ], null);
                     case 3:
-                      return new r(null, 4, [vp, "accept-friend", oI, Ooa, XE, a4, oV, new r(null, 2, [Sp, BW, EK, new I(null, 2, 5, J, [Rqa, p], null)], null)], null);
+                      return new r(null, 4, [vp, "accept-friend", oI, Yoa, XE, a4, oV, new r(null, 2, [Sp, BW, EK, new I(null, 2, 5, J, [hra, p], null)], null)], null);
                     case 4:
-                      return new r(null, 4, [vp, "cancel-friend", oI, zma, XE, z7, oV, new r(null, 2, [Sp, BW, EK, new I(null, 2, 5, J, [tua, p], null)], null)], null);
+                      return new r(null, 4, [vp, "cancel-friend", oI, Lma, XE, z7, oV, new r(null, 2, [Sp, BW, EK, new I(null, 2, 5, J, [xua, p], null)], null)], null);
                     case 2:
-                      return new r(null, 4, [vp, "unblock-user", oI, jla, XE, a4, oV, new r(null, 2, [Sp, BW, EK, new I(null, 2, 5, J, [Hpa, p], null)], null)], null);
+                      return new r(null, 4, [vp, "unblock-user", oI, Ala, XE, a4, oV, new r(null, 2, [Sp, BW, EK, new I(null, 2, 5, J, [Zpa, p], null)], null)], null);
                     default:
                       return new r(
                         null,
                         4,
-                        [vp, "add-friend", oI, soa, XE, j_, oV, new r(null, 2, [Sp, BW, EK, new I(null, 2, 5, J, [dsa, new r(null, 1, [Px, p], null)], null)], null)],
+                        [vp, "add-friend", oI, Coa, XE, j_, oV, new r(null, 2, [Sp, BW, EK, new I(null, 2, 5, J, [ysa, new r(null, 1, [Px, p], null)], null)], null)],
                         null
                       );
                   }
-                })(), !d && fi((u(ya) ? ya : 0) | 0, 2) ? new r(null, 5, [vp, "block-user", oI, Lta, XE, Tma, eX, "text-danger", oV, new r(null, 2, [Sp, BW, EK, new I(null, 2, 5, J, [Sra, p], null)], null)], null) : null, new r(null, 4, [vp, "copy-id", oI, kra, XE, Nma, oV, new r(null, 2, [Sp, Nma, bz, p], null)], null), V ? new r(null, 2, [vp, "divider-voice-mod", L5, true], null) : null, W ? new r(null, 4, [vp, "server-mute", oI, E ? Gqa : Dsa, XE, E ? cra : Vma, oV, new r(
+                })(), !d && fi((u(ya) ? ya : 0) | 0, 2) ? new r(null, 5, [vp, "block-user", oI, cua, XE, dna, eX, "text-danger", oV, new r(null, 2, [Sp, BW, EK, new I(null, 2, 5, J, [gsa, p], null)], null)], null) : null, new r(null, 4, [vp, "copy-id", oI, Dra, XE, Uma, oV, new r(null, 2, [Sp, Uma, bz, p], null)], null), V ? new r(null, 2, [vp, "divider-voice-mod", L5, true], null) : null, W ? new r(null, 4, [vp, "server-mute", oI, E ? cra : ata, XE, E ? zra : ina, oV, new r(
                   null,
                   3,
-                  [Sp, k0, Dx, DT, Zx, new r(null, 4, [Bx, c, Px, p, h7, ina, Npa, !E], null)],
+                  [Sp, k0, Dx, DT, Zx, new r(null, 4, [Bx, c, Px, p, h7, Nna, aqa, !E], null)],
                   null
-                )], null) : null, U ? new r(null, 4, [vp, "server-deafen", oI, C ? Tra : $na, XE, C ? vua : Goa, oV, new r(null, 3, [Sp, k0, Dx, DT, Zx, new r(null, 4, [Bx, c, Px, p, h7, Eja, Soa, !C], null)], null)], null) : null, Y ? new r(null, 5, [vp, "disconnect-voice", oI, Ara, XE, toa, eX, "danger", oV, new r(null, 3, [Sp, k0, Dx, DT, Zx, new r(null, 3, [Bx, c, Px, p, h7, Lma], null)], null)], null) : null, xa ? new r(null, 2, [vp, "divider-mod", L5, true], null) : null, ea ? new r(null, 4, [vp, "manage-roles", oI, rpa, XE, iI, oV, new r(
+                )], null) : null, U ? new r(null, 4, [vp, "server-deafen", oI, C ? hsa : moa, XE, C ? zua : Roa, oV, new r(null, 3, [Sp, k0, Dx, DT, Zx, new r(null, 4, [Bx, c, Px, p, h7, Wja, $oa, !C], null)], null)], null) : null, Y ? new r(null, 5, [vp, "disconnect-voice", oI, Ora, XE, Doa, eX, "danger", oV, new r(null, 3, [Sp, k0, Dx, DT, Zx, new r(null, 3, [Bx, c, Px, p, h7, Tma], null)], null)], null) : null, xa ? new r(null, 2, [vp, "divider-mod", L5, true], null) : null, ea ? new r(null, 4, [vp, "manage-roles", oI, Hpa, XE, iI, oV, new r(
                   null,
                   2,
                   [Sp, BW, EK, new I(null, 3, 5, J, [Z3, c, EE], null)],
                   null
-                )], null) : null, T ? new r(null, 5, [vp, "kick", oI, hua, XE, z7, eX, "text-danger", oV, new r(null, 2, [Sp, cla, FA, zqa], null)], null) : null, ua ? new r(null, 5, [vp, "ban", oI, Ata, XE, Tma, eX, "text-danger", oV, new r(null, 2, [Sp, cla, FA, $la], null)], null) : null], null)));
+                )], null) : null, T ? new r(null, 5, [vp, "kick", oI, mua, XE, z7, eX, "text-danger", oV, new r(null, 2, [Sp, tla, FA, Rqa], null)], null) : null, ua ? new r(null, 5, [vp, "ban", oI, Fta, XE, dna, eX, "text-danger", oV, new r(null, 2, [Sp, tla, FA, vma], null)], null) : null], null)));
                 return new r(null, 3, [R, bL, oW, E, X6, Yl.l(Vf([E]))], null);
               })());
             } catch (E) {
@@ -40647,7 +40513,7 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
   var l = D(b, Do);
   b = HQ(e);
   b = ei(b);
-  var n = D(b, cS), p = v.g(a);
+  var n = D(b, bS), p = v.g(a);
   return Xa(n) ? S(new r(null, 2, [R, Ui, Ti, "Server not found"], null)) : Re(
     (function() {
       try {
@@ -40680,8 +40546,8 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
   a = D(a, Bx);
   a = HQ(a);
   var b = ei(a);
-  a = D(b, aS);
-  var e = D(b, cS);
+  a = D(b, VR);
+  var e = D(b, bS);
   if (u(a)) {
     b = aE.g(w(qB));
     var l = u(b) ? new r(null, 4, [vp, vp.g(b), qG, qG.g(b), YG, sG.g(b), wE, wE.g(b)], null) : null, n = B.h(Sp.g(a), 3) ? new r(null, 1, [nF, nF.g(a)], null) : null, p = nG(a);
@@ -40736,10 +40602,10 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
 }, function(a) {
   a = ei(a);
   var b = D(a, Bx);
-  a = D(a, wma);
+  a = D(a, Jma);
   var e = HQ(b);
   e = ei(e);
-  var l = D(e, cS), n = v.g(a);
+  var l = D(e, bS), n = v.g(a);
   return Xa(l) ? S(new r(null, 2, [R, Ui, Ti, "Server not found"], null)) : Re((function() {
     try {
       return Ie(S(eC(EW, ["/guilds/", v.g(l), "/roles/", n].join(""))), function() {
@@ -40779,7 +40645,7 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
   a = D(a, Bx);
   a = HQ(a);
   a = ei(a);
-  var b = D(a, cS);
+  var b = D(a, bS);
   return Xa(b) ? S(new r(null, 2, [R, bL, u0, Qi], null)) : Re((function() {
     try {
       return Ie(S(Re(eC(VC, ["/guilds/", v.g(b), "/bans?limit=1000"].join("")), function() {
@@ -40809,19 +40675,19 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
 }, function(a) {
   var b = ei(a), e = D(b, Bx);
   a = D(b, h7);
-  b = D(b, ysa);
+  b = D(b, Vsa);
   e = HQ(e);
-  var l = ei(e), n = D(l, VR);
-  e = D(l, bS);
-  var p = D(l, cS);
-  a = Dl.g(u(a) ? a : Fua);
+  var l = ei(e), n = D(l, zR);
+  e = D(l, aS);
+  var p = D(l, bS);
+  a = Dl.g(u(a) ? a : Jua);
   if (null == e) return S(new r(
     null,
     2,
     [R, Ui, Ti, "Select a channel to edit channel permission overrides."],
     null
   ));
-  if (B.h(a, Eka)) {
+  if (B.h(a, Ika)) {
     var f = v.g(vp.g(b));
     return Re((function() {
       try {
@@ -40903,7 +40769,7 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
   var l = D(b, Do);
   b = HQ(e);
   b = ei(b);
-  var n = D(b, cS), p = v.g(a);
+  var n = D(b, bS), p = v.g(a);
   return Xa(n) ? S(new r(null, 2, [R, Ui, Ti, "Server not found"], null)) : Re((function() {
     try {
       return Ie(S(YB(EW, ["/guilds/", v.g(n), "/bans/", p].join(""), null, BQ(l))), function() {
@@ -40927,7 +40793,7 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
   ), e = D(a, pF);
   a = HQ(b);
   a = ei(a);
-  var l = D(a, cS);
+  var l = D(a, bS);
   if (Xa(l)) return S(new r(null, 2, [R, Ui, Ti, "Server not found"], null));
   var n = (function() {
     var g = vp.g(e);
@@ -40936,12 +40802,12 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
   })(), p = mi(function(g) {
     return B.h(v.g(vp.g(g)), n) ? g : null;
   }, Yi(w(sB), new I(null, 2, 5, J, [l, FE], null))), f = B.h(n, l) || B.h(bE.g(p), "@everyone"), d = zg(KE.g(e)) ? paa((function() {
-    var g = fS.g(e);
+    var g = cS.g(e);
     if (u(g)) return g;
     g = KE.g(p);
     return u(g) ? g : "0";
   })(), KE.g(e)) : v.g((function() {
-    var g = fS.g(e);
+    var g = cS.g(e);
     if (u(g)) return g;
     g = KE.g(p);
     return u(g) ? g : "0";
@@ -40954,8 +40820,8 @@ var lla = K([e9, WX, y5, DT, q7, H0, Y0, cW, pqa, U4, RU, J7, PT, O5], [function
       "string" !== typeof m || Rn(m) ? m = 0 : (m = Mn(dp(m), /^#/, ""), m = Ei(m, 16), m = null == m ? 0 : m & 16777215);
       g = h.call(M, g, sE, m);
     }
-    g = !f && F(e, kS) ? M.j(g, gha, Ig(kS.g(e))) : g;
-    return !f && F(e, mS) ? M.j(g, hha, Ig(mS.g(e))) : g;
+    g = !f && F(e, fS) ? M.j(g, kha, Ig(fS.g(e))) : g;
+    return !f && F(e, kS) ? M.j(g, lha, Ig(kS.g(e))) : g;
   })();
   return Re((function() {
     try {
@@ -41005,18 +40871,18 @@ var mla = new r(null, 7, [zW, function() {
                 return u(g) ? g : l;
               })();
               b = (function() {
-                var g = hT(n, UT, "serverUrl");
+                var g = hT(n, aT, "serverUrl");
                 if (u(g)) return g;
-                g = hT(n, $S, "apiBase");
+                g = hT(n, ZS, "apiBase");
                 if (u(g)) return g;
                 g = hT(n, dR, "homeserverUrl");
                 return u(g) ? g : "https://fluxer.app";
               })();
               var p = hT(n, qG, "username"), f = (function() {
-                var g = hT(n, VT, "displayName");
+                var g = hT(n, UT, "displayName");
                 return u(g) ? g : hT(n, sG, "display-name");
               })(), d = (function() {
-                var g = hT(n, aT, "avatarUrl");
+                var g = hT(n, $S, "avatarUrl");
                 return u(g) ? g : hT(n, xE, "avatar-url");
               })(), c = xR(e, p, f);
               return K([RN, xE, qG, Px, SN, Gx, TN, wE, sG, Qx, Nx], [b, d, p, v.g(e), b, b, c, d, f, v.g(e), "fluxer"]);
@@ -41041,7 +40907,7 @@ var mla = new r(null, 7, [zW, function() {
   });
 }, ypa, function(a) {
   a = ei(a);
-  a = D(a, Pla);
+  a = D(a, Yla);
   return u(ez.g(w(qB))) ? S(new r(null, 2, [R, bL, Ep, D(w(RB), a)], null)) : S(new r(
     null,
     2,
@@ -41053,13 +40919,13 @@ var mla = new r(null, 7, [zW, function() {
   return S(new r(null, 1, [R, bL], null));
 }, sW, function() {
   var a = ez.g(w(qB));
-  return u(a) ? S(new r(null, 2, [R, bL, Ana, new r(null, 2, [jua, "", uoa, a], null)], null)) : S(new r(null, 2, [R, Ui, Ti, "No active client"], null));
+  return u(a) ? S(new r(null, 2, [R, bL, Wna, new r(null, 2, [oua, "", Goa, a], null)], null)) : S(new r(null, 2, [R, Ui, Ti, "No active client"], null));
 }, V0, function(a) {
   var b = ei(a);
-  a = D(b, bqa);
-  var e = D(b, RC), l = D(b, ZD), n = D(b, Gua), p = D(b, CD);
-  b = D(b, tla);
-  return Ie(Re(fC(rD, "/users/@me/push/subscribe", u(b) ? new r(null, 2, [ez, n, CD, p], null) : new r(null, 2, [ZD, l, kW, new r(null, 2, [bqa, a, RC, e], null)], null)), function(f) {
+  a = D(b, oqa);
+  var e = D(b, RC), l = D(b, ZD), n = D(b, Kua), p = D(b, CD);
+  b = D(b, Pla);
+  return Ie(Re(fC(rD, "/users/@me/push/subscribe", u(b) ? new r(null, 2, [ez, n, CD, p], null) : new r(null, 2, [ZD, l, kW, new r(null, 2, [oqa, a, RC, e], null)], null)), function(f) {
     (function() {
       if (u(u(qx) ? qx.v ? qx.v(rx, "paradise.engine.fluxer.settings", null, XV) : qx.call(null, rx, "paradise.engine.fluxer.settings", null, XV) : true)) {
         var d = /* @__PURE__ */ new Date();
@@ -41081,7 +40947,7 @@ var mla = new r(null, 7, [zW, function() {
   });
 }, g2, function(a) {
   var b = ei(a);
-  a = D(b, Gua);
+  a = D(b, Kua);
   b = D(b, ZD);
   return Ie(Re(fC(rD, "/users/@me/push/unsubscribe", new r(null, 2, [ez, a, ZD, b], null)), function() {
     return null;
@@ -41100,11 +40966,11 @@ var mla = new r(null, 7, [zW, function() {
     );
   });
 }], null);
-var D$ = new r(null, 2, [h0, WP, yF, new I(null, 3, 5, J, [new r(null, 4, [EC, sG, Sp, bz, oI, Xka, XW, $ta], null), new r(null, 5, [EC, yP, Sp, bz, IZ, 60, oI, gma, XW, Ala], null), new r(null, 5, [EC, xP, Sp, P8, IZ, 190, oI, vka, XW, wua], null)], null)], null);
-var g$ = new r(null, 4, [U0, YD, cja, true, mja, true, yF, new I(null, 3, 5, J, [new r(null, 3, [EC, CK, Sp, bz, IZ, 32], null), new r(null, 3, [EC, yP, Sp, bz, IZ, 40], null), new r(null, 3, [EC, xP, Sp, P8, IZ, 190], null)], null)], null);
+var D$ = new r(null, 2, [h0, WP, yF, new I(null, 3, 5, J, [new r(null, 4, [EC, sG, Sp, bz, oI, cla, SW, gua], null), new r(null, 5, [EC, yP, Sp, bz, IZ, 60, oI, zma, SW, Tla], null), new r(null, 5, [EC, xP, Sp, P8, IZ, 190, oI, Gka, SW, Aua], null)], null)], null);
+var g$ = new r(null, 4, [U0, YD, tja, true, uja, true, yF, new I(null, 3, 5, J, [new r(null, 3, [EC, CK, Sp, bz, IZ, 32], null), new r(null, 3, [EC, yP, Sp, bz, IZ, 40], null), new r(null, 3, [EC, xP, Sp, P8, IZ, 190], null)], null)], null);
 var ola = K([F1, fra, Lra, OU, o9, jU, Vpa, jW, r4, ZY, MT, $R, w3, M22, s4, UU, E2], [function(a) {
   var b = ei(a);
-  a = D(b, FV);
+  a = D(b, ZU);
   var e = D(b, Bx), l = D(b, cF), n = D(b, Px);
   b = D(b, CK);
   var p = tT(u(a) ? a : u(l) ? l : e), f = (function() {
@@ -41192,7 +41058,7 @@ var ola = K([F1, fra, Lra, OU, o9, jU, Vpa, jW, r4, ZY, MT, $R, w3, M22, s4, UU,
         try {
           return Ie(S(JC(n)), function() {
             try {
-              return S(hS(new r(null, 2, [tD, p, oia, true], null)));
+              return S(hS(new r(null, 2, [tD, p, Bia, true], null)));
             } catch (d) {
               return Ao(d);
             }
@@ -41209,7 +41075,7 @@ var ola = K([F1, fra, Lra, OU, o9, jU, Vpa, jW, r4, ZY, MT, $R, w3, M22, s4, UU,
   });
 }, function(a) {
   a = ei(a);
-  var b = D(a, oka), e = D(a, ZC), l = D(a, ez);
+  var b = D(a, vka), e = D(a, ZC), l = D(a, ez);
   oQ();
   $B();
   return Re(
@@ -41217,10 +41083,10 @@ var ola = K([F1, fra, Lra, OU, o9, jU, Vpa, jW, r4, ZY, MT, $R, w3, M22, s4, UU,
       try {
         return Ie(S(AR()), function(n) {
           try {
-            return Ie(S(u(u(b) ? D(n, v.g(b)) : b) ? D(n, v.g(b)) : u(l) ? new r(null, 3, [ez, l, ZS, u(e) ? e : "https://fluxer.app", kR, "fluxer-web"], null) : Xf(z(n))), function(p) {
+            return Ie(S(u(u(b) ? D(n, v.g(b)) : b) ? D(n, v.g(b)) : u(l) ? new r(null, 3, [ez, l, VS, u(e) ? e : "https://fluxer.app", kR, "fluxer-web"], null) : Xf(z(n))), function(p) {
               try {
                 return S(Xa(p) ? new r(null, 1, [R, c4], null) : (function() {
-                  var f = ZS.g(p), d = ez.g(p), c = (function() {
+                  var f = VS.g(p), d = ez.g(p), c = (function() {
                     var g = kR.g(p);
                     return u(g) ? g : "fluxer-web";
                   })();
@@ -41273,7 +41139,7 @@ var ola = K([F1, fra, Lra, OU, o9, jU, Vpa, jW, r4, ZY, MT, $R, w3, M22, s4, UU,
                                         fm.v(qB, M, aE, g);
                                         var m = new r(null, 4, [Px, h, QC, QC.g(w(qB)), lD, lD.g(w(qB)), ez, d], null);
                                         QR.g ? QR.g(m) : QR.call(null, m);
-                                        var q = new r(null, 4, [R, bL, Px, h, kia, ZC.g(w(qB)), nia, new r(null, 8, [ez, d, WQ, d, SN, QC.g(w(qB)), dR, ZC.g(w(qB)), Qx, h, qG, qG.g(g), VT, sG.g(g), ZQ, c], null)], null);
+                                        var q = new r(null, 4, [R, bL, Px, h, xia, ZC.g(w(qB)), yia, new r(null, 8, [ez, d, WQ, d, SN, QC.g(w(qB)), dR, ZC.g(w(qB)), Qx, h, qG, qG.g(g), UT, sG.g(g), ZQ, c], null)], null);
                                         return S(q);
                                       } catch (t) {
                                         return Ao(t);
@@ -41398,7 +41264,7 @@ var ola = K([F1, fra, Lra, OU, o9, jU, Vpa, jW, r4, ZY, MT, $R, w3, M22, s4, UU,
                         u(m) && IH(m);
                         if (u(u(m) ? m : u(t) ? t : y(eS.g(q)))) {
                           var x = (function() {
-                            var Qa = Via.g(g);
+                            var Qa = mja.g(g);
                             return u(Qa) ? Qa : jF.g(g);
                           })(), A = RN.g(q), E = zg(x) ? (function() {
                             var Qa = CK.g(x);
@@ -41429,13 +41295,13 @@ var ola = K([F1, fra, Lra, OU, o9, jU, Vpa, jW, r4, ZY, MT, $R, w3, M22, s4, UU,
                               Ja = bC.g ? bC.g(Ja) : bC.call(null, Ja);
                               la = [ta.call(la, u(Ja) ? Ja : "https://fluxerusercontent.com"), "/avatar-decoration-presets/", Qa, ".png?size=96"].join("");
                             }
-                            Qa = new r(null, 3, [Uy, la, hsa, la, I3, Qa], null);
-                            return u(tja.g(T)) ? M.j(Qa, Cla, v.g(tja.g(T))) : Qa;
+                            Qa = new r(null, 3, [Uy, la, Dsa, la, I3, Qa], null);
+                            return u(Cla.g(T)) ? M.j(Qa, Vla, v.g(Cla.g(T))) : Qa;
                           })() : null, xa = (function() {
-                            var Qa = zg(A) ? Yla.g(A) : null;
+                            var Qa = zg(A) ? gma.g(A) : null;
                             return u(Qa) ? Qa : JR(
                               q,
-                              Yla
+                              gma
                             );
                           })(), ya = yg(xa) ? (function() {
                             var Qa = sj(ui(function(la) {
@@ -41465,12 +41331,12 @@ var ola = K([F1, fra, Lra, OU, o9, jU, Vpa, jW, r4, ZY, MT, $R, w3, M22, s4, UU,
                                   tb = null == tb ? null : v.g(tb);
                                   return null == tb ? null : gi(tb);
                                 })(), Ba = (function() {
-                                  var tb = kua.g(la);
+                                  var tb = lta.g(la);
                                   tb = u(tb) ? tb : XE.g(la);
                                   tb = null == tb ? null : v.g(tb);
                                   return null == tb ? null : gi(tb);
                                 })();
-                                if (u(u(ta) ? ta : Ja)) return Ja = new r(null, 2, [vp, u(ta) ? ta : Ja, TN, u(Ja) ? Ja : ta], null), u(u(Ba) ? ma(Ba, "http://") || ma(Ba, "https://") : Ba) ? M.j(Ja, lta, Ba) : Ja;
+                                if (u(u(ta) ? ta : Ja)) return Ja = new r(null, 2, [vp, u(ta) ? ta : Ja, TN, u(Ja) ? Ja : ta], null), u(u(Ba) ? ma(Ba, "http://") || ma(Ba, "https://") : Ba) ? M.j(Ja, Bta, Ba) : Ja;
                               }
                               return null;
                             }, za));
@@ -41570,7 +41436,7 @@ var ola = K([F1, fra, Lra, OU, o9, jU, Vpa, jW, r4, ZY, MT, $R, w3, M22, s4, UU,
   });
 }, function(a) {
   a = ei(a);
-  var b = D(a, Vla), e = D(a, Cua), l = D(a, Vsa), n = D(a, Xna), p = D(a, Cta), f = D(a, yP), d = D(a, Dta), c = D(a, xP), g = D(a, fT), h = D(a, sG), m = D(a, mY), q = D(a, dna), t = (function() {
+  var b = D(a, $la), e = D(a, Gua), l = D(a, eta), n = D(a, koa), p = D(a, Lta), f = D(a, yP), d = D(a, Pta), c = D(a, xP), g = D(a, fT), h = D(a, sG), m = D(a, mY), q = D(a, ona), t = (function() {
     var A = u(d) ? M.j(di, YG, gi(dp(v.g(u(h) ? h : "")))) : di;
     A = u(n) ? M.j(A, wE, CR(g, n)) : A;
     var E = Xa(n);
@@ -41737,8 +41603,8 @@ var ola = K([F1, fra, Lra, OU, o9, jU, Vpa, jW, r4, ZY, MT, $R, w3, M22, s4, UU,
                 qG.g(e),
                 sG,
                 sG.g(e),
-                ZS,
-                ZS.g(e),
+                VS,
+                VS.g(e),
                 kR,
                 kR.g(e)
               ], null)], null);
@@ -41762,14 +41628,14 @@ var ola = K([F1, fra, Lra, OU, o9, jU, Vpa, jW, r4, ZY, MT, $R, w3, M22, s4, UU,
   a = u(u(a) ? !Rn(a) : a) ? Ag(a) : null;
   var b = v, e = b.g, l = og.g(a);
   b = e.call(b, u(l) ? l : "");
-  return S(u(u(a) ? F(new Uk(null, new r(null, 2, ["https:", null, "http:", null], null), null), gg.g(a)) && (Tn(v.g(hg.g(a)), "/handoff") || Ig(tl(/(?:[?&])handoff=1(?:&|$)/, b)) || Ig(tl(/(?:[?&])desktop_handoff=1(?:&|$)/, b))) : a) ? new r(null, 6, [R, Sq, zz, fpa, GA, "Approve Fluxer Sign-In", TC, "Open the handoff link in your browser to authorize the other device.", Uy, tg.g(a), eua, true], null) : new r(null, 3, [R, Ui, zz, Ui, Ti, "Unrecognized QR code. Expected a Fluxer browser handoff QR code."], null));
+  return S(u(u(a) ? F(new Uk(null, new r(null, 2, ["https:", null, "http:", null], null), null), gg.g(a)) && (Tn(v.g(hg.g(a)), "/handoff") || Ig(tl(/(?:[?&])handoff=1(?:&|$)/, b)) || Ig(tl(/(?:[?&])desktop_handoff=1(?:&|$)/, b))) : a) ? new r(null, 6, [R, Sq, zz, vpa, GA, "Approve Fluxer Sign-In", TC, "Open the handoff link in your browser to authorize the other device.", Uy, tg.g(a), jua, true], null) : new r(null, 3, [R, Ui, zz, Ui, Ti, "Unrecognized QR code. Expected a Fluxer browser handoff QR code."], null));
 }, function(a) {
   var b = ei(a);
-  a = D(b, FV);
-  var e = D(b, Vla), l = D(b, Cua), n = D(b, Vsa), p = D(b, CK), f = D(b, Xna), d = D(b, Cta), c = D(b, yP), g = D(b, nua), h = D(b, xP), m = D(b, fT), q = D(b, Bx), t = D(
+  a = D(b, ZU);
+  var e = D(b, $la), l = D(b, Gua), n = D(b, eta), p = D(b, CK), f = D(b, koa), d = D(b, Lta), c = D(b, yP), g = D(b, rua), h = D(b, xP), m = D(b, fT), q = D(b, Bx), t = D(
     b,
     mY
-  ), x = D(b, dna);
+  ), x = D(b, ona);
   b = D(b, cF);
   var A = tT(u(a) ? a : u(b) ? b : q), E = (function() {
     var C = u(g) ? M.j(di, CK, gi(dp(v.g(u(p) ? p : "")))) : di;
@@ -41786,7 +41652,7 @@ var ola = K([F1, fra, Lra, OU, o9, jU, Vpa, jW, r4, ZY, MT, $R, w3, M22, s4, UU,
       return G ? e : G;
     })()) ? M.j(C, XO, null) : C;
   })();
-  return null == A ? S(new r(null, 2, [R, Ui, Ti, "Server ID is required."], null)) : vg(E) ? CT(new r(null, 1, [FV, A], null)) : Re((function() {
+  return null == A ? S(new r(null, 2, [R, Ui, Ti, "Server ID is required."], null)) : vg(E) ? CT(new r(null, 1, [ZU, A], null)) : Re((function() {
     try {
       return Ie(S(fC(
         OS,
@@ -41794,7 +41660,7 @@ var ola = K([F1, fra, Lra, OU, o9, jU, Vpa, jW, r4, ZY, MT, $R, w3, M22, s4, UU,
         E
       )), function() {
         try {
-          return S(CT(new r(null, 1, [FV, A], null)));
+          return S(CT(new r(null, 1, [ZU, A], null)));
         } catch (C) {
           return Ao(C);
         }
@@ -41807,15 +41673,15 @@ var ola = K([F1, fra, Lra, OU, o9, jU, Vpa, jW, r4, ZY, MT, $R, w3, M22, s4, UU,
     return new r(null, 2, [R, Ui, Ti, Vi(C)], null);
   });
 }]);
-var dva = YV.m ? YV.m() : YV.call(null);
-var L$ = ei(dva);
+var hva = FV.m ? FV.m() : FV.call(null);
+var L$ = ei(hva);
 var LA = D(L$, vp);
-var eva = D(L$, hC);
-var fva = D(L$, kC);
-var gva = D(L$, qC);
-var hva = D(L$, nS);
-var iva = D(L$, jS);
-var jva = LA;
+var iva = D(L$, hC);
+var jva = D(L$, kC);
+var kva = D(L$, qC);
+var lva = D(L$, nS);
+var mva = D(L$, jS);
+var nva = LA;
 (function(a, b, e, l) {
   if (u(a)) {
     a = Ou(vW, l);
@@ -41863,8 +41729,8 @@ var jva = LA;
       })();
     }
   }
-})(Ig(w(zA)), jva, hva, L$);
-var kva = (function(a, b, e) {
+})(Ig(w(zA)), nva, lva, L$);
+var ova = (function(a, b, e) {
   var l = Vu(e);
   if (y(Up.g(l))) {
     var n = ["Engine ", v.g(a), " is missing required handlers: ", Yl.l(Vf([Up.g(l)]))].join("");
@@ -41945,13 +41811,13 @@ var kva = (function(a, b, e) {
     return null;
   })();
   return l;
-})(LA, hva, L$);
-var lva;
+})(LA, lva, L$);
+var pva;
 var M$ = ei(L$);
-var mva = D(M$, vp);
-var nva = D(M$, Rp);
-var ova = D(M$, gS);
-var pva = (function(a) {
+var qva = D(M$, vp);
+var rva = D(M$, Rp);
+var sva = D(M$, gS);
+var tva = (function(a) {
   return ob.j(function(b, e) {
     var l = jg(e, 0, null);
     e = jg(e, 1, null);
@@ -41965,8 +41831,8 @@ var N$ = (function(a, b) {
     l = D(yja, l);
     return u(l) ? nh.h(e, l) : e;
   }, b, a);
-})(pva, nva);
-lva = new r(null, 2, [Rp, N$, Tp, (function(a, b) {
+})(tva, rva);
+pva = new r(null, 2, [Rp, N$, Tp, (function(a, b) {
   return ob.j(function(e, l) {
     var n = jg(l, 0, null);
     l = jg(l, 1, null);
@@ -42006,8 +41872,8 @@ lva = new r(null, 2, [Rp, N$, Tp, (function(a, b) {
   return F(a, tW) ? p : M.j(p, tW, function() {
     return new r(null, 3, [R, "success", zx, b, Tp, n], null);
   });
-})(pva, mva, N$, ova), N$)], null);
-for (qva = ei(lva), rva = D(qva, Rp), sva = D(qva, Tp), tva = /* @__PURE__ */ (function(a, b, e, l) {
+})(tva, qva, N$, sva), N$)], null);
+for (uva = ei(pva), vva = D(uva, Rp), wva = D(uva, Tp), Ava = /* @__PURE__ */ (function(a, b, e, l) {
   return function(n, p) {
     try {
       var f = lB.h ? lB.h(p, b) : lB.call(null, p, b), d = u(e) ? (function() {
@@ -42029,21 +41895,21 @@ for (qva = ei(lva), rva = D(qva, Rp), sva = D(qva, Tp), tva = /* @__PURE__ */ (f
       return Ao(g);
     }
   };
-})(LA, eva, fva, gva), O$ = y(sva), P$ = null, Q$ = 0, R$ = 0; ; ) if (R$ < Q$) {
-  uva = P$.H(null, R$), vva = jg(uva, 0, null), wva = jg(uva, 1, null), xva = vva, yva = bB(vva, wva), zva = Dl.h(al(LA), al(xva));
+})(LA, iva, jva, kva), O$ = y(wva), P$ = null, Q$ = 0, R$ = 0; ; ) if (R$ < Q$) {
+  Bva = P$.H(null, R$), Cva = jg(Bva, 0, null), Dva = jg(Bva, 1, null), xva = Cva, yva = bB(Cva, Dva), zva = Dl.h(al(LA), al(xva));
   Dm(zva, yva);
   R$ += 1;
 } else {
-  Ava = y(O$);
-  if (Ava) {
-    S$ = Ava;
+  Eva = y(O$);
+  if (Eva) {
+    S$ = Eva;
     if (Dg(S$)) {
-      Bva = pe(S$), Cva = qe(S$), Dva = Bva, Eva = If(Bva);
-      O$ = Cva;
-      P$ = Dva;
-      Q$ = Eva;
+      Fva = pe(S$), Gva = qe(S$), Hva = Fva, Lva = If(Fva);
+      O$ = Gva;
+      P$ = Hva;
+      Q$ = Lva;
     } else {
-      Fva = z(S$), Gva = jg(Fva, 0, null), Hva = jg(Fva, 1, null), Iva = Gva, Jva = bB(Gva, Hva), Kva = Dl.h(al(LA), al(Iva));
+      Mva = z(S$), Nva = jg(Mva, 0, null), Ova = jg(Mva, 1, null), Iva = Nva, Jva = bB(Nva, Ova), Kva = Dl.h(al(LA), al(Iva));
       Dm(Kva, Jva);
       O$ = ff(S$);
       P$ = null;
@@ -42052,49 +41918,49 @@ for (qva = ei(lva), rva = D(qva, Rp), sva = D(qva, Tp), tva = /* @__PURE__ */ (f
     R$ = 0;
   } else break;
 }
-var uva;
-var vva;
-var wva;
-var xva;
-var yva;
-var zva;
-var Ava;
-var S$;
 var Bva;
 var Cva;
 var Dva;
+var xva;
+var yva;
+var zva;
 var Eva;
+var S$;
 var Fva;
 var Gva;
 var Hva;
+var Lva;
+var Mva;
+var Nva;
+var Ova;
 var Iva;
 var Jva;
 var Kva;
-var qva;
-var rva;
-var sva;
-var tva;
+var uva;
+var vva;
+var wva;
+var Ava;
 var O$;
 var P$;
 var Q$;
 var R$;
-if (zg(iva)) for (T$ = y(iva), U$ = null, V$ = 0, W$ = 0; ; ) if (W$ < V$) {
-  Lva = U$.H(null, W$), HA = jg(Lva, 0, null), $x = jg(Lva, 1, null);
+if (zg(mva)) for (T$ = y(mva), U$ = null, V$ = 0, W$ = 0; ; ) if (W$ < V$) {
+  Pva = U$.H(null, W$), HA = jg(Pva, 0, null), $x = jg(Pva, 1, null);
   Tx();
   W$ += 1;
 } else {
-  Mva = y(T$);
-  if (Mva) {
-    X$ = Mva;
+  Qva = y(T$);
+  if (Qva) {
+    X$ = Qva;
     if (Dg(X$)) {
-      Nva = pe(X$), Ova = qe(X$), Pva = Nva, Qva = If(Nva);
-      T$ = Ova;
-      U$ = Pva;
-      V$ = Qva;
+      Rva = pe(X$), Sva = qe(X$), Tva = Rva, Uva = If(Rva);
+      T$ = Sva;
+      U$ = Tva;
+      V$ = Uva;
     } else {
-      Rva = z(X$);
-      HA = jg(Rva, 0, null);
-      $x = jg(Rva, 1, null);
+      Vva = z(X$);
+      HA = jg(Vva, 0, null);
+      $x = jg(Vva, 1, null);
       Tx();
       T$ = ff(X$);
       U$ = null;
@@ -42103,27 +41969,27 @@ if (zg(iva)) for (T$ = y(iva), U$ = null, V$ = 0, W$ = 0; ; ) if (W$ < V$) {
     W$ = 0;
   } else break;
 }
-var Lva;
+var Pva;
 var HA;
 var $x;
-var Mva;
-var X$;
-var Nva;
-var Ova;
-var Pva;
 var Qva;
+var X$;
 var Rva;
+var Sva;
+var Tva;
+var Uva;
+var Vva;
 var T$;
 var U$;
 var V$;
 var W$;
-var Sva = [Ga(al(LA)), "EngineBootstrap"].join("");
-Wi(Sva, tva);
-var Tva = o9.g(new r(null, 4, [vp, LA, Rp, rva, $ma, kva, o9, tva], null));
+var Wva = [Ga(al(LA)), "EngineBootstrap"].join("");
+Wi(Wva, Ava);
+var Xva = o9.g(new r(null, 4, [vp, LA, Rp, vva, $ma, ova, o9, Ava], null));
 var Y$ = ["paradise", "engine", "fluxer", "core", "bootstrap"];
 var Z$ = sa;
 Y$[0] in Z$ || "undefined" == typeof Z$.execScript || Z$.execScript("var " + Y$[0]);
-for (; Y$.length && ($$ = Y$.shift()); ) Y$.length || void 0 === Tva ? Z$ = Z$[$$] && Z$[$$] !== Object.prototype[$$] ? Z$[$$] : Z$[$$] = {} : Z$[$$] = Tva;
+for (; Y$.length && ($$ = Y$.shift()); ) Y$.length || void 0 === Xva ? Z$ = Z$[$$] && Z$[$$] !== Object.prototype[$$] ? Z$[$$] : Z$[$$] = {} : Z$[$$] = Xva;
 var $$;
 export {
   $APP,
